@@ -596,6 +596,7 @@ https://thehill.com/homenews/6241528-adam-telle-army-secretary-nomination
 https://thehill.com/homenews/6243655-hawley-urges-cassidy-labor-vote
 https://thehill.com/homenews/6243704-snl-skit-boosts-caregiver-legislation
 https://thehill.com/homenews/6244150-inflation-rises-but-economic-growth-remains-strong
+https://thehill.com/homenews/6247354-moreno-khanna-nvidia-stock-controversy
 https://thehill.com/homenews/administration/5743349-who-is-katie-zacharia-new-dhs-spokesperson
 https://thehill.com/homenews/administration/6040220-live-updates-donald-trump-iran-war-economy-midterms
 https://thehill.com/homenews/administration/6040588-donald-trump-white-house-helipad-ballroom-construction
@@ -1601,6 +1602,8 @@ https://thehill.com/homenews/administration/6245480-trump-phoenix-tsmc-nvidia
 https://thehill.com/homenews/administration/6246047-huckabee-defends-us-israel-aid
 https://thehill.com/homenews/administration/6246273-trump-sec-mandates-si-term
 https://thehill.com/homenews/administration/6246374-trump-pressures-judge-dc-golf
+https://thehill.com/homenews/administration/6246380-live-updates-trump-returns-to-dc-amid-lame-duck-legislative-push-israeli-coalition-talks-heat-up
+https://thehill.com/homenews/administration/6246692-hassett-us-win-ai-race
 https://thehill.com/homenews/analysis/6040221-democrats-leftist-win-senate-race
 https://thehill.com/homenews/analysis/6042626-treasury-secretary-bessent-buyback
 https://thehill.com/homenews/analysis/6057609-gop-campaign-centered-trump
@@ -2764,6 +2767,7 @@ https://thehill.com/homenews/campaign/6244013-rogan-blasts-gop-midterm-losses
 https://thehill.com/homenews/campaign/6244015-2028-presidential-race-possible-independents
 https://thehill.com/homenews/campaign/6245451-cenk-uygur-ro-khanna-2028-election
 https://thehill.com/homenews/campaign/6246240-dsa-ocasio-cortez-2028-potential-run
+https://thehill.com/homenews/campaign/6246595-haley-magas-future-after-midterms
 https://thehill.com/homenews/campaign/data-nerds/6040929-democratic-socialist-angie-nixon-florida-upset-what-to-know-discussion
 https://thehill.com/homenews/campaign/data-nerds/6054870-democratic-party-senate-control-division-2026-midterms-discussion
 https://thehill.com/homenews/campaign/data-nerds/6068929-abdul-el-sayed-democratic-tensions-michigan-senate-race-discussion
@@ -3293,6 +3297,12 @@ https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash
 https://thehill.com/homenews/house/6244906-tom-emmer-republicans-economy-messaging
 https://thehill.com/homenews/house/6245814-madeleine-dean-senate-bid-fetterman
 https://thehill.com/homenews/house/6246347-steve-cohen-tennessee-redistricting-regret
+https://thehill.com/homenews/house/6246559-ro-khanna-admitted-ai-photo
+https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge
+https://thehill.com/homenews/house/6246593-himes-questions-trump-nvidia
+https://thehill.com/homenews/house/6246773-ai-lowers-healthcare-costs
+https://thehill.com/homenews/house/6247295-ro-hanna-trades-more-stocks-than-anyone-in-congress
+https://thehill.com/homenews/house/6247302-gop-rep-calls-huang-scandal-counterintelligence-embarrassment
 https://thehill.com/homenews/lgbtq/6044688-log-cabin-republicans-transgender-support-ends
 https://thehill.com/homenews/media/6040779-alina-habba-press-secretary-karoline-leavitt
 https://thehill.com/homenews/media/6045875-scott-jennings-press-secretary-reports
@@ -3405,6 +3415,7 @@ https://thehill.com/homenews/media/6239781-donald-trump-jensen-huang-national-se
 https://thehill.com/homenews/media/6244597-donald-trump-new-york-times-criticism-thanksgiving
 https://thehill.com/homenews/media/6245312-portnoy-says-vance-done-as-2028-presidential-contender
 https://thehill.com/homenews/media/6246229-nbc-fcc-pulls-gaza-ad
+https://thehill.com/homenews/media/6246646-shannon-bream-ai-vs-si
 https://thehill.com/homenews/nexstar_media_wire/6033849-no-more-sunsets-before-5-p-m-how-permanent-daylight-saving-would-change-winter
 https://thehill.com/homenews/senate/6040557-jon-ossoff-white-house-feud-donald-trump-natalie-harp
 https://thehill.com/homenews/senate/6041270-live-results-massachusetts-senate-primary
@@ -3826,6 +3837,7 @@ https://thehill.com/homenews/senate/6243899-cruz-talarico-bipartisan-trump-space
 https://thehill.com/homenews/senate/6244988-el-sayed-thanksgiving-advice
 https://thehill.com/homenews/senate/6245545-deb-fischer-nebraska
 https://thehill.com/homenews/senate/6246307-beshear-invokes-ossoff-senate-leader-race
+https://thehill.com/homenews/senate/6246603-ricketts-attacks-nvidia-ceo-credibility
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
 https://thehill.com/homenews/space/6067876-nasa-jared-isaacman-outlines-moon-base
@@ -4250,6 +4262,8 @@ https://thehill.com/homenews/state-watch/6245846-texas-ag-johnson-ten-commandmen
 https://thehill.com/homenews/state-watch/6245941-live-updates-macys-parade-democrats-congress
 https://thehill.com/homenews/state-watch/6246105-new-york-senate-leader-death-tributes
 https://thehill.com/homenews/state-watch/6246386-georgia-gop-election-strategy-failure
+https://thehill.com/homenews/state-watch/6246527-desantis-urges-texans-stay
+https://thehill.com/homenews/state-watch/6246549-polis-signs-kids-trump-accounts
 https://thehill.com/homenews/sunday-talk-shows/6045326-sunday-shows-trump-canada-trade-republican-primaries
 https://thehill.com/homenews/sunday-talk-shows/6059207-sunday-shows-trump-gop-economic-tensions-foreign-relations
 https://thehill.com/homenews/sunday-talk-shows/6073362-sunday-shows-trump-rnc-convention-iran-war
@@ -5213,6 +5227,7 @@ https://thehill.com/opinion/criminal-justice/6211563-newsom-commutes-death-row-s
 https://thehill.com/opinion/criminal-justice/6218590-bipartisan-public-safety-bills
 https://thehill.com/opinion/criminal-justice/6219357-california-prison-sentence-review
 https://thehill.com/opinion/criminal-justice/6232027-washington-fraud-enforcement-shift
+https://thehill.com/opinion/criminal-justice/6243249-crime-victims-fund-budget-crisis
 https://thehill.com/opinion/cybersecurity/6047624-iranian-hackers-water-infrastructure
 https://thehill.com/opinion/cybersecurity/6077287-cybersecurity-needs-aviation-security-layers
 https://thehill.com/opinion/cybersecurity/6086743-ncc-to-oversee-vetted-hacking-firms
@@ -5307,6 +5322,7 @@ https://thehill.com/opinion/energy-environment/6234609-congress-permitting-refor
 https://thehill.com/opinion/energy-environment/6240832-wildlife-management-wolf-harvesting
 https://thehill.com/opinion/energy-environment/6241442-republican-defeat-energy-costs
 https://thehill.com/opinion/energy-environment/6245046-what-would-net-zero-by-2050-cost-and-what-would-it-buy-we-have-the-numbers
+https://thehill.com/opinion/energy-environment/6245867-senate-permitting-reform-vote
 https://thehill.com/opinion/finance/6039678-billionaire-wealth-wealth-inequality
 https://thehill.com/opinion/finance/6043925-female-earnings-separation-risk
 https://thehill.com/opinion/finance/6044493-housing-supply-unlock-tax-cuts
@@ -5446,6 +5462,7 @@ https://thehill.com/opinion/healthcare/6233880-congressional-food-safety-overhau
 https://thehill.com/opinion/healthcare/6234205-pass-elsa-health-care-bill
 https://thehill.com/opinion/healthcare/6241160-thanksgiving-gratitude-fuels-hope
 https://thehill.com/opinion/healthcare/6242717-us-loses-measles-elimination-status
+https://thehill.com/opinion/healthcare/6243401-congress-affordability-reproductive-rights
 https://thehill.com/opinion/immigration/6039522-reducing-immigration-litigation-hostility
 https://thehill.com/opinion/immigration/6053193-mega-master-calendar-hearings-impact
 https://thehill.com/opinion/immigration/6058430-florida-mandatory-death-penalty
@@ -5924,6 +5941,7 @@ https://thehill.com/opinion/technology/6238353-preventing-ai-driven-job-displace
 https://thehill.com/opinion/technology/6238570-machine-reasoning-challenges-human-intellect
 https://thehill.com/opinion/technology/6240303-disney-witchcraft-thanksgiving-controversy
 https://thehill.com/opinion/technology/6241265-unhackable-retro-towns
+https://thehill.com/opinion/technology/6243190-china-tianwen-4-callisto-mission
 https://thehill.com/opinion/technology/6245399-us-air-traffic-reform
 https://thehill.com/opinion/white-house/6036778-what-is-trump-afraid-we-will-see-about-how-the-tariffs-were-formulated
 https://thehill.com/opinion/white-house/6042186-trump-navy-war
@@ -6015,6 +6033,7 @@ https://thehill.com/opinion/white-house/6236564-pam-bondi-dow-jones
 https://thehill.com/opinion/white-house/6237701-trump-arch-construction-blocked
 https://thehill.com/opinion/white-house/6238444-trump-administration-mismanagement
 https://thehill.com/opinion/white-house/6243594-vance-rubio-presidential-race
+https://thehill.com/opinion/white-house/6245736-gop-trample-gao-law
 https://thehill.com/policy/6075420-vance-defends-tucker-carlson-friendship
 https://thehill.com/policy/6088373-snap-benefits-are-changing-in-october-what-to-know
 https://thehill.com/policy/6143341-new-rule-could-impact-your-next-delayed-or-canceled-flight
@@ -6692,6 +6711,7 @@ https://thehill.com/policy/healthcare/6239129-weight-loss-drugs-death-prevention
 https://thehill.com/policy/healthcare/6239924-gallup-poll-childhood-vaccination-support
 https://thehill.com/policy/healthcare/6240970-hepatitis-b-vaccine-rates-drop
 https://thehill.com/policy/healthcare/6242753-ibuprofen-recalled-nationwide-over-contaminent-fda
+https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation
 https://thehill.com/policy/international/6040680-iran-minister-slams-trump-economic-dday
 https://thehill.com/policy/international/6042225-rubio-cuba-sanctions
 https://thehill.com/policy/international/6043090-iran-reaction-us-sanctions-trump-administration-war
@@ -7000,6 +7020,7 @@ https://thehill.com/policy/international/6245694-russian-sabotage-ukraine-war-ze
 https://thehill.com/policy/international/6245999-eu-budget-talks-fail
 https://thehill.com/policy/international/6246114-new-canadian-border-rules-cbp
 https://thehill.com/policy/international/6246485-netanyahu-eisenkot-unity-gov-offer
+https://thehill.com/policy/international/6246517-ukraine-russia-diplomacy-talks
 https://thehill.com/policy/national-security/6049802-cia-director-ratcliffe-moscow-visit
 https://thehill.com/policy/national-security/6056134-senators-oppose-ice-shocking-gloves
 https://thehill.com/policy/national-security/6059574-homan-ice-bus-stop-arrests
@@ -7437,6 +7458,7 @@ https://thehill.com/policy/technology/6244572-dennys-jensen-huang-nvidia-comebac
 https://thehill.com/policy/technology/6244786-fifa-cyberattack-personal-data
 https://thehill.com/policy/technology/6244857-elon-musk-pledges-spacex-shares-to-american-children
 https://thehill.com/policy/technology/6245761-sarah-wynn-williams-meta-gag-order
+https://thehill.com/policy/technology/6247269-spacex-labels-report-of-iran-using-starlink-to-attack-us-patently-false
 https://thehill.com/policy/transportation/6050209-tsa-phases-out-gold-program
 https://thehill.com/policy/transportation/6050669-uber-new-family-features-teen-accounts-stream-safety
 https://thehill.com/policy/transportation/6059553-google-maps-renames-lake-america
@@ -7805,6 +7827,7 @@ https://thehill.com/regulation/court-battles/6238953-omar-search-records-unseale
 https://thehill.com/regulation/court-battles/6241076-doj-apologizes-house-lawyer-berry
 https://thehill.com/regulation/court-battles/6243427-second-judge-blocks-trump-birthright-citizenship
 https://thehill.com/regulation/court-battles/6243752-5th-circuit-declares-proxy-voting-unconstitutional
+https://thehill.com/regulation/court-battles/6244011-supreme-court-ar-15-bans-second-amendment
 https://thehill.com/regulation/court-battles/6244110-judge-blocks-ballot-return
 https://thehill.com/regulation/court-battles/6244265-musk-appeals-twitter-fraud-verdict-report
 https://thehill.com/regulation/court-battles/6244298-judge-blocks-fcc-from-early-renewal-of-abc-licenses
@@ -7851,6 +7874,7 @@ https://thehill.com/the-120/6236244-democrats-ai-policy-focus
 https://thehill.com/the-120/6236489-van-hollen-democrats-have-a-generational-opportunity-in-the-senate-but-the-party-is-on-probation
 https://thehill.com/the-120/6243488-democrats-plan-congressional-priorities
 https://thehill.com/the-120/6243643-young-lawmakers-generational-change
+https://thehill.com/the-120/6247266-democrats-voters-hunger-change
 https://thehill.com/the-hill-notable-staffers-2026/6063654-raphael-schreiber-legislative-director-thomas-massie
 https://thehill.com/the-hill-notable-staffers-2026/6064525-rubi-flores-policy-director-congressional-hispanic-caucus
 https://thehill.com/the-hill-notable-staffers-2026/6067510-omar-hossino-chief-counsel-national-security-adviser-house-republican-policy-committee
