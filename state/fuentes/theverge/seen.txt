@@ -588,6 +588,7 @@ https://theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-po
 https://theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate
 https://theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors
 https://theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
+https://theverge.com/ai-artificial-intelligence/1050386/the-wall-street-journals-parent-company-and-brave-end-ai-scraping-dispute
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1076,6 +1077,8 @@ https://theverge.com/entertainment/1048702/that-didnt-take-long
 https://theverge.com/entertainment/1048814/bad-bunny-and-joe-rogan-top-spotifys-year-end-charts-again
 https://theverge.com/entertainment/1049607/a-new-look-and-a-new-date
 https://theverge.com/entertainment/1049734/skydance-is-reportedly-getting-ready-for-massive-job-cuts
+https://theverge.com/entertainment/1050313/ray-gunn-review-netflix
+https://theverge.com/entertainment/1050339/last-bandcamp-friday-2026
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
 https://theverge.com/entertainment/845459/disclosure-day-spielberg-trailer-release-date
@@ -1515,8 +1518,10 @@ https://theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-
 https://theverge.com/gadgets/1049225/leica-q3-43-monochrom-black-and-white-camera-price-specs
 https://theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping
 https://theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale
+https://theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale
 https://theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026
 https://theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders
+https://theverge.com/gadgets/1050356/sk-hynix-has-scrapped-plans-for-its-45-million-nand-flash-memory-factory-in-new-york
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -1850,11 +1855,14 @@ https://theverge.com/games/1049103/more-on-why-rockstars-unionization-vote-faile
 https://theverge.com/games/1049178/gamestop-game-informer-vault-auction
 https://theverge.com/games/1049745/google-photos-gets-a-game
 https://theverge.com/games/1049830/dinner-bell-marathon-bungie-update
+https://theverge.com/games/1050113/valve-steam-next-fest-canceled
 https://theverge.com/games/1050183/game-informer-has-officially-approached-gamestop-about-acquiring-the-game-informer-vault
+https://theverge.com/games/1050391/rockstar-is-releasing-another-gta-album-and-larry-latenights-addicted-is-the-lead-single
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
 https://theverge.com/games/684957/splitgate-2-hat-apology
 https://theverge.com/games/777653/silksong-impressions-team-cherry-metroidvania-sherma-is-cool
+https://theverge.com/games/805679/dispatch-review-steam-ps5
 https://theverge.com/games/816118/valve-steam-frame-vr-headset-streaming-arm-steamos-hands-on
 https://theverge.com/games/819080/valve-brings-back-steam-machines-steam-os-steam-frame-news-announcements
 https://theverge.com/games/843260/tomb-raider-catalyst-trailer-tomb-raider-atlantis
@@ -2146,6 +2154,7 @@ https://theverge.com/news/1048186/michael-caine-has-died-at-the-age-of-93
 https://theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox
 https://theverge.com/news/1049376/arc-raiders-xbox-game-pass
 https://theverge.com/news/1049488/microsoft-build-san-francisco-2027
+https://theverge.com/news/1050297/bbc-iplayer-apple-tv-4k-support
 https://theverge.com/news/599220/it-m
 https://theverge.com/news/604996/elon-musk-trump-doge-usaid-treasury-payments
 https://theverge.com/news/609772/google-maps-gulf-of-america-rename-mexico
@@ -2260,6 +2269,7 @@ https://theverge.com/news/817801/the-facebook-like-buttons-on-websites-that-aren
 https://theverge.com/news/818677/alien-earth-season-2-renewal-noah-hawley-london
 https://theverge.com/news/818738/samsung-movingstyle-portable-display-tv-availability
 https://theverge.com/news/820580/project-kuiper-amazon-leo-rebrand
+https://theverge.com/news/820858/whatsapp-third-party-messaging-date-eu-e2ee
 https://theverge.com/news/821581/disney-youtube-tv-deal-agreement-espn
 https://theverge.com/news/823018/honeycomb-aeronautical-echo-aviation-controller-gamepad-pc-flight-simulator
 https://theverge.com/news/823562/cloudflare-outage-wake-up-call-websites
@@ -2462,6 +2472,7 @@ https://theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-age
 https://theverge.com/podcast/1047927/newsletter-business-death-substack-vergecast
 https://theverge.com/podcast/1048816/custom-domains-gmail-email-vergecast
 https://theverge.com/podcast/1049323/ai-industry-slowdown-anthropic-encryption-vergecast
+https://theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute
 https://theverge.com/podcast/882021/hank-green-complexly-non-profit-youtube-ai-algorithms-interview
 https://theverge.com/podcast/889177/prediction-markets-news-gambling-polymarket-kalshi-iran-war-regulation
 https://theverge.com/podcast/905198/meta-lawsuits-facebook-instagram-youtube-social-media-addiction-section-230
@@ -2667,6 +2678,7 @@ https://theverge.com/policy/1049716/did-alice-huang-really-ask-for-a-job-at-nvid
 https://theverge.com/policy/1049720/the-huang-hearing-is-wrapping-up
 https://theverge.com/policy/1049726/the-jensen-huang-hearing-is-adjourned
 https://theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing
+https://theverge.com/policy/1050370/trump-said-he-saw-nothing-criminal-in-jensen-huangs-senate-testimony
 https://theverge.com/policy/677373/lawyers-chatgpt-hallucinations-ai
 https://theverge.com/policy/694155/big-balls-is-still-here
 https://theverge.com/policy/799473/facebook-meta-ice-jawboning
@@ -3984,6 +3996,7 @@ https://theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down
 https://theverge.com/tech/1048953/backbone-neo-playstation-mobile-controller-ios-android-pc-streaming
 https://theverge.com/tech/1048962/the-nsa-wants-to-speed-up-the-move-to-post-quantum-cryptography
 https://theverge.com/tech/1048977/google-gemini-4-live-launch
+https://theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review
 https://theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed
 https://theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs
 https://theverge.com/tech/1049271/the-xiaomi-18-comes-to-china-this-month-with-major-camera-upgrades
@@ -4007,6 +4020,12 @@ https://theverge.com/tech/1049836/keychron-f6-ultra-se-wireless-custom-mechanica
 https://theverge.com/tech/1049894/bill-gates-on-elon-musks-horrendous-lie-about-usaid-and-doge
 https://theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments
 https://theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming
+https://theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat
+https://theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping
+https://theverge.com/tech/1050289/group-whatsapp-messages-now-let-you-chat-with-third-party-apps
+https://theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+https://theverge.com/tech/1050331/takara-tomy-tomytec-die-cast-car-display-treadmill-led-lighting
+https://theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
