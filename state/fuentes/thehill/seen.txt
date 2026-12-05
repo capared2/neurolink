@@ -1696,6 +1696,10 @@ https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reag
 https://thehill.com/homenews/administration/6260339-kristi-noem-divorce-settlement-maiden-name
 https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return
 https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls
+https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne
+https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role
+https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday
+https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary
 https://thehill.com/homenews/analysis/6040221-democrats-leftist-win-senate-race
 https://thehill.com/homenews/analysis/6042626-treasury-secretary-bessent-buyback
 https://thehill.com/homenews/analysis/6057609-gop-campaign-centered-trump
@@ -3481,6 +3485,7 @@ https://thehill.com/homenews/house/6258394-democrats-split-gop-stock-ban
 https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contractors-rico
 https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang
 https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations
+https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing
 https://thehill.com/homenews/lgbtq/6044688-log-cabin-republicans-transgender-support-ends
 https://thehill.com/homenews/media/6040779-alina-habba-press-secretary-karoline-leavitt
 https://thehill.com/homenews/media/6045875-scott-jennings-press-secretary-reports
@@ -4070,6 +4075,7 @@ https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing
 https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal
 https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction
 https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing
+https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
 https://thehill.com/homenews/space/6067876-nasa-jared-isaacman-outlines-moon-base
@@ -4831,6 +4837,7 @@ https://thehill.com/newsletters/energy-environment/6249859-permitting-rule-vote-
 https://thehill.com/newsletters/energy-environment/6252825-house-sends-baaja-to-trumps-desk
 https://thehill.com/newsletters/energy-environment/6255599-epa-limits-state-authority-energy-projects
 https://thehill.com/newsletters/energy-environment/6258520-baaja-becomes-law
+https://thehill.com/newsletters/energy-environment/6260864-permitting-reform-expected-to-reshape-us-energy
 https://thehill.com/newsletters/healthcare/6042627-schwartz-recognizes-cdc-strife-in-first-talks-with-staff
 https://thehill.com/newsletters/healthcare/6044727-trump-eyes-vaccine-categories
 https://thehill.com/newsletters/healthcare/6048133-back-to-school-season-fuels-growing-measles-concerns
@@ -6669,6 +6676,7 @@ https://thehill.com/policy/defense/6257062-us-military-confidence-declines
 https://thehill.com/policy/defense/6258070-kuwait-vehicle-rollover-fatality
 https://thehill.com/policy/defense/6258514-leon-panetta-pete-hegseth-liability
 https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz
+https://thehill.com/policy/defense/6260886-army-plans-data-centers-bases
 https://thehill.com/policy/defense/overnights/6112699-gop-senators-dismay-trump-xi-welcome
 https://thehill.com/policy/energy-environment/5918384-tropical-tracker-timeline-of-the-2026-atlantic-hurricane-season
 https://thehill.com/policy/energy-environment/6040914-almanacs-release-predictions-for-fall-winter-but-can-you-trust-them
@@ -7918,6 +7926,7 @@ https://thehill.com/policy/technology/6258730-australia-rmit-university-new-font
 https://thehill.com/policy/technology/6260000-digital-id-underage-drinking-privacy
 https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know
 https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling
+https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked
 https://thehill.com/policy/transportation/6050209-tsa-phases-out-gold-program
 https://thehill.com/policy/transportation/6050669-uber-new-family-features-teen-accounts-stream-safety
 https://thehill.com/policy/transportation/6059553-google-maps-renames-lake-america
