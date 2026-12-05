@@ -1696,10 +1696,16 @@ https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reag
 https://thehill.com/homenews/administration/6260339-kristi-noem-divorce-settlement-maiden-name
 https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return
 https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls
+https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood
+https://thehill.com/homenews/administration/6260723-jd-vance-speech-republican-party-factions
 https://thehill.com/homenews/administration/6260913-trump-renames-california-forest-john-wayne
+https://thehill.com/homenews/administration/6260956-live-trump-press-secretary-army-execution
 https://thehill.com/homenews/administration/6260984-trump-hints-waltz-new-role
 https://thehill.com/homenews/administration/6260998-trump-pardons-billie-holiday
 https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary
+https://thehill.com/homenews/administration/6261238-katie-zacharia-mike-waltz-press-secretary
+https://thehill.com/homenews/administration/6261305-dan-holler-leaving-state-department
+https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary
 https://thehill.com/homenews/analysis/6040221-democrats-leftist-win-senate-race
 https://thehill.com/homenews/analysis/6042626-treasury-secretary-bessent-buyback
 https://thehill.com/homenews/analysis/6057609-gop-campaign-centered-trump
@@ -1754,6 +1760,7 @@ https://thehill.com/homenews/analysis/6243525-questions-democrats-thanksgiving-m
 https://thehill.com/homenews/analysis/6249544-irreplaceable-group-ai-moratorium
 https://thehill.com/homenews/analysis/6249760-nvidia-jensen-huang-republicans-trump
 https://thehill.com/homenews/analysis/6252446-trump-calls-eisenkot-as-netanyahu-falls
+https://thehill.com/homenews/analysis/6260720-senate-questions-jensen-huang-ai
 https://thehill.com/homenews/campaign/6022972-graham-wins-south-carolina-senate-primary
 https://thehill.com/homenews/campaign/6030474-live-results-oklahoma-gop-governor-primary-runoff
 https://thehill.com/homenews/campaign/6030475-live-results-south-carolina-live-results
@@ -3486,6 +3493,8 @@ https://thehill.com/homenews/house/6258472-lawmakers-trump-executive-order-contr
 https://thehill.com/homenews/house/6258689-gop-stutzman-doj-nvidia-charges-huang
 https://thehill.com/homenews/house/6259387-anthony-constantino-gop-senators-josh-hawley-john-kennedy-reputations
 https://thehill.com/homenews/house/6260900-read-huangs-over-250-page-testimony-from-his-closed-door-house-hearing
+https://thehill.com/homenews/house/6261187-house-ethics-clears-lance-gooden
+https://thehill.com/homenews/house/6261194-nvidia-ceo-jensen-huang-testimony
 https://thehill.com/homenews/lgbtq/6044688-log-cabin-republicans-transgender-support-ends
 https://thehill.com/homenews/media/6040779-alina-habba-press-secretary-karoline-leavitt
 https://thehill.com/homenews/media/6045875-scott-jennings-press-secretary-reports
@@ -4075,6 +4084,7 @@ https://thehill.com/homenews/senate/6258788-jensen-huang-warren-banking-hearing
 https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal
 https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction
 https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing
+https://thehill.com/homenews/senate/6260351-congress-government-funding-deadline
 https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
@@ -5384,6 +5394,7 @@ https://thehill.com/opinion/campaign/6251885-vice-president-presidential-struggl
 https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis
 https://thehill.com/opinion/campaign/6255058-governors-best-2028-candidates
 https://thehill.com/opinion/campaign/6257376-affordability-promises-empty-democrats
+https://thehill.com/opinion/campaign/6259923-spain-elections-vox-party-victory
 https://thehill.com/opinion/civil-rights/6042440-meaning-behind-woke-language
 https://thehill.com/opinion/civil-rights/6043787-business-refuses-service-religious-political-views
 https://thehill.com/opinion/civil-rights/6044413-debate-jewish-religion-race
@@ -5608,6 +5619,7 @@ https://thehill.com/opinion/education/6234029-scotus-academic-freedom-first-amen
 https://thehill.com/opinion/education/6243177-trump-irs-dei-crackdown
 https://thehill.com/opinion/education/6250569-democratic-school-voucher-policy-shift
 https://thehill.com/opinion/education/6251267-academic-freedom-at-risk
+https://thehill.com/opinion/education/6258667-teachers-unions-lies-democratic-affordability
 https://thehill.com/opinion/energy-environment/6047556-states-lead-clean-energy-transition
 https://thehill.com/opinion/energy-environment/6050929-iran-war-shifts-oil-traffic
 https://thehill.com/opinion/energy-environment/6055220-katrina-anniversary-fema-crisis
@@ -6002,6 +6014,7 @@ https://thehill.com/opinion/judiciary/6230702-trump-test-constitution
 https://thehill.com/opinion/judiciary/6241372-supreme-court-second-amendment
 https://thehill.com/opinion/judiciary/6248814-supreme-court-election-integrity
 https://thehill.com/opinion/judiciary/6251072-supreme-court-assault-weapons
+https://thehill.com/opinion/judiciary/6259147-congressional-investigations-legal-risk
 https://thehill.com/opinion/judiciary/supreme-court/6049783-voters-trust-court-recordings
 https://thehill.com/opinion/judiciary/supreme-court/6069206-scotus-paves-way-trump-order
 https://thehill.com/opinion/judiciary/supreme-court/6114201-thomas-supreme-court-legacy
@@ -6155,6 +6168,7 @@ https://thehill.com/opinion/national-security/6241424-vet-community-action-plan
 https://thehill.com/opinion/national-security/6241558-witkoff-courtship-russia-ukraine-war
 https://thehill.com/opinion/national-security/6246437-jensen-huang-testimony-chip-sales
 https://thehill.com/opinion/national-security/6254413-ukraine-defend-donbas-trump-peace
+https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives
 https://thehill.com/opinion/robbys-radar/6041771-cnn-erin-burnett-natalie-harp
 https://thehill.com/opinion/robbys-radar/6047297-data-centers-public-opposition
 https://thehill.com/opinion/robbys-radar/6049731-el-sayed-hasan-piker-distancing
@@ -6319,6 +6333,8 @@ https://thehill.com/opinion/technology/6249794-ai-data-center-moratoriums
 https://thehill.com/opinion/technology/6251489-vigilante-justice-social-media
 https://thehill.com/opinion/technology/6252437-bipartisan-tech-policy-opportunities
 https://thehill.com/opinion/technology/6257788-ai-stock-market-bubble-fallout
+https://thehill.com/opinion/technology/6258013-public-ownership-frontier-ai
+https://thehill.com/opinion/technology/6259928-ai-agents-digital-surveillance
 https://thehill.com/opinion/white-house/6036778-what-is-trump-afraid-we-will-see-about-how-the-tariffs-were-formulated
 https://thehill.com/opinion/white-house/6042186-trump-navy-war
 https://thehill.com/opinion/white-house/6042342-fda-food-safety-reform
@@ -6414,6 +6430,7 @@ https://thehill.com/opinion/white-house/6247903-bond-villains-real-world-corrupt
 https://thehill.com/opinion/white-house/6249643-trump-family-federal-contracts-investigation
 https://thehill.com/opinion/white-house/6250225-who-is-real-rino
 https://thehill.com/opinion/white-house/6254922-tomorrow-let-a-library-be-loud
+https://thehill.com/opinion/white-house/6260598-usaid-funding-deaths-trump-musk
 https://thehill.com/policy/6075420-vance-defends-tucker-carlson-friendship
 https://thehill.com/policy/6088373-snap-benefits-are-changing-in-october-what-to-know
 https://thehill.com/policy/6143341-new-rule-could-impact-your-next-delayed-or-canceled-flight
@@ -7131,6 +7148,7 @@ https://thehill.com/policy/healthcare/6257828-repealing-medicaid-cuts-costs-tril
 https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know
 https://thehill.com/policy/healthcare/6259642-us-uninsured-rate-increased
 https://thehill.com/policy/healthcare/6260696-paul-comer-hemp-ban-delay
+https://thehill.com/policy/healthcare/6261357-cdc-measles-health-alert-cases-rise
 https://thehill.com/policy/international/6040680-iran-minister-slams-trump-economic-dday
 https://thehill.com/policy/international/6042225-rubio-cuba-sanctions
 https://thehill.com/policy/international/6043090-iran-reaction-us-sanctions-trump-administration-war
@@ -7926,7 +7944,9 @@ https://thehill.com/policy/technology/6258730-australia-rmit-university-new-font
 https://thehill.com/policy/technology/6260000-digital-id-underage-drinking-privacy
 https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know
 https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling
+https://thehill.com/policy/technology/6260595-nvidia-ceo-congress-tech-divide
 https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked
+https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing
 https://thehill.com/policy/transportation/6050209-tsa-phases-out-gold-program
 https://thehill.com/policy/transportation/6050669-uber-new-family-features-teen-accounts-stream-safety
 https://thehill.com/policy/transportation/6059553-google-maps-renames-lake-america
@@ -8326,6 +8346,8 @@ https://thehill.com/regulation/court-battles/6259064-john-bolton-sentenced-priso
 https://thehill.com/regulation/court-battles/6259760-judge-reverses-kennedy-center-closure
 https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction
 https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan
+https://thehill.com/regulation/court-battles/6261242-court-denies-nidal-hasan-delay
+https://thehill.com/regulation/court-battles/6261275-luigi-mangione-25-year-sentence-judge
 https://thehill.com/the-120/6205327-jeffries-democrat-house-majority-tests
 https://thehill.com/the-120/6208488-burchett-seeks-blackburn-senate-seat
 https://thehill.com/the-120/6208712-murkowski-seeks-senate-appropriations-ranking

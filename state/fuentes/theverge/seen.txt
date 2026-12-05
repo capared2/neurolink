@@ -590,6 +590,7 @@ https://theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-ru
 https://theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
 https://theverge.com/ai-artificial-intelligence/1050386/the-wall-street-journals-parent-company-and-brave-end-ai-scraping-dispute
 https://theverge.com/ai-artificial-intelligence/1050639/amazon-ban-ai-toys-but-not-eiliko-after-verge-expose
+https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1080,6 +1081,7 @@ https://theverge.com/entertainment/1049607/a-new-look-and-a-new-date
 https://theverge.com/entertainment/1049734/skydance-is-reportedly-getting-ready-for-massive-job-cuts
 https://theverge.com/entertainment/1050313/ray-gunn-review-netflix
 https://theverge.com/entertainment/1050339/last-bandcamp-friday-2026
+https://theverge.com/entertainment/1050453/solitaire-games-2026
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
 https://theverge.com/entertainment/845459/disclosure-day-spielberg-trailer-release-date
@@ -1526,6 +1528,7 @@ https://theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders
 https://theverge.com/gadgets/1050356/sk-hynix-has-scrapped-plans-for-its-45-million-nand-flash-memory-factory-in-new-york
 https://theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale
 https://theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm
+https://theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -1863,6 +1866,7 @@ https://theverge.com/games/1050113/valve-steam-next-fest-canceled
 https://theverge.com/games/1050183/game-informer-has-officially-approached-gamestop-about-acquiring-the-game-informer-vault
 https://theverge.com/games/1050391/rockstar-is-releasing-another-gta-album-and-larry-latenights-addicted-is-the-lead-single
 https://theverge.com/games/1050631/valnet-is-rolling-out-an-ai-editorial-system-to-its-gamerant-video-game-site-and-writers-must-perform-for-extra-pay
+https://theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
 https://theverge.com/games/684957/splitgate-2-hat-apology
@@ -2477,6 +2481,7 @@ https://theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-age
 https://theverge.com/podcast/1047927/newsletter-business-death-substack-vergecast
 https://theverge.com/podcast/1048816/custom-domains-gmail-email-vergecast
 https://theverge.com/podcast/1049323/ai-industry-slowdown-anthropic-encryption-vergecast
+https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
 https://theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute
 https://theverge.com/podcast/882021/hank-green-complexly-non-profit-youtube-ai-algorithms-interview
 https://theverge.com/podcast/889177/prediction-markets-news-gambling-polymarket-kalshi-iran-war-regulation
@@ -4032,9 +4037,11 @@ https://theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-se
 https://theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping
 https://theverge.com/tech/1050289/group-whatsapp-messages-now-let-you-chat-with-third-party-apps
 https://theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+https://theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview
 https://theverge.com/tech/1050331/takara-tomy-tomytec-die-cast-car-display-treadmill-led-lighting
 https://theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets
 https://theverge.com/tech/1050509/commodore-launched-a-mobile-service-for-its-retro-flip-phone
+https://theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer
 https://theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
 https://theverge.com/tech/1050826/nvidia-delayed-filing-its-quarterly-10-q-report
 https://theverge.com/tech/1050897/the-transcript-of-jensen-huangs-house-hearing-has-been-released
