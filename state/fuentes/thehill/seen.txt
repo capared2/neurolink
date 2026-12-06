@@ -428,6 +428,7 @@ https://thehill.com/business/6256191-november-layoffs-71-percent-increase-data-s
 https://thehill.com/business/6257618-us-november-jobs-data
 https://thehill.com/business/6258456-goldman-sachs-report-rising-costs-congress
 https://thehill.com/business/6259359-americans-gift-spending-steady
+https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants
 https://thehill.com/business/agriculture/6052290-ranchers-protest-foreign-imported-beef
 https://thehill.com/business/agriculture/6160126-farmers-to-get-one-time-payments-from-8-billion-program-trump-says-what-to-know
 https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful
@@ -1710,6 +1711,9 @@ https://thehill.com/homenews/administration/6261305-dan-holler-leaving-state-dep
 https://thehill.com/homenews/administration/6261425-who-mike-waltz-new-press-secretary
 https://thehill.com/homenews/administration/6261530-newsom-trump-death-row-clash
 https://thehill.com/homenews/administration/6261761-fort-hood-attorney-barbaric
+https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms
+https://thehill.com/homenews/administration/6262051-ag-blames-middlemen-ai-chips
+https://thehill.com/homenews/administration/6262198-todd-blanche-no-evidence-nvidia-breaking-law
 https://thehill.com/homenews/analysis/6040221-democrats-leftist-win-senate-race
 https://thehill.com/homenews/analysis/6042626-treasury-secretary-bessent-buyback
 https://thehill.com/homenews/analysis/6057609-gop-campaign-centered-trump
@@ -2897,6 +2901,8 @@ https://thehill.com/homenews/campaign/6255735-stevens-defends-rogers-endorsement
 https://thehill.com/homenews/campaign/6257877-democrat-unseats-republican-ny-senate
 https://thehill.com/homenews/campaign/6258365-south-carolina-primary-shifting-dynamics
 https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair
+https://thehill.com/homenews/campaign/6261954-fec-scrutinizes-run-aoc-pac
+https://thehill.com/homenews/campaign/6262205-ny-democrats-potential-successors
 https://thehill.com/homenews/campaign/data-nerds/6040929-democratic-socialist-angie-nixon-florida-upset-what-to-know-discussion
 https://thehill.com/homenews/campaign/data-nerds/6054870-democratic-party-senate-control-division-2026-midterms-discussion
 https://thehill.com/homenews/campaign/data-nerds/6068929-abdul-el-sayed-democratic-tensions-michigan-senate-race-discussion
@@ -4092,6 +4098,13 @@ https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvid
 https://thehill.com/homenews/senate/6260351-congress-government-funding-deadline
 https://thehill.com/homenews/senate/6260933-ted-cruz-defends-huang-nvidia-senate
 https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement
+https://thehill.com/homenews/senate/6261923-abdul-elsayed-crown-publishing-book
+https://thehill.com/homenews/senate/6261971-el-sayed-schumer-legacy
+https://thehill.com/homenews/senate/6261996-kennedy-accuses-commerce-nvidia-leak
+https://thehill.com/homenews/senate/6262083-van-hollen-praises-schumer-retirement
+https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement
+https://thehill.com/homenews/senate/6262228-obama-aoc-mamdani-react-schumer
+https://thehill.com/homenews/senate/6262335-mark-warner-commends-schumer-retirement
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
 https://thehill.com/homenews/space/6067876-nasa-jared-isaacman-outlines-moon-base
@@ -5402,6 +5415,7 @@ https://thehill.com/opinion/campaign/6251885-vice-president-presidential-struggl
 https://thehill.com/opinion/campaign/6255036-healthcare-midterm-loss-analysis
 https://thehill.com/opinion/campaign/6255058-governors-best-2028-candidates
 https://thehill.com/opinion/campaign/6257376-affordability-promises-empty-democrats
+https://thehill.com/opinion/campaign/6258087-rat-poison-wildlife-epidemic
 https://thehill.com/opinion/campaign/6259923-spain-elections-vox-party-victory
 https://thehill.com/opinion/civil-rights/6042440-meaning-behind-woke-language
 https://thehill.com/opinion/civil-rights/6043787-business-refuses-service-religious-political-views
@@ -5628,6 +5642,7 @@ https://thehill.com/opinion/education/6243177-trump-irs-dei-crackdown
 https://thehill.com/opinion/education/6250569-democratic-school-voucher-policy-shift
 https://thehill.com/opinion/education/6251267-academic-freedom-at-risk
 https://thehill.com/opinion/education/6258667-teachers-unions-lies-democratic-affordability
+https://thehill.com/opinion/education/6259735-congress-renew-higher-education
 https://thehill.com/opinion/energy-environment/6047556-states-lead-clean-energy-transition
 https://thehill.com/opinion/energy-environment/6050929-iran-war-shifts-oil-traffic
 https://thehill.com/opinion/energy-environment/6055220-katrina-anniversary-fema-crisis
@@ -5676,6 +5691,7 @@ https://thehill.com/opinion/energy-environment/6245867-senate-permitting-reform-
 https://thehill.com/opinion/energy-environment/6248571-senate-holds-energy-firewall
 https://thehill.com/opinion/energy-environment/6253163-governors-energy-affordability-strategies
 https://thehill.com/opinion/energy-environment/6255864-all-of-the-above-energy-future
+https://thehill.com/opinion/energy-environment/6261068-congress-public-lands-reform
 https://thehill.com/opinion/finance/6039678-billionaire-wealth-wealth-inequality
 https://thehill.com/opinion/finance/6043925-female-earnings-separation-risk
 https://thehill.com/opinion/finance/6044493-housing-supply-unlock-tax-cuts
@@ -5827,6 +5843,7 @@ https://thehill.com/opinion/healthcare/6252989-ben-sasse-rasonque-drug-resistanc
 https://thehill.com/opinion/healthcare/6254324-aca-healthcare-affordability-crisis
 https://thehill.com/opinion/healthcare/6255693-patients-deserve-price-tags-act
 https://thehill.com/opinion/healthcare/6258884-healthcare-single-payer-risks
+https://thehill.com/opinion/healthcare/6260819-np-physician-shortage-laws
 https://thehill.com/opinion/immigration/6039522-reducing-immigration-litigation-hostility
 https://thehill.com/opinion/immigration/6053193-mega-master-calendar-hearings-impact
 https://thehill.com/opinion/immigration/6058430-florida-mandatory-death-penalty
@@ -6343,6 +6360,7 @@ https://thehill.com/opinion/technology/6252437-bipartisan-tech-policy-opportunit
 https://thehill.com/opinion/technology/6257788-ai-stock-market-bubble-fallout
 https://thehill.com/opinion/technology/6258013-public-ownership-frontier-ai
 https://thehill.com/opinion/technology/6259245-kalshi-time-person-year
+https://thehill.com/opinion/technology/6259861-musk-space-data-center-controversy
 https://thehill.com/opinion/technology/6259928-ai-agents-digital-surveillance
 https://thehill.com/opinion/white-house/6036778-what-is-trump-afraid-we-will-see-about-how-the-tariffs-were-formulated
 https://thehill.com/opinion/white-house/6042186-trump-navy-war
@@ -6705,6 +6723,7 @@ https://thehill.com/policy/defense/6260282-these-4-hangups-could-derail-defense-
 https://thehill.com/policy/defense/6260770-us-f16-pilot-rescued-hormuz
 https://thehill.com/policy/defense/6260886-army-plans-data-centers-bases
 https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire
+https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending
 https://thehill.com/policy/defense/overnights/6112699-gop-senators-dismay-trump-xi-welcome
 https://thehill.com/policy/energy-environment/5918384-tropical-tracker-timeline-of-the-2026-atlantic-hurricane-season
 https://thehill.com/policy/energy-environment/6040914-almanacs-release-predictions-for-fall-winter-but-can-you-trust-them
@@ -6741,6 +6760,7 @@ https://thehill.com/policy/energy-environment/6067549-lutnick-ai-data-centers-wa
 https://thehill.com/policy/energy-environment/6069104-texas-cbp-trump-border-wall-big-bend
 https://thehill.com/policy/energy-environment/6069608-why-the-golf-industry-largely-supports-permanent-daylight-saving-time
 https://thehill.com/policy/energy-environment/6069727-patagonia-joins-national-monuments-lawsuit
+https://thehill.com/policy/energy-environment/6069880-what-the-2026-super-el-nino-means-for-weather-in-2027
 https://thehill.com/policy/energy-environment/6070202-trump-dc-arch-interior
 https://thehill.com/policy/energy-environment/6070479-forest-service-closes-research-sites
 https://thehill.com/policy/energy-environment/6071197-epa-clean-water-act-western-water
@@ -6911,6 +6931,7 @@ https://thehill.com/policy/energy-environment/6257867-nj-turns-away-russian-dies
 https://thehill.com/policy/energy-environment/6258388-burgum-public-land-sales-new-housing
 https://thehill.com/policy/energy-environment/6260703-bipartisan-permitting-reform-baaja-power-bills-environment
 https://thehill.com/policy/energy-environment/6261705-iowa-army-munitions-blast-results
+https://thehill.com/policy/energy-environment/6262295-sarah-huckabee-sanders-state-of-emergency-arkansas-tornado
 https://thehill.com/policy/healthcare/6036144-cases-of-scromiting-condition-tied-to-cannabis-use-spike-among-teens-young-adults-new-study
 https://thehill.com/policy/healthcare/6041007-blueberry-recall-fda-publix
 https://thehill.com/policy/healthcare/6041051-cdc-salmonella-jalapeno-outbreak
@@ -7478,6 +7499,9 @@ https://thehill.com/policy/international/6249815-iran-threatens-break-hormuz-blo
 https://thehill.com/policy/international/6252331-eisenkot-israel-government-formation-plans
 https://thehill.com/policy/international/6252624-europe-right-wing-trump-mixed-blessing
 https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20
+https://thehill.com/policy/international/6259445-trump-duterte-icc-trial-impact
+https://thehill.com/policy/international/6262044-waltz-trump-russia-ukraine-war
+https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion
 https://thehill.com/policy/national-security/6049802-cia-director-ratcliffe-moscow-visit
 https://thehill.com/policy/national-security/6056134-senators-oppose-ice-shocking-gloves
 https://thehill.com/policy/national-security/6059574-homan-ice-bus-stop-arrests

@@ -592,6 +592,8 @@ https://theverge.com/ai-artificial-intelligence/1050386/the-wall-street-journals
 https://theverge.com/ai-artificial-intelligence/1050639/amazon-ban-ai-toys-but-not-eiliko-after-verge-expose
 https://theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 https://theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party
+https://theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music
+https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1084,6 +1086,7 @@ https://theverge.com/entertainment/1049734/skydance-is-reportedly-getting-ready-
 https://theverge.com/entertainment/1050313/ray-gunn-review-netflix
 https://theverge.com/entertainment/1050339/last-bandcamp-friday-2026
 https://theverge.com/entertainment/1050453/solitaire-games-2026
+https://theverge.com/entertainment/1051087/what-was-your-most-played-album-and-song-of-the-year
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
 https://theverge.com/entertainment/845459/disclosure-day-spielberg-trailer-release-date
@@ -1093,6 +1096,7 @@ https://theverge.com/entertainment/877906/mewgenics-steam-sales-edmund-mcmillen-
 https://theverge.com/entertainment/883947/resident-evil-requiem-review-ps5-xbox-switch-2
 https://theverge.com/entertainment/885432/reigns-the-witcher-interview-steam-iphone-android
 https://theverge.com/entertainment/891979/project-hail-mary-review-ryan-gosling
+https://theverge.com/entertainment/895065/sotomayor-wabi-sabi-review
 https://theverge.com/entertainment/897923/ghost-in-the-machine-valerie-veatch-interview
 https://theverge.com/entertainment/907293/netflix-playground-kids-games-app
 https://theverge.com/entertainment/911521/spider-man-beyond-the-spider-verse-is-still-coming-next-summer
@@ -1100,6 +1104,7 @@ https://theverge.com/entertainment/913387/some-fresh-playdate-news
 https://theverge.com/entertainment/915027/deezer-ai-music-daily-uploads
 https://theverge.com/entertainment/915891/titanium-court-review-indie-game
 https://theverge.com/entertainment/917462/saros-review-ps5
+https://theverge.com/entertainment/918826/tomora-come-closer-review-90s-dance-music
 https://theverge.com/entertainment/918901/is-letterboxd-looking-for-a-new-owner
 https://theverge.com/entertainment/922503/netflix-heads-to-narnia-next-year
 https://theverge.com/entertainment/928395/spotify-20th-anniversary-wrapped-recap
@@ -3989,6 +3994,7 @@ https://theverge.com/tech/1048128/threads-vote-new-communities
 https://theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl
 https://theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on
 https://theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps
+https://theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps`
 https://theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor
 https://theverge.com/tech/1048365/meta-irl-local-events-app
 https://theverge.com/tech/1048395/google-ai-search-roadmap-report
@@ -4048,6 +4054,9 @@ https://theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-
 https://theverge.com/tech/1050826/nvidia-delayed-filing-its-quarterly-10-q-report
 https://theverge.com/tech/1050897/the-transcript-of-jensen-huangs-house-hearing-has-been-released
 https://theverge.com/tech/1050940/yo-social-app-back
+https://theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review
+https://theverge.com/tech/1051071/meta-has-removed-over-1-5-million-underage-accounts-in-australia
+https://theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
@@ -4372,6 +4381,7 @@ https://theverge.com/tech/979421/ifixit-samsung-galaxy-z-fold-8-hinge
 https://theverge.com/tech/979466/microsoft-copilot-365-app-unified-experience
 https://theverge.com/tech/979516/matic-cues-robot-vacuum-gesture-control-hands-on-review
 https://theverge.com/tech/979602/here-we-go-with-the-fake-moon-pictures-again
+https://theverge.com/tech/979646/meta-has-removed-over-750000-underage-accounts-in-australia
 https://theverge.com/tech/979735/gemini-spark-is-now-powered-by-googles-upgraded-flash-model
 https://theverge.com/tech/979850/ohsnap-snap-grip-stand-review
 https://theverge.com/tech/979869/flock-alpr-ai-surveillance-protest-privacy
