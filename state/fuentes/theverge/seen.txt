@@ -607,6 +607,8 @@ https://theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-
 https://theverge.com/ai-artificial-intelligence/1051618/is-the-nsa-secretly-trying-to-slow-down-ai
 https://theverge.com/ai-artificial-intelligence/1051668/ted-sarandos-said-david-fincher-used-ai-in-cliff-booth-for-things-he-couldnt-have-done-without-it
 https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright
+https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+https://theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1570,6 +1572,7 @@ https://theverge.com/gadgets/1051629/tenku-pico-5-mini-pc-like-thick-phone-or-ta
 https://theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale
 https://theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox
 https://theverge.com/gadgets/1051848/the-latest-fairphones-just-got-a-price-hike-in-europe
+https://theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -1915,12 +1918,15 @@ https://theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike
 https://theverge.com/games/1051753/roblox-build-ai-game-making-tool-us
 https://theverge.com/games/1051789/gamestop-relisted-the-game-informer-vault-on-ebay-after-it-was-pulled-last-week
 https://theverge.com/games/1052079/disney-plus-is-getting-video-game-inspired-content-from-creators
+https://theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game
+https://theverge.com/games/1052315/sony-playstation-disc-games-order-deadline
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
 https://theverge.com/games/684957/splitgate-2-hat-apology
 https://theverge.com/games/777653/silksong-impressions-team-cherry-metroidvania-sherma-is-cool
 https://theverge.com/games/805679/dispatch-review-steam-ps5
 https://theverge.com/games/816118/valve-steam-frame-vr-headset-streaming-arm-steamos-hands-on
+https://theverge.com/games/817997/lumines-arise-review-ps5-steam
 https://theverge.com/games/819080/valve-brings-back-steam-machines-steam-os-steam-frame-news-announcements
 https://theverge.com/games/843260/tomb-raider-catalyst-trailer-tomb-raider-atlantis
 https://theverge.com/games/848449/nex-playground-review-nintendo-wii-microsoft-kinect-motion-tracking-camera
@@ -2213,6 +2219,7 @@ https://theverge.com/news/1049376/arc-raiders-xbox-game-pass
 https://theverge.com/news/1049488/microsoft-build-san-francisco-2027
 https://theverge.com/news/1050297/bbc-iplayer-apple-tv-4k-support
 https://theverge.com/news/1051349/xbox-account-google-apple-support-sign-in
+https://theverge.com/news/1052007/data-center-coalition-standards
 https://theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs
 https://theverge.com/news/599220/it-m
 https://theverge.com/news/604996/elon-musk-trump-doge-usaid-treasury-payments
@@ -2541,9 +2548,11 @@ https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-
 https://theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute
 https://theverge.com/podcast/1051205/apple-ipad-version-history
 https://theverge.com/podcast/1051223/2027-tech-predictions-vergecast
+https://theverge.com/podcast/1052662/phone-history-telephone-vergecast
 https://theverge.com/podcast/882021/hank-green-complexly-non-profit-youtube-ai-algorithms-interview
 https://theverge.com/podcast/889177/prediction-markets-news-gambling-polymarket-kalshi-iran-war-regulation
 https://theverge.com/podcast/905198/meta-lawsuits-facebook-instagram-youtube-social-media-addiction-section-230
+https://theverge.com/podcast/910725/western-electric-500-att-version-history
 https://theverge.com/podcast/911753/sam-altman-openai-ronan-farrow-new-yorker-feature-trust-liar-ai-industry
 https://theverge.com/podcast/969231/samsung-unpacked-2026-vergecast-livestream
 https://theverge.com/podcast/971627/ai-smartphones-openai-vergecast
@@ -2973,6 +2982,7 @@ https://theverge.com/science/1045688/iran-starlink-war
 https://theverge.com/science/1048539/spacex-rebrands-cursor-to-grok-build
 https://theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook
 https://theverge.com/science/1051726/nasa-roman-space-telescope-photos
+https://theverge.com/science/1052349/laurene-powell-jobs-apple-climate-change
 https://theverge.com/science/786067/clippers-kawhi-leonard-salary-cap-investigation-carbon-credit-climate-change
 https://theverge.com/science/839303/rfk-jr-s-vaccine-committee-says-hepatitis-b-shot-can-wait
 https://theverge.com/science/903949/delta-signs-with-amazon-not-starlink
@@ -3062,6 +3072,7 @@ https://theverge.com/streaming/1039096/youtube-social-media-addiction-school-dis
 https://theverge.com/streaming/1047902/youtube-video-recap-2026-features
 https://theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch
 https://theverge.com/streaming/1049530/youtube-tv-price-increase
+https://theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube
 https://theverge.com/streaming/862738/fallout-shelter-reality-show-amazon-prime-video
 https://theverge.com/streaming/873416/piracy-streaming-boxes
 https://theverge.com/streaming/889973/netflix-ben-affleck-interpositive-ai
@@ -4143,6 +4154,9 @@ https://theverge.com/tech/1051903/nintendo-music-2026-year-in-review-streaming-g
 https://theverge.com/tech/1051923/astronaut-anil-menon-iss-space-station-st-jude-marathon-treadmill-space
 https://theverge.com/tech/1052003/canva-cora-ai-agent-launch
 https://theverge.com/tech/1052011/8bitdo-sn30-pro-2-4g-wireless-gamepad-tmr-drift-resistant-thumbsticks
+https://theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj
+https://theverge.com/tech/1052352/apple-robot-homeview
+https://theverge.com/tech/1052490/online-casino-stake-is-winding-down-in-the-us
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
