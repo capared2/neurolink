@@ -85,6 +85,7 @@ https://theverge.com/2021/8/9/22617356/sony-crunchyroll-att-funimation-acquisiti
 https://theverge.com/2021/9/1/22652655/qualcomm-aptx-lossless-announced-snapdragon-sound
 https://theverge.com/2021/9/14/22673497/tesla-nhtsa-autopilot-investigation-data-ford-gm-vw-toyota
 https://theverge.com/2021/9/18/22678226/castlevania-grimoire-of-souls-apple-arcade-michiru-yamane
+https://theverge.com/2021/9/9/22665460/star-wars-knights-of-the-old-republic-remake-ps5-darth-revan
 https://theverge.com/2022/1/26/22902930/valve-steam-deck-release-date-gaming-handheld-pc
 https://theverge.com/2022/1/4/22858926/tp-link-archer-axe200-omni-wifi-6e-ces-2022
 https://theverge.com/2022/10/28/23427137/elon-musk-twitter-matt-levine-money-stuff
@@ -107,6 +108,7 @@ https://theverge.com/2022/5/5/23058295/elon-musk-twitter-funding-qatar-larry-ell
 https://theverge.com/2022/6/13/23165727/amazon-drone-delivery-pilot-lockeford-faa
 https://theverge.com/2022/6/9/23161624/meta-portal-pivot-business-product
 https://theverge.com/2022/7/8/23200141/elon-musk-shivon-zilis-twins-twitter
+https://theverge.com/2022/8/22/23317285/star-wars-knights-of-the-old-republic-kotor-remake-developer-saber-interactive-aspyr-media-ps5-pc
 https://theverge.com/2022/8/30/23328977/google-open-source-bug-bounty-supply-chain-hacks-dependencies
 https://theverge.com/2022/9/15/23355197/blade-runner-tv-show-series-2099-amazon-prime-video
 https://theverge.com/2022/9/20/23363085/ea-marvel-iron-man-game-motive-studio
@@ -611,6 +613,7 @@ https://theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptog
 https://theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now
 https://theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms
 https://theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing
+https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -620,6 +623,7 @@ https://theverge.com/ai-artificial-intelligence/795171/openai-devday-sam-altman-
 https://theverge.com/ai-artificial-intelligence/822011/coreweave-debt-data-center-ai
 https://theverge.com/ai-artificial-intelligence/848988/nvidia-chip-loans-coreweave-gpu-debt-ai-neocloud
 https://theverge.com/ai-artificial-intelligence/855832/grok-undressing-children-csam-law-x-elon-musk
+https://theverge.com/ai-artificial-intelligence/857640/openai-launches-chatgpt-health-connect-medical-records
 https://theverge.com/ai-artificial-intelligence/867947/openai-president-greg-brockman-trump-super-pac
 https://theverge.com/ai-artificial-intelligence/877148/openai-chatgpt-advertisers-target-adobe-audible
 https://theverge.com/ai-artificial-intelligence/883243/anthropic-claude-deepseek-china-ai-distillation
@@ -1117,7 +1121,9 @@ https://theverge.com/entertainment/1052049/kong-got-an-upgrade
 https://theverge.com/entertainment/1052061/amazon-kai-cenat-twitch-prime-video-deal
 https://theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce
 https://theverge.com/entertainment/1052757/vevo-shutting-down-2027
+https://theverge.com/entertainment/1052942/dune-part-three-review
 https://theverge.com/entertainment/1052985/cunk-on-aliens
+https://theverge.com/entertainment/1053469/the-nba-and-gambling-continued
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
 https://theverge.com/entertainment/839591/man-men-shannon-thompson-interview
@@ -1933,6 +1939,8 @@ https://theverge.com/games/1052315/sony-playstation-disc-games-order-deadline
 https://theverge.com/games/1052614/get-a-damn-fine-cup-of-coffee-ready
 https://theverge.com/games/1053110/xbox-shipped-more-than-50-console-improvements-this-year
 https://theverge.com/games/1053277/gta-vis-multiplayer-mode-could-be-a-ways-out
+https://theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott
+https://theverge.com/games/1053537/the-xbox-store-just-leaked-the-star-wars-kotor-remake-trailer
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
 https://theverge.com/games/684957/splitgate-2-hat-apology
@@ -1941,6 +1949,7 @@ https://theverge.com/games/805679/dispatch-review-steam-ps5
 https://theverge.com/games/816118/valve-steam-frame-vr-headset-streaming-arm-steamos-hands-on
 https://theverge.com/games/817997/lumines-arise-review-ps5-steam
 https://theverge.com/games/819080/valve-brings-back-steam-machines-steam-os-steam-frame-news-announcements
+https://theverge.com/games/840004/skate-story-review-switch-steam-ps5
 https://theverge.com/games/843260/tomb-raider-catalyst-trailer-tomb-raider-atlantis
 https://theverge.com/games/848449/nex-playground-review-nintendo-wii-microsoft-kinect-motion-tracking-camera
 https://theverge.com/games/871320/qa-workers-at-blizzard-have-ratified-a-union-contract-with-microsoft
@@ -2235,6 +2244,7 @@ https://theverge.com/news/1051349/xbox-account-google-apple-support-sign-in
 https://theverge.com/news/1052007/data-center-coalition-standards
 https://theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs
 https://theverge.com/news/1052684/googles-year-in-search-2026-trending-list
+https://theverge.com/news/1052753/nvidia-reflex-2-release-date-the-finals
 https://theverge.com/news/1052907/microsoft-advanced-shader-delivery-steam-support
 https://theverge.com/news/1052965/xbox-back-compat-games-pc
 https://theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows
@@ -4193,6 +4203,9 @@ https://theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks
 https://theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare
 https://theverge.com/tech/1052944/fcc-6g-now-hype-cycle
 https://theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss
+https://theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered
+https://theverge.com/tech/1053419/jensen-huangs-new-annual-base-salary-is-1
+https://theverge.com/tech/1053532/the-eu-gets-a-step-closer-to-a-digital-euro
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops

@@ -72,6 +72,7 @@ https://nbcnews.com/business/corporations/megaspeed-denies-working-chinese-natio
 https://nbcnews.com/business/corporations/meta-trial-facebook-instagram-begins-rcna593146
 https://nbcnews.com/business/corporations/microsoft-offers-buyouts-60000-employees-rcna605765
 https://nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878
+https://nbcnews.com/business/corporations/nvidia-cuts-jensen-huangs-salary-1-acknowledges-probes-rcna613779
 https://nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061
 https://nbcnews.com/business/corporations/nvidia-post-jensen-huang-kress-earnings-rcna609782
 https://nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331
@@ -86,6 +87,7 @@ https://nbcnews.com/business/economy/bessent-iran-sanctions-d-day-rcna594103
 https://nbcnews.com/business/economy/bessent-treasury-bonds-repurchase-rcna596819
 https://nbcnews.com/business/economy/canada-tariffs-trump-carney-rcna596573
 https://nbcnews.com/business/economy/canada-trade-tariffs-trump-maine-midterms-rcna605906
+https://nbcnews.com/business/economy/cpi-preview-federal-reserve-inflation-rcna613368
 https://nbcnews.com/business/economy/dutch-central-bank-shifts-billions-gold-north-america-rcna595862
 https://nbcnews.com/business/economy/economic-crunch-ahead-elections-crunch-rcna603569
 https://nbcnews.com/business/economy/existing-home-sales-tumble-nearly-16-year-low-rcna613705
@@ -894,6 +896,7 @@ https://nbcnews.com/news/us-news/artist-betye-saar-whose-work-reflects-black-ide
 https://nbcnews.com/news/us-news/ashley-st-clair-wont-silenced-elon-musk-rcna603944
 https://nbcnews.com/news/us-news/asu-hockey-coach-put-leave-hospitalized-player-unlikely-recover-family-rcna600720
 https://nbcnews.com/news/us-news/atlanta-falcons-show-eyebrow-raising-retro-image-social-media-rcna605083
+https://nbcnews.com/news/us-news/attack-chinese-nail-salon-owner-nyc-was-hate-crime-mayor-says-rcna613776
 https://nbcnews.com/news/us-news/au-pair-murders-brendan-banfield-juliana-peres-magalhaes-rcna266291
 https://nbcnews.com/news/us-news/authorities-identify-5-victims-killed-amazon-branded-cargo-plane-overr-rcna596599
 https://nbcnews.com/news/us-news/award-winning-kashmiri-filmmaker-detained-us-immigration-authorities-rcna602239
@@ -923,6 +926,7 @@ https://nbcnews.com/news/us-news/bodycam-video-shows-aftermath-fatal-shooting-na
 https://nbcnews.com/news/us-news/boeing-identifies-737-max-software-glitch-affecting-landing-navigation-rcna599993
 https://nbcnews.com/news/us-news/bond-denied-south-carolina-man-accused-burying-11-month-old-son-alive-rcna609122
 https://nbcnews.com/news/us-news/boston-bound-delta-flight-makes-emergency-landing-portugal-smoke-cabin-rcna600190
+https://nbcnews.com/news/us-news/boyfriend-convicted-shooting-death-university-wisconsin-whitewater-gym-rcna613845
 https://nbcnews.com/news/us-news/brazilian-tourist-killed-roof-frank-lloyd-wright-home-rcna604918
 https://nbcnews.com/news/us-news/british-rock-band-oasis-announce-38-date-tour-2027-rcna597861
 https://nbcnews.com/news/us-news/bronx-man-allegedly-threw-mom-baby-15th-floor-balcony-arrested-rcna602323
@@ -1021,6 +1025,7 @@ https://nbcnews.com/news/us-news/cornell-university-police-made-drug-arrest-hour
 https://nbcnews.com/news/us-news/costa-rican-man-complained-lack-care-diabetes-death-ice-custody-family-rcna599374
 https://nbcnews.com/news/us-news/costco-brand-whipped-cream-recalled-rcna609344
 https://nbcnews.com/news/us-news/courts-order-ice-not-deport-man-spent-43-years-prison-murder-case-over-rcna242389
+https://nbcnews.com/news/us-news/cousin-chinese-chef-killed-new-york-says-family-struggling-rcna613850
 https://nbcnews.com/news/us-news/cpi-inflation-report-pope-leo-lung-cancer-morning-rundown-rcna603409
 https://nbcnews.com/news/us-news/crashed-learjets-20-year-old-co-pilot-remembered-early-love-flying-rcna607052
 https://nbcnews.com/news/us-news/crews-work-restore-power-thousands-lala-raked-hawaii-rcna593291
@@ -1822,6 +1827,7 @@ https://nbcnews.com/news/us-news/two-arrested-connection-nycs-sewer-emergence-rc
 https://nbcnews.com/news/us-news/two-arrested-death-snl-writers-missing-sister-rcna606653
 https://nbcnews.com/news/us-news/two-dead-35-wounded-shooting-georgia-block-party-rcna601419
 https://nbcnews.com/news/us-news/two-injured-taxiing-planes-collide-miami-airport-rcna608962
+https://nbcnews.com/news/us-news/two-sex-abuse-survivors-allege-lawsuit-groups-covered-cesar-chavez-rcna613836
 https://nbcnews.com/news/us-news/two-skydivers-die-colliding-southern-california-rcna607964
 https://nbcnews.com/news/us-news/two-street-vendors-identified-victims-la-metro-station-crash-rcna609119
 https://nbcnews.com/news/us-news/two-texas-mosques-are-damaged-fires-leading-calls-hate-crime-investiga-rcna612283
@@ -2231,9 +2237,11 @@ https://nbcnews.com/politics/congress/house-leave-early-punting-hegseth-impeachm
 https://nbcnews.com/politics/congress/house-leon-black-contempt-of-congress-jeffrey-epstein-probe-rcna598186
 https://nbcnews.com/politics/congress/house-minority-leader-hakeem-jeffries-hard-yes-impeaching-hegseth-rcna608137
 https://nbcnews.com/politics/congress/house-panel-votes-hold-epstein-associate-leon-black-contempt-subpoenas-rcna598006
+https://nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818
 https://nbcnews.com/politics/congress/house-passes-bill-shield-consumers-data-center-price-hikes-energy-rcna597683
 https://nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247
 https://nbcnews.com/politics/congress/house-passes-russia-sanctions-bill-named-lindsey-graham-sending-trump-rcna598124
+https://nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682
 https://nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341
 https://nbcnews.com/politics/congress/house-republican-report-epstein-justice-department-investigation-trump-rcna608548
 https://nbcnews.com/politics/congress/house-returns-five-weeks-away-top-priority-avoid-government-shutdown-rcna594745
@@ -2262,6 +2270,7 @@ https://nbcnews.com/politics/congress/maryland-rep-andy-harris-threatens-prosecu
 https://nbcnews.com/politics/congress/mitch-mcconnell-returns-senate-three-month-absence-rcna597815
 https://nbcnews.com/politics/congress/new-stock-trading-restrictions-congress-president-show-signs-life-rcna612248
 https://nbcnews.com/politics/congress/obama-says-democrats-clear-plan-ai-policy-rcna597555
+https://nbcnews.com/politics/congress/parting-shot-cassidy-calls-vote-convict-trump-best-life-rcna613826
 https://nbcnews.com/politics/congress/rep-jimmy-gomez-resign-ethics-report-sexual-misconduct-rcna610895
 https://nbcnews.com/politics/congress/rep-ro-khanna-cracks-maga-coalition-epstein-files-rcna244375
 https://nbcnews.com/politics/congress/republican-led-house-rejects-hegseth-impeachment-effort-rcna608534
@@ -2309,6 +2318,7 @@ https://nbcnews.com/politics/donald-trump/ohio-city-council-lake-erie-gulf-of-cl
 https://nbcnews.com/politics/donald-trump/pardon-always-option-nvidia-jensen-huang-pleading-fifth-not-necessary-rcna611219
 https://nbcnews.com/politics/donald-trump/posthumously-pardons-pete-rose-mlb-hit-leader-betting-baseball-rcna610308
 https://nbcnews.com/politics/donald-trump/president-doj-bashes-gavin-newsom-death-row-commutations-rcna610999
+https://nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804
 https://nbcnews.com/politics/donald-trump/president-invokes-executive-privilege-kennedy-center-court-fight-rcna603701
 https://nbcnews.com/politics/donald-trump/president-says-government-officials-who-leak-to-media-should-be-shot-rcna603613
 https://nbcnews.com/politics/donald-trump/president-says-ok-china-building-cars-us-rcna597345
@@ -2377,6 +2387,7 @@ https://nbcnews.com/politics/joe-biden/joe-biden-cancer-health-book-tour-promise
 https://nbcnews.com/politics/joe-biden/joe-biden-pelted-objects-ireland-dublin-palestinian-protests-hunter-rcna608713
 https://nbcnews.com/politics/joe-biden/memoir-trump-jan-6-2021-riot-follow-him-to-grave-2024-election-rcna608275
 https://nbcnews.com/politics/joe-biden/sales-biden-memoir-fall-far-short-books-obama-clinton-rcna611609
+https://nbcnews.com/politics/joe-biden/wilmington-delaware-library-presidential-center-site-rcna613832
 https://nbcnews.com/politics/justice-department/andrew-bailey-joined-fbi-co-deputy-position-leave-bureau-rcna600270
 https://nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080
 https://nbcnews.com/politics/justice-department/blanche-wont-rule-doj-post-election-action-doomsday-scenario-rcna605035
@@ -2515,6 +2526,7 @@ https://nbcnews.com/politics/politics-news/live-blog/trump-administration-rally-
 https://nbcnews.com/politics/politics-news/live-blog/trump-press-secretary-role-ufc-ceo-dana-white-stephen-miller-congress-rcna608064
 https://nbcnews.com/politics/politics-news/looming-social-security-debate-politics-desk-rcna602393
 https://nbcnews.com/politics/politics-news/lost-claus-florida-town-hit-states-voter-approved-property-tax-overhau-rcna610806
+https://nbcnews.com/politics/politics-news/louisiana-runoffs-begin-draw-national-attention-politics-desk-rcna613793
 https://nbcnews.com/politics/politics-news/man-arrested-guillotine-found-pickup-truck-capitol-rcna594442
 https://nbcnews.com/politics/politics-news/man-sprayed-minnesota-rep-omar-vinegar-sentenced-14-months-prison-rcna598454
 https://nbcnews.com/politics/politics-news/massachusetts-shawn-oliver-lt-governor-suspends-campaign-drunk-driving-rcna604183
@@ -2623,6 +2635,7 @@ https://nbcnews.com/politics/trump-administration/coast-guard-plane-dhs-secretar
 https://nbcnews.com/politics/trump-administration/dhs-watchdog-corey-lewandowski-investigation-justice-department-rcna605049
 https://nbcnews.com/politics/trump-administration/doj-issues-subpoenas-probe-rep-ilhan-omars-immigration-status-family-m-rcna603444
 https://nbcnews.com/politics/trump-administration/doj-justice-maurene-comey-court-reinstate-rcna605720
+https://nbcnews.com/politics/trump-administration/education-department-american-bar-association-law-school-accreditor-rcna613837
 https://nbcnews.com/politics/trump-administration/fcc-brendan-carr-says-government-funded-trump-ads-dont-raise-red-flags-rcna600724
 https://nbcnews.com/politics/trump-administration/federal-judge-orders-trump-tv-ads-funded-taxpayers-air-immediately-rcna602879
 https://nbcnews.com/politics/trump-administration/gop-lawmakers-ranchers-criticize-trump-tariff-beef-import-high-prices-rcna593879
@@ -2897,8 +2910,10 @@ https://nbcnews.com/pop-culture/pop-culture-news/finneas-aaron-rowe-exit-ed-shee
 https://nbcnews.com/pop-culture/pop-culture-news/fiona-hippo-dies-cincinnati-zoo-rcna610297
 https://nbcnews.com/pop-culture/pop-culture-news/fiona-lowe-daughter-chad-lowe-kim-painter-dies-13-rcna600652
 https://nbcnews.com/pop-culture/pop-culture-news/former-snl-star-ego-nwodim-mocks-shane-gillis-monologue-womens-gym-out-rcna603199
+https://nbcnews.com/pop-culture/pop-culture-news/fortnite-epic-games-ai-backlash-ceo-tim-sweeney-rcna611377
 https://nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522
 https://nbcnews.com/pop-culture/pop-culture-news/freddie-jackson-rb-star-sang-are-lady-dies-70-rcna601957
+https://nbcnews.com/pop-culture/pop-culture-news/fyre-festival-returns-fiji-rcna613813
 https://nbcnews.com/pop-culture/pop-culture-news/georgia-okeeffe-painting-buried-new-york-closet-going-auction-rcna609544
 https://nbcnews.com/pop-culture/pop-culture-news/glee-reboot-confirmed-disney-hulu-ryan-murphy-rcna604839
 https://nbcnews.com/pop-culture/pop-culture-news/godfather-star-al-pacino-receive-life-achievement-award-actors-guild-rcna603843
@@ -2961,6 +2976,7 @@ https://nbcnews.com/pop-culture/pop-culture-news/naomi-campbell-5-year-ban-servi
 https://nbcnews.com/pop-culture/pop-culture-news/netflix-minimum-wage-show-courting-youtube-gen-z-audiences-rcna608804
 https://nbcnews.com/pop-culture/pop-culture-news/netflix-willy-wonka-golden-ticket-reality-show-ai-gene-wilder-rcna598920
 https://nbcnews.com/pop-culture/pop-culture-news/new-miss-universes-puerto-rican-hometown-celebrates-historic-win-rcna611295
+https://nbcnews.com/pop-culture/pop-culture-news/nicky-hilton-viral-lobster-salad-nanny-comments-the-ivy-business-rcna613778
 https://nbcnews.com/pop-culture/pop-culture-news/nicolas-cage-says-s-little-bit-homeless-sinkhole-swallows-malibu-home-rcna607255
 https://nbcnews.com/pop-culture/pop-culture-news/nicole-kidman-zendaya-hovering-cars-see-paris-fashion-week-go-high-rcna602014
 https://nbcnews.com/pop-culture/pop-culture-news/olivia-deans-ve-seen-copied-melody-bill-withers-classic-just-two-us-la-rcna601578
@@ -3183,6 +3199,7 @@ https://nbcnews.com/select/shopping/best-garmin-watch-rcna233494
 https://nbcnews.com/select/shopping/best-gifts-amazon-rcna609650
 https://nbcnews.com/select/shopping/best-gifts-for-coffee-lovers-rcna604785
 https://nbcnews.com/select/shopping/best-gifts-for-dads-rcna608122
+https://nbcnews.com/select/shopping/best-gifts-for-kids-rcna611284
 https://nbcnews.com/select/shopping/best-gifts-for-men-rcna607885
 https://nbcnews.com/select/shopping/best-gifts-for-teens-2026-rcna607267
 https://nbcnews.com/select/shopping/best-gifts-under-100-rcna608789
@@ -3307,6 +3324,7 @@ https://nbcnews.com/select/shopping/cozy-pajamas-sale-2026-rcna605340
 https://nbcnews.com/select/shopping/crest-3d-whitestrips-deal-of-the-day-rcna604976
 https://nbcnews.com/select/shopping/crock-pot-slow-cooker-deal-of-the-day-2026-rcna603515
 https://nbcnews.com/select/shopping/crocs-baya-clog-deal-of-the-day-rcna605342
+https://nbcnews.com/select/shopping/crustless-sandwich-maker-tools-sale-2026-rcna613773
 https://nbcnews.com/select/shopping/cuisinart-grill-brush-recall-rcna595712
 https://nbcnews.com/select/shopping/cyber-monday-2026-deals-under-50-rcna611880
 https://nbcnews.com/select/shopping/cyklar-brand-review-rcna601634
@@ -3340,6 +3358,7 @@ https://nbcnews.com/select/shopping/gifts-for-music-lovers-rcna604981
 https://nbcnews.com/select/shopping/gifts-for-people-who-have-everything-rcna612251
 https://nbcnews.com/select/shopping/gifts-for-women-2026-rcna606321
 https://nbcnews.com/select/shopping/glycerin-vs-hyaluronic-acid-rcna608347
+https://nbcnews.com/select/shopping/handheld-vacuums-ncna1275309
 https://nbcnews.com/select/shopping/hatch-baby-review-rcna609689
 https://nbcnews.com/select/shopping/hatch-restore-2-review-rcna143055
 https://nbcnews.com/select/shopping/heather-mcmahan-favorite-things-rcna610295
@@ -3436,6 +3455,7 @@ https://nbcnews.com/select/shopping/ring-floodlight-camera-deal-of-the-day-2026-
 https://nbcnews.com/select/shopping/roborock-vacuum-mop-deal-of-the-day-2026-rcna604375
 https://nbcnews.com/select/shopping/samsung-galaxy-tab-s12-review-rcna609877
 https://nbcnews.com/select/shopping/scar-treatments-rcna124032
+https://nbcnews.com/select/shopping/sephora-big-deal-sale-2026-rcna613772
 https://nbcnews.com/select/shopping/sephora-savings-event-fall-2026-rcna606554
 https://nbcnews.com/select/shopping/shark-chill-pill-deal-of-the-day-2026-rcna599197
 https://nbcnews.com/select/shopping/shark-lift-away-vacuum-deal-of-the-day-2026-rcna600468
@@ -3537,6 +3557,7 @@ https://nbcnews.com/sports/college-football/lsu-leaves-former-pros-wright-harris
 https://nbcnews.com/sports/college-football/mac-appeals-michigan-western-michigan-result-asks-ncaa-cfp-recognize-b-rcna596669
 https://nbcnews.com/sports/college-football/michigan-escapes-epic-loss-rcna596353
 https://nbcnews.com/sports/college-football/michigan-fires-kyle-whittingham-rcna613085
+https://nbcnews.com/sports/college-football/michigans-mess-expensive-paying-tens-millions-coaches-rcna613852
 https://nbcnews.com/sports/college-football/sec-joins-big-ten-banning-pros-returning-college-includes-basketball-rcna594440
 https://nbcnews.com/sports/college-football/sec-sues-lsu-rcna595970
 https://nbcnews.com/sports/college-football/texas-qb-arch-manning-apologizes-insensitive-comment-ai-video-rcna598000
@@ -3995,6 +4016,7 @@ https://nbcnews.com/weather/storms/rare-september-noreaster-set-to-slam-east-coa
 https://nbcnews.com/weather/storms/severe-thanksgiving-storms-threaten-millions-travelers-macys-parade-rcna611071
 https://nbcnews.com/weather/storms/severe-weather-snarl-busiest-day-thanksgiving-travel-rcna611777
 https://nbcnews.com/weather/storms/storms-expected-hit-parts-texas-kansas-election-day-rcna606418
+https://nbcnews.com/weather/storms/storms-tear-paraguays-capital-killing-11-cutting-power-many-rcna613849
 https://nbcnews.com/weather/storms/thanksgiving-travel-weekend-ends-foul-weather-forecast-rcna611936
 https://nbcnews.com/weather/storms/tropical-storm-isaias-forms-forecast-become-hurricane-hit-gulf-coast-w-rcna602035
 https://nbcnews.com/weather/storms/weekend-storm-bring-seasons-first-widespread-freeze-millions-us-rcna609181
@@ -4182,6 +4204,7 @@ https://nbcnews.com/world/asia/north-korea-says-tested-air-defense-missile-cruis
 https://nbcnews.com/world/asia/north-korea-says-tested-cruise-missiles-designed-fired-submarines-rcna603637
 https://nbcnews.com/world/asia/north-korea-says-will-resume-propaganda-broadcasts-border-south-korea-rcna604939
 https://nbcnews.com/world/asia/north-korea-tells-border-troops-take-resolute-action-south-rcna604733
+https://nbcnews.com/world/asia/north-korea-turns-crowdfunding-warship-construction-program-rcna613842
 https://nbcnews.com/world/asia/north-korean-workers-sent-russia-are-helping-ukraine-war-effort-report-rcna606263
 https://nbcnews.com/world/asia/odyssey-cruise-ship-leaves-cambodia-forcing-hundreds-passengers-off-rcna607375
 https://nbcnews.com/world/asia/okinawa-governor-wants-discipline-us-military-japan-murder-rcna602223
@@ -4219,6 +4242,7 @@ https://nbcnews.com/world/asia/taiwan-shuts-ahead-typhoon-champi-nearly-1000-fli
 https://nbcnews.com/world/asia/taliban-firmly-control-afghanistan-25-years-after-us-led-invasion-rcna601813
 https://nbcnews.com/world/asia/thousands-protest-india-cockroach-movement-election-chief-resignation-rcna602436
 https://nbcnews.com/world/asia/three-south-korean-soldiers-injured-dmz-blast-border-military-says-rcna598931
+https://nbcnews.com/world/asia/tiger-run-commandos-drones-elephants-trail-india-rcna613839
 https://nbcnews.com/world/asia/torrential-rains-brought-japan-typhoon-kill-four-nhk-says-rcna599150
 https://nbcnews.com/world/asia/trial-philippine-president-duterte-opens-international-criminal-court-rcna611930
 https://nbcnews.com/world/asia/trucks-line-long-delayed-china-north-korea-bridge-officially-opens-rcna603642
@@ -4352,6 +4376,7 @@ https://nbcnews.com/world/europe/multiple-bomb-threats-disrupt-flights-europe-pl
 https://nbcnews.com/world/europe/murderer-escapes-belgian-prison-swapping-clothes-15-year-old-daughter-rcna613365
 https://nbcnews.com/world/europe/nato-drone-lithuania-russian-frigate-fires-danish-helicopter-rcna597866
 https://nbcnews.com/world/europe/nobel-peace-prize-favorites-include-yulia-navalnaya-donald-trump-downp-rcna602462
+https://nbcnews.com/world/europe/nobel-peace-prize-winner-navi-pillay-international-legal-order-rcna613856
 https://nbcnews.com/world/europe/nobel-prize-literature-awarded-stockholm-rcna602243
 https://nbcnews.com/world/europe/nobel-prize-medicine-2026-karl-deisseroth-peter-hegemann-georg-nagel-rcna601564
 https://nbcnews.com/world/europe/norway-king-harald-v-funeral-prince-william-zelenskyy-haakon-viii-rcna596743
@@ -4412,6 +4437,7 @@ https://nbcnews.com/world/france/france-unrest-photos-looting-violence-macron-rc
 https://nbcnews.com/world/france/french-actor-gerard-depardieu-withdraws-sexual-assault-appeal-apologiz-rcna609556
 https://nbcnews.com/world/france/french-ex-president-sarkozy-faces-return-prison-alleged-deal-libyan-le-rcna611931
 https://nbcnews.com/world/france/french-film-star-gerard-depardieu-stand-trial-rape-lawyer-says-rcna611428
+https://nbcnews.com/world/france/napoleons-sword-outlived-empire-now-fetch-millions-must-stay-france-rcna613851
 https://nbcnews.com/world/france/nfl-fans-visiting-paris-high-spirits-saints-vs-steelers-game-undeterre-rcna605520
 https://nbcnews.com/world/france/notre-dame-unveils-vivid-modern-stained-glass-windows-heritage-fight-rcna613451
 https://nbcnews.com/world/france/one-person-killed-shooting-paris-french-prime-minister-says-rcna605183
@@ -4598,6 +4624,7 @@ https://nbcnews.com/world/middle-east/middle-east-conflict-triggers-biggest-disr
 https://nbcnews.com/world/middle-east/palestinian-gunman-shoots-dead-israeli-west-bank-israeli-soldiers-kill-rcna598775
 https://nbcnews.com/world/middle-east/palestinian-nbc-news-team-attacked-masked-israeli-settlers-rcna595024
 https://nbcnews.com/world/middle-east/people-fleeing-iran-backed-rebels-advance-yemen-describe-hysterical-pa-rcna597462
+https://nbcnews.com/world/middle-east/prewrite-eisenkot-wins-key-vote-ensuring-will-israels-new-leader-bring-rcna612331
 https://nbcnews.com/world/middle-east/riyadh-airport-attacked-rcna602662
 https://nbcnews.com/world/middle-east/rubio-waives-human-rights-restrictions-release-320-million-military-ai-rcna601047
 https://nbcnews.com/world/middle-east/saudi-airport-attack-trump-us-join-fight-houthis-rcna602744
@@ -4685,6 +4712,7 @@ https://nbcnews.com/world/russia/russia-expands-answer-elon-musks-starlink-new-s
 https://nbcnews.com/world/russia/russia-holds-parliamentary-vote-areas-illegally-annexed-ukraine-war-rcna598671
 https://nbcnews.com/world/russia/russia-independent-newspaper-novaya-gazeta-forced-shut-down-ukraine-rcna606531
 https://nbcnews.com/world/russia/russia-plot-kill-dissident-washington-doj-kremlin-rcna598079
+https://nbcnews.com/world/russia/russia-putin-direct-line-press-conference-ukraine-war-kremlin-rcna613650
 https://nbcnews.com/world/russia/russia-released-american-stephen-hubbard-trump-putin-ukraine-war-talks-rcna604730
 https://nbcnews.com/world/russia/russia-says-no-plague-found-contacts-siberian-lab-worker-died-rcna601805
 https://nbcnews.com/world/russia/russia-ukraine-yandex-data-centers-attacks-trump-rcna602753
