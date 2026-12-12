@@ -659,6 +659,7 @@ https://thehill.com/homenews/6264914-trump-attends-kennedy-center-honors
 https://thehill.com/homenews/6270947-trump-pick-national-cyber-director
 https://thehill.com/homenews/6275524-democrats-plan-ai-legislation
 https://thehill.com/homenews/6275541-obama-democracy-forum-trust
+https://thehill.com/homenews/6276512-live-trump-army-navy-government-shutdown
 https://thehill.com/homenews/administration/5743349-who-is-katie-zacharia-new-dhs-spokesperson
 https://thehill.com/homenews/administration/6040220-live-updates-donald-trump-iran-war-economy-midterms
 https://thehill.com/homenews/administration/6040588-donald-trump-white-house-helipad-ballroom-construction
@@ -3042,6 +3043,8 @@ https://thehill.com/homenews/campaign/6273744-rick-scott-presidential-timeline
 https://thehill.com/homenews/campaign/6274523-organizers-push-jon-stewart-2028-run
 https://thehill.com/homenews/campaign/6275118-mamdani-no-plans-white-house-run
 https://thehill.com/homenews/campaign/6275137-letitia-james-declines-senate-run
+https://thehill.com/homenews/campaign/6275927-louisiana-house-runoff-election
+https://thehill.com/homenews/campaign/6276382-biden-jokes-2028-presidential-election-run
 https://thehill.com/homenews/campaign/data-nerds/6040929-democratic-socialist-angie-nixon-florida-upset-what-to-know-discussion
 https://thehill.com/homenews/campaign/data-nerds/6054870-democratic-party-senate-control-division-2026-midterms-discussion
 https://thehill.com/homenews/campaign/data-nerds/6068929-abdul-el-sayed-democratic-tensions-michigan-senate-race-discussion
@@ -3705,6 +3708,8 @@ https://thehill.com/homenews/house/6275112-nvidia-ceo-ai-regulation-calls
 https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill
 https://thehill.com/homenews/house/6275562-rep-meuser-tells-reporter-drop-dead
 https://thehill.com/homenews/house/6275569-gop-farm-bill-house
+https://thehill.com/homenews/house/6276076-mike-johnson-defies-expectations
+https://thehill.com/homenews/house/6276497-maxine-waters-congressional-career-death-quip
 https://thehill.com/homenews/lgbtq/6044688-log-cabin-republicans-transgender-support-ends
 https://thehill.com/homenews/media/6040779-alina-habba-press-secretary-karoline-leavitt
 https://thehill.com/homenews/media/6045875-scott-jennings-press-secretary-reports
@@ -4367,6 +4372,7 @@ https://thehill.com/homenews/senate/6271911-schumer-endorses-house-funding-bill
 https://thehill.com/homenews/senate/6272107-ernst-laments-hegseth-pentagon-leadership
 https://thehill.com/homenews/senate/6272121-gop-critical-hawley-ai-bill
 https://thehill.com/homenews/senate/6272565-durbin-blames-gop-shutdown
+https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding
 https://thehill.com/homenews/senate/6273015-paul-releases-fauci-messages
 https://thehill.com/homenews/senate/6273428-trump-agenda-plans-collapse
 https://thehill.com/homenews/senate/6274670-merkley-introduces-social-security-bill
@@ -4374,6 +4380,7 @@ https://thehill.com/homenews/senate/6274889-government-shutdown-senate-house-con
 https://thehill.com/homenews/senate/6275003-duckworth-fails-iran-funding-vote
 https://thehill.com/homenews/senate/6275588-fetterman-supports-israel-eisenkot
 https://thehill.com/homenews/senate/6275693-senate-government-shutdown-rick-scott-daylight-saving-time
+https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
 https://thehill.com/homenews/space/6067876-nasa-jared-isaacman-outlines-moon-base
@@ -4840,6 +4847,9 @@ https://thehill.com/homenews/state-watch/6272984-newsom-trump-la-riots
 https://thehill.com/homenews/state-watch/6273061-dana-williamson-sentenced-campaign-fraud
 https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured
 https://thehill.com/homenews/state-watch/6275830-mississippi-approves-gop-state-legislature-redistricting
+https://thehill.com/homenews/state-watch/6276253-nyc-increases-mosque-patrols
+https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know
+https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites
 https://thehill.com/homenews/sunday-talk-shows/6045326-sunday-shows-trump-canada-trade-republican-primaries
 https://thehill.com/homenews/sunday-talk-shows/6059207-sunday-shows-trump-gop-economic-tensions-foreign-relations
 https://thehill.com/homenews/sunday-talk-shows/6073362-sunday-shows-trump-rnc-convention-iran-war
@@ -5106,6 +5116,7 @@ https://thehill.com/newsletters/defense-national-security/6264514-steve-feinberg
 https://thehill.com/newsletters/defense-national-security/6267594-trump-declares-fort-hood-terrorism
 https://thehill.com/newsletters/defense-national-security/6270297-us-ukraine-exchange-barbs-over-contested-support-for-kyiv
 https://thehill.com/newsletters/defense-national-security/6273415-wicker-counting-votes-on-laneve-confirmation
+https://thehill.com/newsletters/defense-national-security/6276236-kellys-big-victory-court-rules-pentagon-cant-punish-senator-over-video
 https://thehill.com/newsletters/energy-environment/6042606-wetlands-policy-causes-gop-friction
 https://thehill.com/newsletters/energy-environment/6044586-doi-outlines-short-term-plan-for-water-cuts-in-ca-az-nv
 https://thehill.com/newsletters/energy-environment/6047881-politicians-aim-to-distance-themselves-from-data-centers
@@ -5174,6 +5185,7 @@ https://thehill.com/newsletters/energy-environment/6264577-bipartisan-farm-bill-
 https://thehill.com/newsletters/energy-environment/6267495-military-moves-some-wind-projects-forward
 https://thehill.com/newsletters/energy-environment/6270451-johnson-pledges-to-consider-farm-bill
 https://thehill.com/newsletters/energy-environment/6273477-house-sends-permitting-bill-changes-to-trumps-desk
+https://thehill.com/newsletters/energy-environment/6276332-huffman-says-ballroom-will-be-a-day-1-issue-for-dems
 https://thehill.com/newsletters/healthcare/6042627-schwartz-recognizes-cdc-strife-in-first-talks-with-staff
 https://thehill.com/newsletters/healthcare/6044727-trump-eyes-vaccine-categories
 https://thehill.com/newsletters/healthcare/6048133-back-to-school-season-fuels-growing-measles-concerns
@@ -5249,6 +5261,7 @@ https://thehill.com/newsletters/healthcare/6264684-congress-health-package-provi
 https://thehill.com/newsletters/healthcare/6267472-former-fda-head-makary-leads-call-to-pass-hospital-price-transparency-bill
 https://thehill.com/newsletters/healthcare/6270250-kims-medikids-bill-builds-momentum-ahead-of-democratic-takeover
 https://thehill.com/newsletters/healthcare/6273460-intoxicating-hemp-ban-posied-to-take-effect
+https://thehill.com/newsletters/healthcare/6276238-lawmakers-scramble-for-tenuous-healthcare-package
 https://thehill.com/newsletters/keeping-score/6046222-kyle-kirkwood-trump-freedom-250-grand-prix-indycar
 https://thehill.com/newsletters/keeping-score/6046806-san-francisco-49ers-owner-arrested-in-ohio
 https://thehill.com/newsletters/keeping-score/6057895-mark-walter-lakers-sale-controversy
@@ -6131,6 +6144,7 @@ https://thehill.com/opinion/finance/6255895-silver-act-bipartisan-bill
 https://thehill.com/opinion/finance/6266665-dsa-growth-democratic-socialism
 https://thehill.com/opinion/finance/6267133-social-security-tax-shift
 https://thehill.com/opinion/finance/6267623-competitive-tax-code-boosts-growth
+https://thehill.com/opinion/finance/6272437-elon-musk-tax-deduction-reality
 https://thehill.com/opinion/finance/6272553-banks-viewpoint-discrimination-audit
 https://thehill.com/opinion/finance/6273025-fed-chair-warsh-hike
 https://thehill.com/opinion/finance/6273637-fed-rate-hike-inflation
@@ -7362,6 +7376,7 @@ https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tr
 https://thehill.com/policy/energy-environment/6269790-house-moves-bipartisan-farm-deal
 https://thehill.com/policy/energy-environment/6273416-texas-big-bend-border-construction-eminent-domain
 https://thehill.com/policy/energy-environment/6274083-climate-change-health-risks-study
+https://thehill.com/policy/energy-environment/6276284-trump-white-house-ballroom-house-natural-resources
 https://thehill.com/policy/healthcare/6036144-cases-of-scromiting-condition-tied-to-cannabis-use-spike-among-teens-young-adults-new-study
 https://thehill.com/policy/healthcare/6041007-blueberry-recall-fda-publix
 https://thehill.com/policy/healthcare/6041051-cdc-salmonella-jalapeno-outbreak
@@ -7627,6 +7642,7 @@ https://thehill.com/policy/healthcare/6272005-house-plans-health-package
 https://thehill.com/policy/healthcare/6273406-aca-enrollment-plunges-subsidies-expire
 https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements
 https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally
+https://thehill.com/policy/healthcare/6276160-outside-groups-fill-measles-void
 https://thehill.com/policy/international/6040680-iran-minister-slams-trump-economic-dday
 https://thehill.com/policy/international/6042225-rubio-cuba-sanctions
 https://thehill.com/policy/international/6043090-iran-reaction-us-sanctions-trump-administration-war
