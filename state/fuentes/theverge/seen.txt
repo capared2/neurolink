@@ -94,6 +94,7 @@ https://theverge.com/2022/11/11/23453575/omnicom-media-group-twitter-advertising
 https://theverge.com/2022/11/16/23462444/evernote-acquired-mobile-developer-bending-spoons-2023
 https://theverge.com/2022/11/22/23474381/elon-musk-twitter-moderation-council-activist-promise
 https://theverge.com/2022/11/8/23447496/binance-ftx-acquisition-letter-intent
+https://theverge.com/2022/12/8/23500060/toe-jam-and-earl-movie-amazon-digital-video-game
 https://theverge.com/2022/12/8/23501077/judas-ghost-story-games-bioshock
 https://theverge.com/2022/2/10/22927374/apple-airtag-safety-update-stalking
 https://theverge.com/2022/2/15/22935020/netflix-bioshock-movie-film-adaptation-2k-take-two
@@ -625,6 +626,8 @@ https://theverge.com/ai-artificial-intelligence/1054688/spacexs-solution-to-data
 https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
 https://theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
 https://theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+https://theverge.com/ai-artificial-intelligence/1055433/openai-keeps-chipping-away-at-long-standing-math-problems
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1136,6 +1139,7 @@ https://theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-work
 https://theverge.com/entertainment/1052757/vevo-shutting-down-2027
 https://theverge.com/entertainment/1052942/dune-part-three-review
 https://theverge.com/entertainment/1052985/cunk-on-aliens
+https://theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire
 https://theverge.com/entertainment/1053469/the-nba-and-gambling-continued
 https://theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements
 https://theverge.com/entertainment/1054067/gta-6-real-world
@@ -1144,6 +1148,7 @@ https://theverge.com/entertainment/1054468/it-continues-to-take-two
 https://theverge.com/entertainment/1054697/nintendo-is-all-in-on-the-duskbloods
 https://theverge.com/entertainment/1054765/ladies-and-gentlemen-the-weeknd
 https://theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal
+https://theverge.com/entertainment/1055377/dinosaur-jr-released-their-latest-album-on-minidisc-and-floppy
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
 https://theverge.com/entertainment/839591/man-men-shannon-thompson-interview
@@ -1987,6 +1992,7 @@ https://theverge.com/games/1054499/kotor-remake-confirmed
 https://theverge.com/games/1054803/the-ff7-finale-might-force-you-to-free-up-some-storage
 https://theverge.com/games/1054824/a-few-bioshock-tidbits
 https://theverge.com/games/1055072/a-third-party-stole-full-names-and-birthdays-for-some-eve-online-accounts
+https://theverge.com/games/1055425/toejam-and-earl-movie-inches-forward
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
 https://theverge.com/games/684957/splitgate-2-hat-apology
@@ -2627,6 +2633,7 @@ https://theverge.com/podcast/1048816/custom-domains-gmail-email-vergecast
 https://theverge.com/podcast/1049323/ai-industry-slowdown-anthropic-encryption-vergecast
 https://theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation
 https://theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei
+https://theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart
 https://theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute
 https://theverge.com/podcast/1051205/apple-ipad-version-history
 https://theverge.com/podcast/1051223/2027-tech-predictions-vergecast
@@ -2991,6 +2998,7 @@ https://theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi
 https://theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads
 https://theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test
 https://theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia
+https://theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
 https://theverge.com/report/820656/valve-interview-arm-gaming-steamos-pierre-loup-griffais
 https://theverge.com/report/829265/hoto-fanttik-profile-origins-xiaomi-aukey-tiktok
 https://theverge.com/report/840822/australia-social-media-ban-under-16-response
@@ -3012,6 +3020,7 @@ https://theverge.com/report/997948/no-dogs-in-space-is-back-punk-2-0-music-histo
 https://theverge.com/report/998501/apple-mac-mini-m6-price-mac-neo-concept
 https://theverge.com/reviews/610404/samsung-galaxy-s25-plus-review-screen-battery-camera
 https://theverge.com/reviews/621360/aurzen-zip-projector-review-tri-fold-specs-price
+https://theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte
 https://theverge.com/reviews/707436/nebula-x1-review-best-portable-projector-price-specs
 https://theverge.com/reviews/772813/google-pixel-10-review
 https://theverge.com/reviews/810253/vanlife-setup-power-victron-solar-sogen-video
@@ -4295,6 +4304,7 @@ https://theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-
 https://theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue
 https://theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer
 https://theverge.com/tech/1055093/matic-droid-robot-tidier-teaser
+https://theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
