@@ -659,6 +659,7 @@ https://theverge.com/ai-artificial-intelligence/1058006/boschs-new-in-vehicle-ai
 https://theverge.com/ai-artificial-intelligence/1058093/heygen-says-it-will-now-block-other-people-from-generating-ai-avatars-with-your-face
 https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
 https://theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
+https://theverge.com/ai-artificial-intelligence/1058817/spacexai-wrongful-death-gambling-lawsuit-grok
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1688,6 +1689,8 @@ https://theverge.com/gadgets/1057218/titw-giveaway-22
 https://theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale
 https://theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale
 https://theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals
+https://theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale
+https://theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -2972,6 +2975,7 @@ https://theverge.com/policy/1057021/ice-agents-microsoft-teams-heart-emoji
 https://theverge.com/policy/1057620/google-search-ai-schools-ftc
 https://theverge.com/policy/1057905/ai-ceos-get-their-first-invitation-to-capitol-hill-under-democrats
 https://theverge.com/policy/1058017/commerce-secretary-howard-lutnick-is-set-to-answer-to-the-senate-about-chip-export-controls
+https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
 https://theverge.com/policy/677373/lawyers-chatgpt-hallucinations-ai
 https://theverge.com/policy/694155/big-balls-is-still-here
 https://theverge.com/policy/799473/facebook-meta-ice-jawboning
@@ -3297,6 +3301,7 @@ https://theverge.com/streaming/1049530/youtube-tv-price-increase
 https://theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube
 https://theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails
 https://theverge.com/streaming/1053585/youtube-books-section-launch
+https://theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034
 https://theverge.com/streaming/862738/fallout-shelter-reality-show-amazon-prime-video
 https://theverge.com/streaming/873416/piracy-streaming-boxes
 https://theverge.com/streaming/889973/netflix-ben-affleck-interpositive-ai
@@ -4501,6 +4506,8 @@ https://theverge.com/tech/1058287/dji-osmo-mobile-9-smartphone-stabilizer-tracki
 https://theverge.com/tech/1058291/lutnick-finally-gets-a-sympathetic-audience
 https://theverge.com/tech/1058317/its-the-final-round-of-questions-for-lutnick
 https://theverge.com/tech/1058339/hisense-teases-its-ces-2027-reveal-and-its-more-sky-blue
+https://theverge.com/tech/1058677/googlebooks-linux-apps-lab
+https://theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
@@ -4508,6 +4515,7 @@ https://theverge.com/tech/643328/does-z-wave-still-matter-in-the-smart-home
 https://theverge.com/tech/643886/joystick-drift-tunneling-magnetoresistance-tmr-hall-effect-gaming-solution
 https://theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
 https://theverge.com/tech/784323/upgrading-240hz-oled-gaming-monitor
+https://theverge.com/tech/791574/best-switch-2-controllers
 https://theverge.com/tech/795383/google-pixel-watch-4-review-android-smartwatch-gemini-wearable
 https://theverge.com/tech/798921/facebook-local-jobs-us
 https://theverge.com/tech/805554/i-bought-hallmarks-light-and-sound-xbox-360-christmas-ornament-and-here-it-is
@@ -5470,7 +5478,9 @@ https://theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-c
 https://theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy
 https://theverge.com/transportation/1057478/waymo-says-its-robotaxis-are-still-outperforming-humans-after-339-million-miles
 https://theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash
+https://theverge.com/transportation/1058583/the-bill-to-ban-chinese-cars-in-the-us-is-heading-to-trumps-desk
 https://theverge.com/transportation/609925/su
+https://theverge.com/transportation/655010/auto-industry-tariffs-white-house-confusion-china-canada
 https://theverge.com/transportation/760217/a-wild-miraidon-appeared
 https://theverge.com/transportation/781908/electric-cargo-bike-car-replace-bike-bus
 https://theverge.com/transportation/784461/lucid-nuro-uber-robotaxi-first-vehicle-delivery
