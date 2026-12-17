@@ -463,6 +463,7 @@ https://thehill.com/business/6282980-senators-push-airline-refunds
 https://thehill.com/business/6283278-americans-skip-holiday-travel
 https://thehill.com/business/6284289-dow-falls-below-start-year
 https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation
+https://thehill.com/business/6285681-ai-concerns-fuel-market-selloff
 https://thehill.com/business/agriculture/6052290-ranchers-protest-foreign-imported-beef
 https://thehill.com/business/agriculture/6160126-farmers-to-get-one-time-payments-from-8-billion-program-trump-says-what-to-know
 https://thehill.com/business/budget/6118661-gao-trump-rescission-unlawful
@@ -1897,6 +1898,7 @@ https://thehill.com/homenews/administration/6284850-lutnick-demands-retractions-
 https://thehill.com/homenews/administration/6285602-lutnick-financial-times-retraction-samsung
 https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act
 https://thehill.com/homenews/administration/6286412-trump-profiting-g20-summit
+https://thehill.com/homenews/administration/6286684-live-updates-lutnick-senate-banking-trump-epstein-veto
 https://thehill.com/homenews/analysis/6040221-democrats-leftist-win-senate-race
 https://thehill.com/homenews/analysis/6042626-treasury-secretary-bessent-buyback
 https://thehill.com/homenews/analysis/6057609-gop-campaign-centered-trump
@@ -3862,11 +3864,14 @@ https://thehill.com/homenews/house/6285543-live-house-democrats-corruption-task-
 https://thehill.com/homenews/house/6285601-watch-live-thomas-massie-epstein-files-transparency-act-2-press-conference
 https://thehill.com/homenews/house/6285800-mccarthy-china-spies-congress
 https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts
+https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe
 https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt
 https://thehill.com/homenews/house/6286437-house-passes-veteran-benefits-package
+https://thehill.com/homenews/house/6286490-messy-end-messy-congress
 https://thehill.com/homenews/house/6286604-richard-hudson-nrcc-loss
 https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal
 https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702
+https://thehill.com/homenews/house/6286970-house-epstein-files-transparency-act-2-trump-veto-override-vote
 https://thehill.com/homenews/lgbtq/6044688-log-cabin-republicans-transgender-support-ends
 https://thehill.com/homenews/media/6040779-alina-habba-press-secretary-karoline-leavitt
 https://thehill.com/homenews/media/6045875-scott-jennings-press-secretary-reports
@@ -4575,6 +4580,8 @@ https://thehill.com/homenews/senate/6285120-scalise-ends-leadership-tenure
 https://thehill.com/homenews/senate/6285367-watch-live-senate-judiciary-panel-supreme-court-expansion
 https://thehill.com/homenews/senate/6286155-senator-targets-amazon-apple-nike-refunds
 https://thehill.com/homenews/senate/6286185-ossoff-demands-desantis-answers
+https://thehill.com/homenews/senate/6286403-trump-freezes-mn-disaster-relief
+https://thehill.com/homenews/senate/6286979-tom-cotton-donald-trump-epstein-veto-override
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
 https://thehill.com/homenews/space/6067876-nasa-jared-isaacman-outlines-moon-base
@@ -5600,6 +5607,7 @@ https://thehill.com/newsletters/morning-report/6273931-mike-johnson-speaker-fina
 https://thehill.com/newsletters/morning-report/6278174-ukraine-war-g20-florida-summit-trump-congress-national-guard-dc
 https://thehill.com/newsletters/morning-report/6280746-marco-rubio-2028-shadow-race-trump-administration-g20-summit-farm-bill
 https://thehill.com/newsletters/morning-report/6284016-house-senate-gop-status-check-ndaa-farm-bill-fisa-college-sports-trump-administration-g20
+https://thehill.com/newsletters/morning-report/6286925-donald-trump-thomas-massie-epstein-files-transparency-act-2-veto-lutnick-testimony-nvidia
 https://thehill.com/newsletters/on-the-ballot/6038891-on-the-ballot-bipartisan-couples-tough-odds-research
 https://thehill.com/newsletters/on-the-ballot/6051469-on-the-ballot-markey-moulton-massachusetts-senate-primary
 https://thehill.com/newsletters/on-the-ballot/6066962-on-the-ballot-hasan-piker-democrats-michigan
@@ -5614,6 +5622,7 @@ https://thehill.com/newsletters/on-the-ballot/6198821-blue-wave-midterm-mileston
 https://thehill.com/newsletters/on-the-ballot/6213590-on-the-ballot-2028-redistricting-battle
 https://thehill.com/newsletters/on-the-ballot/6229056-democratic-house-majority-growth-midterms
 https://thehill.com/newsletters/on-the-ballot/6269228-on-the-ballot-pollsters-2028-presidential-field
+https://thehill.com/newsletters/on-the-ballot/6285860-candidates-scramble-2028-teams
 https://thehill.com/newsletters/technology/6044609-rising-data-center-backlash-shakes-up-2026-races
 https://thehill.com/newsletters/technology/6047891-trump-administration-proposes-new-h-1b-visa-fee
 https://thehill.com/newsletters/technology/6050614-paramounts-warner-bros-bid-barrels-toward-antitrust-trial
@@ -6542,6 +6551,7 @@ https://thehill.com/opinion/immigration/6257402-democrats-must-expand-immigratio
 https://thehill.com/opinion/immigration/6260645-congressional-immigration-policy-solutions
 https://thehill.com/opinion/immigration/6262812-gonzales-proposes-comprehensive-immigration-reform
 https://thehill.com/opinion/immigration/6269719-vasquez-immigration-reform-mandate
+https://thehill.com/opinion/immigration/6285896-shadow-wolves-improvement-act
 https://thehill.com/opinion/international/6036841-turkey-saudi-pakistan-military-pact
 https://thehill.com/opinion/international/6040259-trump-tripp-eurasian-peace-route
 https://thehill.com/opinion/international/6044866-vance-urges-ukraine-energy-strikes
@@ -6899,6 +6909,7 @@ https://thehill.com/opinion/national-security/6268343-us-needs-more-firepower-at
 https://thehill.com/opinion/national-security/6269398-trump-risks-ukraine-security
 https://thehill.com/opinion/national-security/6275469-china-space-weapon-test
 https://thehill.com/opinion/national-security/6275813-funding-strategic-national-stockpile
+https://thehill.com/opinion/national-security/6285219-putin-invitation-g20-summit-florida
 https://thehill.com/opinion/robbys-radar/6041771-cnn-erin-burnett-natalie-harp
 https://thehill.com/opinion/robbys-radar/6047297-data-centers-public-opposition
 https://thehill.com/opinion/robbys-radar/6049731-el-sayed-hasan-piker-distancing
@@ -7080,6 +7091,7 @@ https://thehill.com/opinion/technology/6269239-social-media-settlement-research
 https://thehill.com/opinion/technology/6278927-remote-work-management-test
 https://thehill.com/opinion/technology/6279654-frontier-lab-employees-red-lines
 https://thehill.com/opinion/technology/6281911-ai-copyright-lawsuit-ny-times
+https://thehill.com/opinion/technology/6285679-trump-lutnick-ai-race-failure
 https://thehill.com/opinion/white-house/6036778-what-is-trump-afraid-we-will-see-about-how-the-tariffs-were-formulated
 https://thehill.com/opinion/white-house/6042186-trump-navy-war
 https://thehill.com/opinion/white-house/6042342-fda-food-safety-reform
@@ -7472,6 +7484,7 @@ https://thehill.com/policy/defense/6282548-senate-drops-laneve-army-nomination
 https://thehill.com/policy/defense/6283013-us-soldier-polymarket-maduro-bets
 https://thehill.com/policy/defense/6284836-senate-stalls-patrick-frank-nomination
 https://thehill.com/policy/defense/6284977-air-force-officer-conscientious-objector-discharge-iran-war
+https://thehill.com/policy/defense/6286184-congress-opposes-turkey-f35-sale
 https://thehill.com/policy/defense/6286515-mark-kelly-proposes-gop-replacements-hegseth
 https://thehill.com/policy/defense/overnights/6112699-gop-senators-dismay-trump-xi-welcome
 https://thehill.com/policy/energy-environment/5918384-tropical-tracker-timeline-of-the-2026-atlantic-hurricane-season
@@ -8329,6 +8342,7 @@ https://thehill.com/policy/international/6285172-carney-us-trade-talks-stalled
 https://thehill.com/policy/international/6285620-wsj-criticizes-trump-lavrov-g20
 https://thehill.com/policy/international/6286180-trump-dhs-sudan-tps
 https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap
+https://thehill.com/policy/international/6286934-trump-signals-cuba-military-action
 https://thehill.com/policy/national-security/6049802-cia-director-ratcliffe-moscow-visit
 https://thehill.com/policy/national-security/6056134-senators-oppose-ice-shocking-gloves
 https://thehill.com/policy/national-security/6059574-homan-ice-bus-stop-arrests

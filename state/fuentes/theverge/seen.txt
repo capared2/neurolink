@@ -2425,6 +2425,7 @@ https://theverge.com/news/686564/star-trek-strange-new-worlds-season-five-final-
 https://theverge.com/news/686625/google-first-major-snapseed-update-years
 https://theverge.com/news/687056/spaceballs-2-mel-brooks-yogurt-returning-2027
 https://theverge.com/news/687749/spigen-apple-watch-classic-c1-charger-stand
+https://theverge.com/news/692639/tesla-robotaxi-mistake-wrong-lane-phantom-braking
 https://theverge.com/news/693342/anthropic-claude-ai-apps-artifact
 https://theverge.com/news/693535/microsoft-layoffs-july-2025-xbox
 https://theverge.com/news/694515/joby-delivers-first-aircraft-to-dubai-as-air-taxi-service-nears-launch
@@ -2457,6 +2458,7 @@ https://theverge.com/news/779934/nvidia-ban-china-no-longer-welcome
 https://theverge.com/news/783489/disney-plus-streaming-subscription-price-increase
 https://theverge.com/news/784872/meta-lab-pop-up-shops-smart-glasses-ai-ray-ban-display
 https://theverge.com/news/785744/amazon-ftc-prime-subscription-settlment
+https://theverge.com/news/789412/new-nest-cams-nest-doorbell-launch-price-specs-release-date
 https://theverge.com/news/792650/amd-openai-five-year-ai-chip-agreement
 https://theverge.com/news/793136/google-japan-open-source-concept-dial-keyboard-rotary-phone
 https://theverge.com/news/797853/facebook-and-instagram-can-now-automatically-translate-and-dub-reels-in-hindi-and-portuguese
@@ -4447,7 +4449,13 @@ https://theverge.com/tech/1057430/nvidia-chip-theft-california
 https://theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai
 https://theverge.com/tech/1057528/iphone-duo-paperkiss-letterpress-mobile-app-ios
 https://theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search
+https://theverge.com/tech/1057665/govee-hack-fix-15-million-accounts-remote-control-shenzhen-intellirocks
 https://theverge.com/tech/1057759/apple-vision-pro-low-supply
+https://theverge.com/tech/1057977/our-first-look-at-googles-next-gen-nest-cam-with-floodlight
+https://theverge.com/tech/1057984/google-discover-no-longer-works-on-third-party-android-launchers
+https://theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in
+https://theverge.com/tech/1057995/lgs-next-gaming-monitor-has-an-ai-sidekick
+https://theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
@@ -5409,9 +5417,11 @@ https://theverge.com/transportation/1055617/faraday-futures-future-wont-include-
 https://theverge.com/transportation/1055651/joby-takes-flight-in-dubai-but-hurdles-remain
 https://theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas
 https://theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout
+https://theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab
 https://theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion
 https://theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy
 https://theverge.com/transportation/1057478/waymo-says-its-robotaxis-are-still-outperforming-humans-after-339-million-miles
+https://theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash
 https://theverge.com/transportation/609925/su
 https://theverge.com/transportation/760217/a-wild-miraidon-appeared
 https://theverge.com/transportation/781908/electric-cargo-bike-car-replace-bike-bus
