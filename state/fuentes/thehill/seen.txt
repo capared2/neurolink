@@ -1919,6 +1919,7 @@ https://thehill.com/homenews/administration/6288967-congressional-gop-votes-epst
 https://thehill.com/homenews/administration/6289031-trump-praises-lutnick-senate-hearing
 https://thehill.com/homenews/administration/6289350-shapiro-slams-trump-veto
 https://thehill.com/homenews/administration/6289508-dan-bishop-resigns-u-s-attorney
+https://thehill.com/homenews/administration/6289604-trump-epstein-veto-political-cost
 https://thehill.com/homenews/administration/6289629-senate-hears-lutnick-nvidia-chip-smuggling
 https://thehill.com/homenews/analysis/6040221-democrats-leftist-win-senate-race
 https://thehill.com/homenews/analysis/6042626-treasury-secretary-bessent-buyback
@@ -1981,6 +1982,7 @@ https://thehill.com/homenews/analysis/6273518-trump-economy-inflation-federal-re
 https://thehill.com/homenews/analysis/6280245-gop-legislative-failure-immigration-ai
 https://thehill.com/homenews/analysis/6280345-nithya-raman-sworn-la-mayor
 https://thehill.com/homenews/analysis/6283352-trump-legal-misfires-setbacks
+https://thehill.com/homenews/analysis/6289619-trump-rejects-epstein-disclosure-law
 https://thehill.com/homenews/campaign/6022972-graham-wins-south-carolina-senate-primary
 https://thehill.com/homenews/campaign/6030474-live-results-oklahoma-gop-governor-primary-runoff
 https://thehill.com/homenews/campaign/6030475-live-results-south-carolina-live-results
@@ -3176,6 +3178,7 @@ https://thehill.com/homenews/campaign/6286652-harris-weighing-2028-presidential-
 https://thehill.com/homenews/campaign/6287368-john-fetterman-dnc-2028-convention-texas-pennsylvania
 https://thehill.com/homenews/campaign/6287516-deluzio-fetterman-staffer-2028-senate-challenge
 https://thehill.com/homenews/campaign/6288063-el-sayed-waiting-2028-field
+https://thehill.com/homenews/campaign/6288826-republicans-win-back-gen-z
 https://thehill.com/homenews/campaign/6289096-stevens-endorses-rogers-controversy
 https://thehill.com/homenews/campaign/6289346-hawley-urges-gop-midterm-shift
 https://thehill.com/homenews/campaign/data-nerds/6040929-democratic-socialist-angie-nixon-florida-upset-what-to-know-discussion
@@ -4632,7 +4635,9 @@ https://thehill.com/homenews/senate/6288429-warren-mocks-lutnick-kiddie-table
 https://thehill.com/homenews/senate/6288774-tuberville-opposed-epstein-files-veto
 https://thehill.com/homenews/senate/6288842-tillis-blocks-colombia-ambassador
 https://thehill.com/homenews/senate/6289519-trump-china-ai-risks-cassidy-shaheen-letter
+https://thehill.com/homenews/senate/6289524-gop-senators-criticize-commerce-secretary
 https://thehill.com/homenews/senate/6289545-kelly-ossoff-stock-trading-ban
+https://thehill.com/homenews/senate/6289854-republicans-diverge-trump-loyalty
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
 https://thehill.com/homenews/space/6067876-nasa-jared-isaacman-outlines-moon-base
@@ -5668,6 +5673,7 @@ https://thehill.com/newsletters/morning-report/6278174-ukraine-war-g20-florida-s
 https://thehill.com/newsletters/morning-report/6280746-marco-rubio-2028-shadow-race-trump-administration-g20-summit-farm-bill
 https://thehill.com/newsletters/morning-report/6284016-house-senate-gop-status-check-ndaa-farm-bill-fisa-college-sports-trump-administration-g20
 https://thehill.com/newsletters/morning-report/6286925-donald-trump-thomas-massie-epstein-files-transparency-act-2-veto-lutnick-testimony-nvidia
+https://thehill.com/newsletters/morning-report/6290035-republicans-donald-trump-lame-duck-finale-lutnick-hearing-epstein-files-bill
 https://thehill.com/newsletters/on-the-ballot/6038891-on-the-ballot-bipartisan-couples-tough-odds-research
 https://thehill.com/newsletters/on-the-ballot/6051469-on-the-ballot-markey-moulton-massachusetts-senate-primary
 https://thehill.com/newsletters/on-the-ballot/6066962-on-the-ballot-hasan-piker-democrats-michigan
@@ -6306,6 +6312,7 @@ https://thehill.com/opinion/cybersecurity/6176825-military-commercial-data-surve
 https://thehill.com/opinion/cybersecurity/6232948-gov-outages-staffing-crisis
 https://thehill.com/opinion/cybersecurity/6234226-super-intelligence-force-ai-safety
 https://thehill.com/opinion/cybersecurity/6239732-defense-agency-college-partnerships
+https://thehill.com/opinion/cybersecurity/6285630-protect-data-prevent-fraud
 https://thehill.com/opinion/education/5995190-kentucky-school-district-financial-mismanagement
 https://thehill.com/opinion/education/6045791-rapinoe-dismisses-high-school-athletes
 https://thehill.com/opinion/education/6046990-wake-county-gender-identity-controversy
@@ -6587,6 +6594,7 @@ https://thehill.com/opinion/healthcare/6280429-a-republican-answer-to-the-health
 https://thehill.com/opinion/healthcare/6280627-republican-healthcare-reform-proposals
 https://thehill.com/opinion/healthcare/6282321-expanding-naltrexone-access-treatment
 https://thehill.com/opinion/healthcare/6285419-federal-health-plans-obesity-restrictions
+https://thehill.com/opinion/healthcare/6286100-measles-outbreak-cost-millions
 https://thehill.com/opinion/immigration/6039522-reducing-immigration-litigation-hostility
 https://thehill.com/opinion/immigration/6053193-mega-master-calendar-hearings-impact
 https://thehill.com/opinion/immigration/6058430-florida-mandatory-death-penalty
