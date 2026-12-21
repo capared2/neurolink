@@ -95,6 +95,7 @@ https://theverge.com/2021/9/9/22665460/star-wars-knights-of-the-old-republic-rem
 https://theverge.com/2022/1/26/22902930/valve-steam-deck-release-date-gaming-handheld-pc
 https://theverge.com/2022/1/4/22858926/tp-link-archer-axe200-omni-wifi-6e-ces-2022
 https://theverge.com/2022/10/28/23427137/elon-musk-twitter-matt-levine-money-stuff
+https://theverge.com/2022/10/3/23384970/ikea-dirigera-smart-home-hub-price-release-date
 https://theverge.com/2022/11/11/23453575/omnicom-media-group-twitter-advertising-pause
 https://theverge.com/2022/11/16/23462444/evernote-acquired-mobile-developer-bending-spoons-2023
 https://theverge.com/2022/11/22/23474381/elon-musk-twitter-moderation-council-activist-promise
@@ -652,6 +653,7 @@ https://theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music
 https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research
 https://theverge.com/ai-artificial-intelligence/1056834/openai-drops-some-marginal-mathematics
 https://theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on
+https://theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know
 https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
 https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview
 https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity
@@ -674,6 +676,8 @@ https://theverge.com/ai-artificial-intelligence/1059822/chatgpts-voice-mode-can-
 https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
 https://theverge.com/ai-artificial-intelligence/1060030/timothee-chalamet-calls-for-ai-guardrails-on-snl
 https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+https://theverge.com/ai-artificial-intelligence/1060071/anthropics-latest-safeguards-block-claude-from-helping-pre-train-new-ai-models
+https://theverge.com/ai-artificial-intelligence/1060112/openais-new-voyager-program-will-give-businesses-early-access-to-its-new-ai-models
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -955,12 +959,14 @@ https://theverge.com/column/806767/you-need-to-listen-to-the-body-ive-seen-all-i
 https://theverge.com/column/821345/micro-dramas-how-hollywood
 https://theverge.com/column/837829/spotify-video-service
 https://theverge.com/column/885244/smart-tv-web-crawler-ai
+https://theverge.com/column/921654/optimizer-eight-sleep-ai-summaries-health-wellness
 https://theverge.com/column/925487/david-sacks-trump-administration-ai-model-review
 https://theverge.com/column/926250/netflix-tv-games-strategy
 https://theverge.com/column/948295/apple-tv-new-hbo
 https://theverge.com/column/952744/optimizer-sunscreen-bemotrizinol-fda-health
 https://theverge.com/column/963346/ai-data-centers-fight
 https://theverge.com/column/963917/optimizer-bryan-johnson-biohacking-health
+https://theverge.com/column/970056/optimizer-health-tracking-fitness-wearables-what-i-track-in-a-day
 https://theverge.com/column/970756/vertical-video-tiktok-youtube-instagram-streaming-facebook
 https://theverge.com/column/972937/foldable-phones-boring-apple
 https://theverge.com/column/976690/ai-writing-detectors-suspicion
@@ -1219,6 +1225,9 @@ https://theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us
 https://theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing
 https://theverge.com/entertainment/1059072/007-first-light-sequel
 https://theverge.com/entertainment/1059453/gta-6-ai-epic-games
+https://theverge.com/entertainment/1060060/bishops-last-move
+https://theverge.com/entertainment/1060061/heres-how-the-dunesday-opening-weekend-stacked-up
+https://theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series
 https://theverge.com/entertainment/800374/frankenstein-review-netflix-guillermo-del-toro
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
@@ -2099,6 +2108,7 @@ https://theverge.com/games/1059335/vampire-survivors-party-poncle
 https://theverge.com/games/1059502/steam-wont-allow-third-party-demo-focused-events-even-after-the-cancellation-of-next-fest
 https://theverge.com/games/1059751/a-concerning-story-about-a-playstation-account-hack
 https://theverge.com/games/1059841/somebody-got-doom-running-on-the-muse-charm
+https://theverge.com/games/1060091/xbox-and-playstation-both-get-to-keep-their-tariff-refunds
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
 https://theverge.com/games/684957/splitgate-2-hat-apology
@@ -2436,6 +2446,8 @@ https://theverge.com/news/628725/xbox-play-anywhere-1000-games
 https://theverge.com/news/630222/android-march-find-my-device-people-location-sharing-update
 https://theverge.com/news/631835/nvidia-blackwell-ultra-ai-chip-gb300
 https://theverge.com/news/632077/atari-2600-my-play-watch-pong-centipede-missile-command-super-breakout
+https://theverge.com/news/632267/democratic-ftc-commissioners-alvaro-bedoya-rebecca-kelly-slaughter-illegally-fired-trump
+https://theverge.com/news/632718/europe-digital-markets-act-apple-interoperability-smartwatches
 https://theverge.com/news/633405/esa-accessible-games-initiative-nintendo-google-microsoft-ea-ubisoft
 https://theverge.com/news/634977/instagram-school-partners-prioritize-reports
 https://theverge.com/news/636463/avengers-doomsday-cast-xmen-mcu
@@ -2481,6 +2493,7 @@ https://theverge.com/news/696047/senate-republican-spending-bill-passage-renewab
 https://theverge.com/news/699580/waymo-teen-account-phoenix
 https://theverge.com/news/700953/apple-tv-plus-slow-horses-season-seven
 https://theverge.com/news/708798/adobe-firefly-ai-generate-sound-effects-video-composition
+https://theverge.com/news/711860/proton-privacy-focused-ai-chatbot
 https://theverge.com/news/713653/judge-withdraws-cormedix-case-ai-citation-errors
 https://theverge.com/news/719103/camp-snap-cs8-digital-kodak-super-8-film-camer
 https://theverge.com/news/719606/forget-wood-the-new-razr-is-crystal
@@ -2778,7 +2791,9 @@ https://theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybers
 https://theverge.com/podcast/1058273/muse-ai-agents-skydive-vergecast
 https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review
 https://theverge.com/podcast/1059319/nvidia-china-lutnick-chips-vergecast
+https://theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic
 https://theverge.com/podcast/1059960/commodore-pet-pc-version-history
+https://theverge.com/podcast/1060145/headphone-jack-history-spectacular-vergecast
 https://theverge.com/podcast/882021/hank-green-complexly-non-profit-youtube-ai-algorithms-interview
 https://theverge.com/podcast/889177/prediction-markets-news-gambling-polymarket-kalshi-iran-war-regulation
 https://theverge.com/podcast/905198/meta-lawsuits-facebook-instagram-youtube-social-media-addiction-section-230
@@ -3017,6 +3032,7 @@ https://theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed
 https://theverge.com/policy/1059001/elizabeth-holmes-claims-new-evidence-could-prove-theranos-worked
 https://theverge.com/policy/1059592/luigi-mangione-is-sentenced-to-35-years-in-prison
 https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
+https://theverge.com/policy/1060127/senate-blocks-trumps-consumer-protection-nominee
 https://theverge.com/policy/677373/lawyers-chatgpt-hallucinations-ai
 https://theverge.com/policy/694155/big-balls-is-still-here
 https://theverge.com/policy/799473/facebook-meta-ice-jawboning
@@ -4566,6 +4582,12 @@ https://theverge.com/tech/1059462/best-things-installer-2026
 https://theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
 https://theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business
 https://theverge.com/tech/1060017/hbomberguy-adobe
+https://theverge.com/tech/1060048/singapore-has-opened-a-new-probe-into-megaspeed
+https://theverge.com/tech/1060053/samsung-is-preparing-the-next-era-of-tv-for-ces
+https://theverge.com/tech/1060068/apple-is-giving-third-party-smartwatches-better-iphone-access-in-japan
+https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+https://theverge.com/tech/1060106/ikea-matter-thread-dubbelkisel-controller-smart-lights
+https://theverge.com/tech/1060124/a-new-version-of-the-square-ish-mindone-pro-phone-is-getting-5g-and-a-faster-processor
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
@@ -4775,6 +4797,7 @@ https://theverge.com/tech/959455/honeycomb-aeronautical-echo-aviation-controller
 https://theverge.com/tech/959503/google-home-speaker-review-gemini-for-home
 https://theverge.com/tech/959604/sourdough-sidekick-review-king-arthur-starter
 https://theverge.com/tech/960408/apples-email-hiding-feature-is-reportedly-exposing-real-addresses
+https://theverge.com/tech/960509/ikko-mindone-pro-hands-on
 https://theverge.com/tech/960802/3d-printed-gun-laws-ghost-guns
 https://theverge.com/tech/960916/vizio-mini-led-quantum-tv-review
 https://theverge.com/tech/961332/qi-active-cooling-really-works
