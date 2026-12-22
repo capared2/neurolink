@@ -93,6 +93,7 @@ https://theverge.com/2021/6/13/22532185/xbox-series-x-mini-fridge-available-holi
 https://theverge.com/2021/7/23/22590249/pokemon-unite-nintendo-switch-hands-on-esports
 https://theverge.com/2021/7/7/22566634/moderna-mrna-flu-vaccine-trial
 https://theverge.com/2021/8/15/22625796/jury-apple-pay-300-million-patent-dispute-iphone
+https://theverge.com/2021/8/9/22613531/climate-change-united-nations-report-extreme-weather-ipcc
 https://theverge.com/2021/8/9/22617356/sony-crunchyroll-att-funimation-acquisition
 https://theverge.com/2021/9/1/22652655/qualcomm-aptx-lossless-announced-snapdragon-sound
 https://theverge.com/2021/9/14/22673497/tesla-nhtsa-autopilot-investigation-data-ford-gm-vw-toyota
@@ -688,6 +689,7 @@ https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-a
 https://theverge.com/ai-artificial-intelligence/1060404/spcx-trump-accounts
 https://theverge.com/ai-artificial-intelligence/1060860/chinas-moonshot-ai-releases-an-affordable-kimi-k3-model
 https://theverge.com/ai-artificial-intelligence/1060950/kaiser-permanente-nurses-are-striking-over-concerns-about-ai-in-healthcare
+https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1742,6 +1744,7 @@ https://theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-
 https://theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
 https://theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale
 https://theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
+https://theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -2127,6 +2130,7 @@ https://theverge.com/games/1059502/steam-wont-allow-third-party-demo-focused-eve
 https://theverge.com/games/1059751/a-concerning-story-about-a-playstation-account-hack
 https://theverge.com/games/1059841/somebody-got-doom-running-on-the-muse-charm
 https://theverge.com/games/1060091/xbox-and-playstation-both-get-to-keep-their-tariff-refunds
+https://theverge.com/games/1060193/jsaux-has-a-very-customizable-controller-coming-early-2027
 https://theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
@@ -2542,6 +2546,7 @@ https://theverge.com/news/785744/amazon-ftc-prime-subscription-settlment
 https://theverge.com/news/789412/new-nest-cams-nest-doorbell-launch-price-specs-release-date
 https://theverge.com/news/792650/amd-openai-five-year-ai-chip-agreement
 https://theverge.com/news/793136/google-japan-open-source-concept-dial-keyboard-rotary-phone
+https://theverge.com/news/794452/qualcomm-arduino-acquisition-uno-q
 https://theverge.com/news/797853/facebook-and-instagram-can-now-automatically-translate-and-dub-reels-in-hindi-and-portuguese
 https://theverge.com/news/798775/nvidia-spark-personal-ai-supercomputer
 https://theverge.com/news/798871/california-governor-newsom-age-gating-ab-1043
@@ -3292,6 +3297,7 @@ https://theverge.com/science/1052349/laurene-powell-jobs-apple-climate-change
 https://theverge.com/science/1053131/this-week-in-the-big-ai-data-center-buildout
 https://theverge.com/science/1054220/spacexs-50-billion-data-center-advances-in-arizona
 https://theverge.com/science/1056491/states-sue-trump-offshore-wind-farms
+https://theverge.com/science/1061020/lutnick-climate-change
 https://theverge.com/science/786067/clippers-kawhi-leonard-salary-cap-investigation-carbon-credit-climate-change
 https://theverge.com/science/839303/rfk-jr-s-vaccine-committee-says-hepatitis-b-shot-can-wait
 https://theverge.com/science/903949/delta-signs-with-amazon-not-starlink
@@ -4628,6 +4634,8 @@ https://theverge.com/tech/1060807/a-european-tablet-with-an-optional-e-ink-rear-
 https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
 https://theverge.com/tech/1060906/dreame-gets-a-lifeline-from-jd-com
 https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+https://theverge.com/tech/1060952/arduino-uno-q-m5stack-cardputer-since-board-computer
+https://theverge.com/tech/1061014/google-deepmind-says-its-new-ai-security-system-blocks-agentic-attacks-before-they-happen
 https://theverge.com/tech/1061032/you-can-run-linux-on-a-macbook-neo-now
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
@@ -5609,6 +5617,7 @@ https://theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-r
 https://theverge.com/transportation/1058583/the-bill-to-ban-chinese-cars-in-the-us-is-heading-to-trumps-desk
 https://theverge.com/transportation/1060181/stellantis-drops-out-of-ces
 https://theverge.com/transportation/1060964/this-fatal-tesla-crash-sounds-eerily-familiar
+https://theverge.com/transportation/1061127/waymo-says-it-tripled-its-footprint-in-2026
 https://theverge.com/transportation/609925/su
 https://theverge.com/transportation/655010/auto-industry-tariffs-white-house-confusion-china-canada
 https://theverge.com/transportation/760217/a-wild-miraidon-appeared
@@ -5631,6 +5640,7 @@ https://theverge.com/transportation/921290/california-driverless-vehicles-traffi
 https://theverge.com/transportation/928651/rivian-ai-voice-assistant-r1-r2
 https://theverge.com/transportation/937066/ferrari-luce-ev-jony-ive-marc-newson-lovefrom
 https://theverge.com/transportation/937439/american-airlines-starlink-wifi-speed
+https://theverge.com/transportation/938156/waymo-zeekr-ojai-robotaxi-passenger-trips
 https://theverge.com/transportation/955011/formula-e-season-13-electric-racing
 https://theverge.com/transportation/957033/polestar-banned-us-sales-china-software
 https://theverge.com/transportation/957194/waymo-opens-it-up-to-everyone-in-nashville
