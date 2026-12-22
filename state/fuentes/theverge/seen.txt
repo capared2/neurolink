@@ -7,6 +7,7 @@ https://theverge.com/2011/11/24/2584557/susan-kare-apple-interface-designer-sket
 https://theverge.com/2011/12/7/2616348/3d-dram-ibm-micron-128-gbps
 https://theverge.com/2012/7/30/3205284/twitter-stock-ticker-cashtag-links-official
 https://theverge.com/2013/1/20/3897238/batmobile-fetches-4-2-million-at-auction
+https://theverge.com/2013/11/14/5103196/jolla-sailfish-os-smartphone-finland-release-date
 https://theverge.com/2013/4/9/4206176/htc-first-review-facebook-phone
 https://theverge.com/2013/5/22/4354796/xbox-one-always-online-requirement-used-games-confusion
 https://theverge.com/2013/5/3/4296002/another-rare-working-apple-1-signed-by-steve-wozniak-headed-to-auction
@@ -29,6 +30,7 @@ https://theverge.com/2015/9/22/9374067/the-simpsons-vhs-tape-urban-legend
 https://theverge.com/2016/4/21/11477036/free-vpn-opera-web-browser
 https://theverge.com/2016/4/25/11503598/esa-tim-peake-international-space-station-london-marathon-record
 https://theverge.com/2016/5/25/11766344/microsoft-nokia-impairment-layoffs-may-2016
+https://theverge.com/2016/6/30/12072408/tesla-autopilot-car-crash-death-autonomous-model-s
 https://theverge.com/2017/10/10/16452162/windows-phone-history-glorious-failure
 https://theverge.com/2017/11/17/16669024/tesla-roadster-2017-fastest-car-world
 https://theverge.com/2017/12/18/16792070/marvel-editor-in-chief-akira-yoshida-cebulski-cultural-appropriation
@@ -53,6 +55,7 @@ https://theverge.com/2019/3/25/18280589/apple-arcade-gaming-subscription-release
 https://theverge.com/2019/4/22/18510828/tesla-elon-musk-autonomy-day-investor-comments-self-driving-cars-predictions
 https://theverge.com/2019/4/4/18295190/facebook-ad-delivery-housing-job-race-gender-bias-study-northeastern-upturn
 https://theverge.com/2019/5/31/18646098/formula-e-gen2-drive-electric-racecar
+https://theverge.com/2019/8/1/20750715/tesla-autopilot-crash-lawsuit-wrongful-death
 https://theverge.com/2019/8/28/20836524/google-pixel-3a-production-china-nokia-factory-vietnam-trade-war-tariffs
 https://theverge.com/2020/1/6/21054353/samsung-ballie-robot-ai-assistant-ces-2020
 https://theverge.com/2020/10/15/21516729/facebook-twitter-new-york-post-hunter-biden-emails-laptop-story-social-media-moderation-problems
@@ -683,6 +686,8 @@ https://theverge.com/ai-artificial-intelligence/1060071/anthropics-latest-safegu
 https://theverge.com/ai-artificial-intelligence/1060112/openais-new-voyager-program-will-give-businesses-early-access-to-its-new-ai-models
 https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions
 https://theverge.com/ai-artificial-intelligence/1060404/spcx-trump-accounts
+https://theverge.com/ai-artificial-intelligence/1060860/chinas-moonshot-ai-releases-an-affordable-kimi-k3-model
+https://theverge.com/ai-artificial-intelligence/1060950/kaiser-permanente-nurses-are-striking-over-concerns-about-ai-in-healthcare
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1233,6 +1238,9 @@ https://theverge.com/entertainment/1059453/gta-6-ai-epic-games
 https://theverge.com/entertainment/1060060/bishops-last-move
 https://theverge.com/entertainment/1060061/heres-how-the-dunesday-opening-weekend-stacked-up
 https://theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series
+https://theverge.com/entertainment/1060819/doomsdays-post-credits-scene-is-now-in-every-theater
+https://theverge.com/entertainment/1060835/spotify-is-working-on-an-ai-playlist-management-feature
+https://theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer
 https://theverge.com/entertainment/800374/frankenstein-review-netflix-guillermo-del-toro
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
@@ -1249,6 +1257,7 @@ https://theverge.com/entertainment/891979/project-hail-mary-review-ryan-gosling
 https://theverge.com/entertainment/895065/sotomayor-wabi-sabi-review
 https://theverge.com/entertainment/897923/ghost-in-the-machine-valerie-veatch-interview
 https://theverge.com/entertainment/907293/netflix-playground-kids-games-app
+https://theverge.com/entertainment/908339/spotify-prompted-playlists-podcasts
 https://theverge.com/entertainment/911521/spider-man-beyond-the-spider-verse-is-still-coming-next-summer
 https://theverge.com/entertainment/913387/some-fresh-playdate-news
 https://theverge.com/entertainment/915027/deezer-ai-music-daily-uploads
@@ -1727,7 +1736,9 @@ https://theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-pl
 https://theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale
 https://theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale
 https://theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban
+https://theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers
 https://theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale
+https://theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale
 https://theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
 https://theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale
 https://theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
@@ -2116,6 +2127,7 @@ https://theverge.com/games/1059502/steam-wont-allow-third-party-demo-focused-eve
 https://theverge.com/games/1059751/a-concerning-story-about-a-playstation-account-hack
 https://theverge.com/games/1059841/somebody-got-doom-running-on-the-muse-charm
 https://theverge.com/games/1060091/xbox-and-playstation-both-get-to-keep-their-tariff-refunds
+https://theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues
 https://theverge.com/games/633885/gdc-2025-best-indie-games
 https://theverge.com/games/682063/the-new-york-times-nyt-games-crossplay-scrabble-pips
 https://theverge.com/games/684957/splitgate-2-hat-apology
@@ -2569,6 +2581,7 @@ https://theverge.com/news/820580/project-kuiper-amazon-leo-rebrand
 https://theverge.com/news/820858/whatsapp-third-party-messaging-date-eu-e2ee
 https://theverge.com/news/821581/disney-youtube-tv-deal-agreement-espn
 https://theverge.com/news/822450/zigbee-4-0-suzi-smart-home-wireless-mesh-network-ble
+https://theverge.com/news/822833/google-antigravity-ide-coding-agent-gemini-3-pro
 https://theverge.com/news/823018/honeycomb-aeronautical-echo-aviation-controller-gamepad-pc-flight-simulator
 https://theverge.com/news/823562/cloudflare-outage-wake-up-call-websites
 https://theverge.com/news/823958/here-come-the-third-party-steam-machine-accessories
@@ -3041,8 +3054,10 @@ https://theverge.com/policy/1059001/elizabeth-holmes-claims-new-evidence-could-p
 https://theverge.com/policy/1059592/luigi-mangione-is-sentenced-to-35-years-in-prison
 https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 https://theverge.com/policy/1060127/senate-blocks-trumps-consumer-protection-nominee
+https://theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse
 https://theverge.com/policy/1060563/top-democrats-warn-nvidias-hugging-face-deal-could-consolidate-its-power
 https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia
+https://theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
 https://theverge.com/policy/677373/lawyers-chatgpt-hallucinations-ai
 https://theverge.com/policy/694155/big-balls-is-still-here
 https://theverge.com/policy/799473/facebook-meta-ice-jawboning
@@ -4588,6 +4603,7 @@ https://theverge.com/tech/1059069/dyson-camerajet-toothbrush-leak-tube-tear-fixe
 https://theverge.com/tech/1059110/google-drops-its-copyright-lawsuit-against-web-scraper-serpapi
 https://theverge.com/tech/1059145/eve-smart-home-thermostat-ship-available-matter-thread-apple-adaptive-temperature
 https://theverge.com/tech/1059180/nvidias-board-may-have-considered-reinstating-jensen-huang-sooner-than-previously-known
+https://theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk
 https://theverge.com/tech/1059462/best-things-installer-2026
 https://theverge.com/tech/1059729/tv-companies-naming-rtings-firmware
 https://theverge.com/tech/1059835/muse-will-soon-help-metas-advertising-business
@@ -4607,6 +4623,12 @@ https://theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission
 https://theverge.com/tech/1060488/european-space-agency-esa-second-generation-galileo-navigation-satellites
 https://theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1
 https://theverge.com/tech/1060653/fisa-section-702-extension-passed
+https://theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy
+https://theverge.com/tech/1060807/a-european-tablet-with-an-optional-e-ink-rear-screen
+https://theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces
+https://theverge.com/tech/1060906/dreame-gets-a-lifeline-from-jd-com
+https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+https://theverge.com/tech/1061032/you-can-run-linux-on-a-macbook-neo-now
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
@@ -4697,6 +4719,7 @@ https://theverge.com/tech/905258/xteink-x3-e-ink-reader-ebooks-hands-on
 https://theverge.com/tech/905398/apple-iphone-anniversary-jobs-release
 https://theverge.com/tech/905898/my-play-watch-mega-man-2-nes-gaming-smartwatch
 https://theverge.com/tech/905946/windows-11-forced-obsolescence-linux-thinkpad
+https://theverge.com/tech/907431/samsung-galaxy-s27-pro-privacy-display-rumor
 https://theverge.com/tech/907670/insta360-snap-usb-c-magsafe-screen-selfies-smartphone-rear-camera
 https://theverge.com/tech/907856/iphone-fold-dummy-design-delay-production
 https://theverge.com/tech/908962/dyson-hushjet-mini-cool-personal-handheld-fan-hands-on
@@ -5585,6 +5608,7 @@ https://theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lida
 https://theverge.com/transportation/1057968/tesla-cybercabs-suspended-in-round-rock-texas-following-highway-crash
 https://theverge.com/transportation/1058583/the-bill-to-ban-chinese-cars-in-the-us-is-heading-to-trumps-desk
 https://theverge.com/transportation/1060181/stellantis-drops-out-of-ces
+https://theverge.com/transportation/1060964/this-fatal-tesla-crash-sounds-eerily-familiar
 https://theverge.com/transportation/609925/su
 https://theverge.com/transportation/655010/auto-industry-tariffs-white-house-confusion-china-canada
 https://theverge.com/transportation/760217/a-wild-miraidon-appeared
@@ -5599,6 +5623,7 @@ https://theverge.com/transportation/874385/waymo-school-bus-austin-safety-robota
 https://theverge.com/transportation/881354/new-york-drops-plan-to-legalize-robotaxis-waymo
 https://theverge.com/transportation/881873/tesla-cybertruck-awd-price-cut
 https://theverge.com/transportation/900857/in-a-pinch-waymo-relies-on-cops-and-firefighters-to-move-its-robotaxis
+https://theverge.com/transportation/905947/slate-truck-ev-minimal-range-size-interior-design
 https://theverge.com/transportation/907976/elon-musk-terafab-intel-ai-chip-spacex-tesla
 https://theverge.com/transportation/908287/los-angeles-say-hi-to-your-new-robotaxi
 https://theverge.com/transportation/919532/joby-aviation-electric-air-taxi-jfk-manhattan-faa
