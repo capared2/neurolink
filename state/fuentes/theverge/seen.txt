@@ -120,6 +120,7 @@ https://theverge.com/2022/3/25/22996954/go-read-interview-former-tesla-employees
 https://theverge.com/2022/3/31/22996690/joe-biden-defense-production-act-ev-batteries
 https://theverge.com/2022/3/31/23004352/microsoft-phone-link-rebranding-windows-11-design-update
 https://theverge.com/2022/4/19/23030160/logitech-lift-ergonomic-vertical-wireless-mouse-price-features
+https://theverge.com/2022/4/4/23009841/samsung-qd-oled-tv-s95b-preview
 https://theverge.com/2022/5/23/23138438/rodecaster-ii-pro-audio-mixer-announced-price-release-date
 https://theverge.com/2022/5/25/23141533/amazon-package-delivery-injuries-dsp-contractors-rates-2021
 https://theverge.com/2022/5/5/23058295/elon-musk-twitter-funding-qatar-larry-ellison
@@ -143,6 +144,7 @@ https://theverge.com/2023/11/8/23952736/uk-online-safety-act-ofcom-illegal-harms
 https://theverge.com/2023/12/27/24016212/new-york-times-openai-microsoft-lawsuit-copyright-infringement
 https://theverge.com/2023/12/3/23986187/filmic-staff-laid-off-bending-spoons
 https://theverge.com/2023/2/4/23585948/spotify-founder-daniel-ek-ai-body-health-scanner
+https://theverge.com/2023/2/7/23589306/samsung-s95c-qd-oled-tv-price-release-date-features
 https://theverge.com/2023/3/13/23637401/samsung-fake-moon-photos-ai-galaxy-s21-s23-ultra
 https://theverge.com/2023/3/30/23663457/star-trek-starfleet-academy-paramount-plus-streaming-tv-2024
 https://theverge.com/2023/3/6/23628238/elon-musk-alex-gibney-documentary-announced
@@ -1244,6 +1246,8 @@ https://theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraf
 https://theverge.com/entertainment/1060819/doomsdays-post-credits-scene-is-now-in-every-theater
 https://theverge.com/entertainment/1060835/spotify-is-working-on-an-ai-playlist-management-feature
 https://theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer
+https://theverge.com/entertainment/1061892/clint-eastwood-has-died
+https://theverge.com/entertainment/1061910/lionsgate-used-ai-to-retool-its-michael-jackson-biopic
 https://theverge.com/entertainment/800374/frankenstein-review-netflix-guillermo-del-toro
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
@@ -1746,6 +1750,7 @@ https://theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab
 https://theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale
 https://theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale
 https://theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale
+https://theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -2453,6 +2458,7 @@ https://theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind
 https://theverge.com/news/1055877/ios-27-3-health-app-fitness-plus-glp-1
 https://theverge.com/news/1059152/de-extinction-dire-wolf-pullies-investigation
 https://theverge.com/news/1060381/new-york-surveillance-pricing-ban
+https://theverge.com/news/1061900/samsung-display-is-bringing-the-first-83-inch-qd-oled-to-ces
 https://theverge.com/news/599220/it-m
 https://theverge.com/news/599711/boom-supersonic-xb-1-test-plane-sound-barrier-flight
 https://theverge.com/news/604996/elon-musk-trump-doge-usaid-treasury-payments
@@ -4638,6 +4644,7 @@ https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websi
 https://theverge.com/tech/1060952/arduino-uno-q-m5stack-cardputer-since-board-computer
 https://theverge.com/tech/1061014/google-deepmind-says-its-new-ai-security-system-blocks-agentic-attacks-before-they-happen
 https://theverge.com/tech/1061032/you-can-run-linux-on-a-macbook-neo-now
+https://theverge.com/tech/1061897/soon-youll-be-able-to-connect-your-bluetooth-headphones-to-in-flight-entertainment-via-android
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
