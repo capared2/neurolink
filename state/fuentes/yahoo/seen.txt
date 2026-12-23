@@ -1075,11 +1075,13 @@ https://finance.yahoo.com/energy/articles/bessent-sees-oil-low-40-184252971.html
 https://finance.yahoo.com/energy/articles/best-3-nuclear-energy-stocks-091500587.html
 https://finance.yahoo.com/energy/articles/big-oil-betting-billions-nuclear-000000256.html
 https://finance.yahoo.com/energy/articles/bigger-geothermal-bet-google-fervo-013902756.html
+https://finance.yahoo.com/energy/articles/biggest-us-grid-pjm-power-213452473.html
 https://finance.yahoo.com/energy/articles/bill-gates-backed-fervo-energy-040100655.html
 https://finance.yahoo.com/energy/articles/billionaire-harold-hamm-makes-deal-171809886.html
 https://finance.yahoo.com/energy/articles/billionaire-peter-thiel-fund-betting-191836321.html
 https://finance.yahoo.com/energy/articles/bloom-energys-power-connect-system-173000257.html
 https://finance.yahoo.com/energy/articles/bp-louisiana-agree-resolve-deepwater-171253217.html
+https://finance.yahoo.com/energy/articles/brookfield-sells-google-tied-hydropower-210121011.html
 https://finance.yahoo.com/energy/articles/bruker-brkr-wagers-fusion-energy-144830622.html
 https://finance.yahoo.com/energy/articles/california-resources-crc-sells-uinta-162106302.html
 https://finance.yahoo.com/energy/articles/carlyle-expands-canadian-energy-footprint-165537473.html
@@ -1268,6 +1270,7 @@ https://finance.yahoo.com/energy/articles/oil-futures-2027-jumped-almost-1851539
 https://finance.yahoo.com/energy/articles/oil-holds-advance-expanding-middle-220155933.html
 https://finance.yahoo.com/energy/articles/oil-holds-gain-middle-east-220240756.html
 https://finance.yahoo.com/energy/articles/oil-holds-near-four-month-230119117.html
+https://finance.yahoo.com/energy/articles/oil-holds-surge-pick-vessel-230240206.html
 https://finance.yahoo.com/energy/articles/oil-holds-three-day-gain-220357533.html
 https://finance.yahoo.com/energy/articles/oil-holds-two-day-gain-230315903.html
 https://finance.yahoo.com/energy/articles/oil-jumps-week-open-us-220601450.html
@@ -2254,6 +2257,7 @@ https://finance.yahoo.com/markets/article/trump-promises-his-venezuela-oil-deal-
 https://finance.yahoo.com/markets/article/trump-reignites-trade-wars-as-americans-opinions-of-tariffs-continue-to-drop-150941686.html
 https://finance.yahoo.com/markets/article/trump-says-chinas-xi-seemed-to-like-renaming-ai-as-super-intelligence-193805901.html
 https://finance.yahoo.com/markets/article/trump-says-huang-should-remain-at-nvidia-but-his-full-throated-defense-is-softening-153958511.html
+https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html
 https://finance.yahoo.com/markets/article/trump-threatens-to-stop-trading-with-countries-that-have-a-trade-deficit-unless-the-fed-cuts-rates-150838488.html
 https://finance.yahoo.com/markets/article/trumps-trade-war-with-canada-is-increasingly-reliant-on-a-disputed-95-year-old-tariff-law-155809278.html
 https://finance.yahoo.com/markets/article/under-30-and-think-youll-never-own-a-home-heres-what-a-star-housing-strategist-recommends-172932746.html
@@ -6168,6 +6172,7 @@ https://finance.yahoo.com/news/meta-settles-us-states-over-130318028.html
 https://finance.yahoo.com/news/microsoft-reports-130-billion-data-210057149.html
 https://finance.yahoo.com/news/morning-bid-hike-104500949.html
 https://finance.yahoo.com/news/morning-bid-oil-swoons-ai-103925671.html
+https://finance.yahoo.com/news/nike-mulls-cutting-ties-lebron-214759535.html
 https://finance.yahoo.com/news/nvidia-ceo-huang-disclosed-more-004536234.html
 https://finance.yahoo.com/news/nvidia-pauses-revenue-sharing-deals-223140237.html
 https://finance.yahoo.com/news/nvidia-warns-chip-buyers-legal-073724047.html
@@ -7099,6 +7104,7 @@ https://finance.yahoo.com/small-business/articles/bankrupt-burger-franchisee-clo
 https://finance.yahoo.com/small-business/articles/barilla-shake-domestic-pasta-production-124922948.html
 https://finance.yahoo.com/small-business/articles/beloved-barbecue-ribs-chain-closes-235000514.html
 https://finance.yahoo.com/small-business/articles/beloved-home-supplies-chain-closing-161700059.html
+https://finance.yahoo.com/small-business/articles/beloved-pizza-chain-files-chapter-234814303.html
 https://finance.yahoo.com/small-business/articles/benihana-betting-people-want-food-170023454.html
 https://finance.yahoo.com/small-business/articles/bffs-open-war-better-com-100400305.html
 https://finance.yahoo.com/small-business/articles/bishop-fleming-appoints-advisory-partner-113611415.html
@@ -26292,6 +26298,7 @@ https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-053000196.
 https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-063000887.html
 https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-152123445.html
 https://sports.yahoo.com/boxing/articles/tyson-fury-vs-anthony-joshua-231300132.html
+https://sports.yahoo.com/boxing/articles/video-jake-pauls-allure-run-020044026.html
 https://sports.yahoo.com/boxing/articles/why-did-anthony-joshua-miss-101230031.html
 https://sports.yahoo.com/boxing/articles/why-jake-paul-continued-boxing-111848972.html
 https://sports.yahoo.com/boxing/breaking-news/article/jake-paul-boxing-return-christmas-eve-cedric-doumbe-140649419.html
@@ -26704,6 +26711,7 @@ https://sports.yahoo.com/college-football/articles/arch-manning-shows-unmistakab
 https://sports.yahoo.com/college-football/articles/arizona-qb-noah-fifita-selected-170250947.html
 https://sports.yahoo.com/college-football/articles/arkansas-braylen-russell-makes-huge-204844035.html
 https://sports.yahoo.com/college-football/articles/atlanta-music-icon-set-headline-103000987.html
+https://sports.yahoo.com/college-football/articles/auburns-2027-roster-snapshot-where-015628598.html
 https://sports.yahoo.com/college-football/articles/axed-robinson-told-still-cardiff-131754135.html
 https://sports.yahoo.com/college-football/articles/ben-collins-talks-onions-holiday-004206979.html
 https://sports.yahoo.com/college-football/articles/bianchi-jon-sumrall-made-florida-021100034.html
@@ -26764,6 +26772,7 @@ https://sports.yahoo.com/college-football/articles/dave-portnoy-takes-aim-nick-1
 https://sports.yahoo.com/college-football/articles/days-massive-sec-coaching-buyouts-142549621.html
 https://sports.yahoo.com/college-football/articles/db-commit-building-bond-florida-224527213.html
 https://sports.yahoo.com/college-football/articles/deion-sanders-makes-colorado-transfer-050700993.html
+https://sports.yahoo.com/college-football/articles/delaware-struggles-stop-miami-oh-020732523.html
 https://sports.yahoo.com/college-football/articles/democrat-leader-rails-against-college-230902662.html
 https://sports.yahoo.com/college-football/articles/derek-mason-mtsu-finish-regular-110417060.html
 https://sports.yahoo.com/college-football/articles/derrek-cooper-makes-college-football-005137107.html
@@ -26817,6 +26826,7 @@ https://sports.yahoo.com/college-football/articles/georgia-football-secures-comm
 https://sports.yahoo.com/college-football/articles/georgia-football-took-care-business-025316061.html
 https://sports.yahoo.com/college-football/articles/georgia-football-wr-sacovie-white-025304737.html
 https://sports.yahoo.com/college-football/articles/georgia-gabe-harris-status-sec-005048925.html
+https://sports.yahoo.com/college-football/articles/georgia-southern-beats-toledo-21-020014448.html
 https://sports.yahoo.com/college-football/articles/georgia-vs-texas-prediction-sec-100648492.html
 https://sports.yahoo.com/college-football/articles/georgias-stockton-byus-bachmeier-bring-212305386.html
 https://sports.yahoo.com/college-football/articles/glenn-schumann-fix-fsu-football-110550920.html
@@ -27045,6 +27055,7 @@ https://sports.yahoo.com/college-football/articles/ucf-vs-colorado-prediction-bu
 https://sports.yahoo.com/college-football/articles/ucla-bob-chesney-sweeps-big-181647367.html
 https://sports.yahoo.com/college-football/articles/ucla-gets-roasted-over-poor-025801058.html
 https://sports.yahoo.com/college-football/articles/ucla-gets-roasted-over-poor-025801803.html
+https://sports.yahoo.com/college-football/articles/ucla-star-qb-coming-back-020949251.html
 https://sports.yahoo.com/college-football/articles/uh-senior-linebacker-ho-ohuli-223600692.html
 https://sports.yahoo.com/college-football/articles/uhs-old-man-club-prepares-130000878.html
 https://sports.yahoo.com/college-football/articles/unc-qb-travis-burgess-earns-030625637.html
@@ -27958,6 +27969,7 @@ https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-te
 https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-waiver-wire-ted-hurst-iii-leads-pickups-for-the-first-week-of-the-playoffs-185528524.html
 https://sports.yahoo.com/fantasy/article/week-15-yahoo-fantasy-x-arena-club-slab-packs-playoffs-are-here-chase-josh-allen-caleb-williams-and-chris-olave-010129312.html
 https://sports.yahoo.com/fantasy/article/week-16-fantasy-football-waiver-wire-emanuel-wilson-harrison-wallace-iii-lead-semifinal-pickups-192713937.html
+https://sports.yahoo.com/fantasy/article/week-16-fantasy-football-waiver-wire-emanuel-wilson-harrison-wallace-iii-lead-semifinal-pickups-playoffs-adds-155216261.html
 https://sports.yahoo.com/fantasy/article/week-2-yahoo-fantasy-x-arena-club-slab-packs-caleb-williams-jahmyr-gibbs-among-chase-cards-001453220.html
 https://sports.yahoo.com/fantasy/article/week-3-yahoo-fantasy-x-arena-club-slab-packs-josh-allen-patrick-mahomes-among-chase-cards-000055005.html
 https://sports.yahoo.com/fantasy/article/week-5-fantasy-football-toolkit-rankings-sleepers-startsit-advice-and-more-202729965.html
@@ -28104,6 +28116,7 @@ https://sports.yahoo.com/general/articles/tribute-family-legacy-brother-switched
 https://sports.yahoo.com/general/articles/two-barcelona-stars-christmas-gifts-211200720.html
 https://sports.yahoo.com/general/articles/wade-resumes-record-chase-newcastle-125121638.html
 https://sports.yahoo.com/general/articles/wales-v-japan-tv-channel-060000349.html
+https://sports.yahoo.com/general/articles/want-actor-ken-carman-goes-020007654.html
 https://sports.yahoo.com/general/articles/watch-alex-careys-throw-hits-125600097.html
 https://sports.yahoo.com/general/articles/watch-uk-championship-final-world-125841158.html
 https://sports.yahoo.com/general/articles/wealdstone-bring-trio-short-term-141213349.html
@@ -28223,6 +28236,7 @@ https://sports.yahoo.com/high-school-sports/articles/gonna-miss-seniors-lake-tra
 https://sports.yahoo.com/high-school-sports/articles/gordon-wins-fourth-straight-title-050545319.html
 https://sports.yahoo.com/high-school-sports/articles/greater-cincinnati-soccer-stars-earn-204354640.html
 https://sports.yahoo.com/high-school-sports/articles/greater-cincinnati-soccer-stars-earn-204354879.html
+https://sports.yahoo.com/high-school-sports/articles/haddon-heights-boys-basketball-stuns-015735259.html
 https://sports.yahoo.com/high-school-sports/articles/heres-know-2026-27-ciac-190000185.html
 https://sports.yahoo.com/high-school-sports/articles/heritage-christian-shows-heart-hustle-050747245.html
 https://sports.yahoo.com/high-school-sports/articles/hickory-lane-driveway-alford-court-025725199.html
@@ -28280,11 +28294,13 @@ https://sports.yahoo.com/high-school-sports/articles/top-florida-high-school-foo
 https://sports.yahoo.com/high-school-sports/articles/top-florida-high-school-football-110519765.html
 https://sports.yahoo.com/high-school-sports/articles/top-tier-basketball-players-vote-150107124.html
 https://sports.yahoo.com/high-school-sports/articles/top-tier-basketball-players-vote-150107984.html
+https://sports.yahoo.com/high-school-sports/articles/travis-erickson-high-school-sports-020200454.html
 https://sports.yahoo.com/high-school-sports/articles/tre-moore-immediate-impact-washingtons-130145899.html
 https://sports.yahoo.com/high-school-sports/articles/tssaa-football-championship-game-pairings-023248622.html
 https://sports.yahoo.com/high-school-sports/articles/tssaa-football-championship-scores-2026-062350196.html
 https://sports.yahoo.com/high-school-sports/articles/tssaa-football-championship-scores-2026-062350469.html
 https://sports.yahoo.com/high-school-sports/articles/tssaa-football-playoffs-scores-tennessee-023252065.html
+https://sports.yahoo.com/high-school-sports/articles/tuesdays-high-school-basketball-scoreboard-020205175.html
 https://sports.yahoo.com/high-school-sports/articles/unbeaten-shen-hockey-steamrolls-rivalry-050412340.html
 https://sports.yahoo.com/high-school-sports/articles/vote-10-nominees-nov-30-150139785.html
 https://sports.yahoo.com/high-school-sports/articles/vote-cfbhn-herald-tribune-girls-150119214.html
@@ -28346,10 +28362,12 @@ https://sports.yahoo.com/mens-college-basketball/articles/14-lsu-basketball-upse
 https://sports.yahoo.com/mens-college-basketball/articles/26-old-husband-father-farmer-184518103.html
 https://sports.yahoo.com/mens-college-basketball/articles/26-old-husband-father-farmer-184518686.html
 https://sports.yahoo.com/mens-college-basketball/articles/3-observations-indiana-men-basketball-022444430.html
+https://sports.yahoo.com/mens-college-basketball/articles/3-takeaways-indiana-92-61-021231804.html
 https://sports.yahoo.com/mens-college-basketball/articles/3-things-stood-purdue-basketball-025501120.html
 https://sports.yahoo.com/mens-college-basketball/articles/3-things-stood-purdue-basketball-025501144.html
 https://sports.yahoo.com/mens-college-basketball/articles/5-takeaways-michigan-loss-miami-224539516.html
 https://sports.yahoo.com/mens-college-basketball/articles/6-things-learned-college-basketball-044723339.html
+https://sports.yahoo.com/mens-college-basketball/articles/abram-pagonis-lead-drexel-past-021328591.html
 https://sports.yahoo.com/mens-college-basketball/articles/abram-scores-13-drexels-62-233213897.html
 https://sports.yahoo.com/mens-college-basketball/articles/acc-roundup-louisville-loses-again-131800597.html
 https://sports.yahoo.com/mens-college-basketball/articles/ace-glass-scores-18-no-032446744.html
@@ -28357,6 +28375,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/alabama-basketball-dow
 https://sports.yahoo.com/mens-college-basketball/articles/alex-condon-makes-sec-history-044704324.html
 https://sports.yahoo.com/mens-college-basketball/articles/analysis-no-19-byu-melts-001317612.html
 https://sports.yahoo.com/mens-college-basketball/articles/analysis-no-19-byu-rides-033818033.html
+https://sports.yahoo.com/mens-college-basketball/articles/arkansas-basketball-eases-past-central-020219051.html
 https://sports.yahoo.com/mens-college-basketball/articles/auburn-basketball-coach-steven-pearl-142756161.html
 https://sports.yahoo.com/mens-college-basketball/articles/battle-4-atlantis-2026-bracket-110607026.html
 https://sports.yahoo.com/mens-college-basketball/articles/berg-22-points-13-rebounds-030817329.html
@@ -28374,6 +28393,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/college-basketball-exp
 https://sports.yahoo.com/mens-college-basketball/articles/connecticut-catharsis-044306603.html
 https://sports.yahoo.com/mens-college-basketball/articles/cooper-scores-19-off-bench-052724178.html
 https://sports.yahoo.com/mens-college-basketball/articles/dame-sarr-mri-following-duke-033553442.html
+https://sports.yahoo.com/mens-college-basketball/articles/darren-harris-scores-career-high-022005500.html
 https://sports.yahoo.com/mens-college-basketball/articles/daughtry-scores-31-stony-brook-202308040.html
 https://sports.yahoo.com/mens-college-basketball/articles/delaware-state-knocks-off-franklin-210905445.html
 https://sports.yahoo.com/mens-college-basketball/articles/diops-20-lead-umkc-past-225719331.html
@@ -28381,6 +28401,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/drake-mens-basketball-
 https://sports.yahoo.com/mens-college-basketball/articles/duke-dominates-glass-beats-grambling-183315014.html
 https://sports.yahoo.com/mens-college-basketball/articles/duke-earns-big-road-win-051744396.html
 https://sports.yahoo.com/mens-college-basketball/articles/dylan-watt-scores-24-army-024521214.html
+https://sports.yahoo.com/mens-college-basketball/articles/eagles-basketball-survives-ugly-game-021559064.html
 https://sports.yahoo.com/mens-college-basketball/articles/eastern-washington-secures-91-68-050217269.html
 https://sports.yahoo.com/mens-college-basketball/articles/emporia-state-men-basketball-drops-051127597.html
 https://sports.yahoo.com/mens-college-basketball/articles/erichsen-19-lead-radford-over-212828040.html
@@ -28390,6 +28411,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/freshmen-jeremy-fears-
 https://sports.yahoo.com/mens-college-basketball/articles/freshmen-jeremy-fears-fuel-michigan-004123371.html
 https://sports.yahoo.com/mens-college-basketball/articles/freshmen-jeremy-fears-fuel-michigan-004123705.html
 https://sports.yahoo.com/mens-college-basketball/articles/freshmen-jeremy-fears-fuel-michigan-004357064.html
+https://sports.yahoo.com/mens-college-basketball/articles/fsu-avoids-disastrous-loss-against-015548181.html
 https://sports.yahoo.com/mens-college-basketball/articles/game-preview-gonzaga-creighton-clash-191653175.html
 https://sports.yahoo.com/mens-college-basketball/articles/gardner-webb-defeats-north-carolina-213043765.html
 https://sports.yahoo.com/mens-college-basketball/articles/georgetown-basketball-ed-cooley-changing-004457533.html
@@ -28411,6 +28433,8 @@ https://sports.yahoo.com/mens-college-basketball/articles/iowa-basketball-vs-ala
 https://sports.yahoo.com/mens-college-basketball/articles/iowa-state-basketball-guard-killyan-164910359.html
 https://sports.yahoo.com/mens-college-basketball/articles/jo-van-buggenhout-leaves-sacred-043040404.html
 https://sports.yahoo.com/mens-college-basketball/articles/johnson-scores-39-mcneese-defeats-005631848.html
+https://sports.yahoo.com/mens-college-basketball/articles/jordan-scott-delivers-career-night-020500844.html
+https://sports.yahoo.com/mens-college-basketball/articles/jordan-scott-scores-career-high-021258504.html
 https://sports.yahoo.com/mens-college-basketball/articles/just-love-place-much-shrewsburys-233349224.html
 https://sports.yahoo.com/mens-college-basketball/articles/kansas-state-vs-alabama-score-230035095.html
 https://sports.yahoo.com/mens-college-basketball/articles/kentucky-dominates-statement-victory-rupp-042133040.html
@@ -28450,6 +28474,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/no-2-virginia-beats-ma
 https://sports.yahoo.com/mens-college-basketball/articles/no-25-tennessee-beats-marist-232658013.html
 https://sports.yahoo.com/mens-college-basketball/articles/no-3-florida-basketball-falls-053643715.html
 https://sports.yahoo.com/mens-college-basketball/articles/no-3-texas-remains-undefeated-042957941.html
+https://sports.yahoo.com/mens-college-basketball/articles/no-4-lsu-plays-without-020634939.html
 https://sports.yahoo.com/mens-college-basketball/articles/no-7-texas-face-saint-192444888.html
 https://sports.yahoo.com/mens-college-basketball/articles/north-carolina-guard-matt-able-053443712.html
 https://sports.yahoo.com/mens-college-basketball/articles/north-carolina-michael-malone-outraged-074125759.html
@@ -28466,6 +28491,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/portland-state-wins-85
 https://sports.yahoo.com/mens-college-basketball/articles/pryce-sandfort-scores-13-19-202251617.html
 https://sports.yahoo.com/mens-college-basketball/articles/purdue-basketball-prevails-wild-finish-041649807.html
 https://sports.yahoo.com/mens-college-basketball/articles/quentin-coleman-10-games-052427260.html
+https://sports.yahoo.com/mens-college-basketball/articles/rancik-double-double-taylor-hits-015838918.html
 https://sports.yahoo.com/mens-college-basketball/articles/recap-boston-college-falls-cincinnati-021201269.html
 https://sports.yahoo.com/mens-college-basketball/articles/richmond-scores-23-points-lead-041612841.html
 https://sports.yahoo.com/mens-college-basketball/articles/robinson-scores-24-pepperdine-knocks-212816833.html
@@ -28493,6 +28519,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/tenette-hall-combine-4
 https://sports.yahoo.com/mens-college-basketball/articles/tenner-scores-17-utsa-beats-055218428.html
 https://sports.yahoo.com/mens-college-basketball/articles/tennessee-basketball-holds-marist-33-231920441.html
 https://sports.yahoo.com/mens-college-basketball/articles/tennessee-tech-forces-27-turnovers-004700755.html
+https://sports.yahoo.com/mens-college-basketball/articles/texas-southern-men-power-past-015726301.html
 https://sports.yahoo.com/mens-college-basketball/articles/texas-state-secures-57-51-042149776.html
 https://sports.yahoo.com/mens-college-basketball/articles/texas-tech-star-jt-toppin-060640847.html
 https://sports.yahoo.com/mens-college-basketball/articles/thomas-scores-26-points-2nd-043434245.html
@@ -28518,6 +28545,7 @@ https://sports.yahoo.com/mens-college-basketball/articles/watch-gonzaga-vs-ucla-
 https://sports.yahoo.com/mens-college-basketball/articles/watch-kansas-basketball-play-indiana-153526518.html
 https://sports.yahoo.com/mens-college-basketball/articles/watch-nebraska-basketball-vs-creighton-101551643.html
 https://sports.yahoo.com/mens-college-basketball/articles/watch-tennessee-vs-morehead-state-000000136.html
+https://sports.yahoo.com/mens-college-basketball/articles/watch-wright-state-basketball-miami-020300489.html
 https://sports.yahoo.com/mens-college-basketball/articles/watley-scores-37-wofford-defeats-005630606.html
 https://sports.yahoo.com/mens-college-basketball/articles/wes-enis-scores-16-off-060441028.html
 https://sports.yahoo.com/mens-college-basketball/articles/where-watch-florida-vs-duke-063001406.html
@@ -28877,12 +28905,14 @@ https://sports.yahoo.com/mlb/articles/cubs-filled-needs-mlb-lockout-103000265.ht
 https://sports.yahoo.com/mlb/articles/cubs-reach-deal-japanese-hander-213500562.html
 https://sports.yahoo.com/mlb/articles/daulton-varsho-shares-famous-connection-062642691.html
 https://sports.yahoo.com/mlb/articles/despite-injury-marlins-reliever-cherished-001912372.html
+https://sports.yahoo.com/mlb/articles/detroit-tigers-add-versatile-veteran-020326280.html
 https://sports.yahoo.com/mlb/articles/diamondbacks-trade-tim-tawa-pirates-192000159.html
 https://sports.yahoo.com/mlb/articles/dodgers-hero-officially-becomes-us-184052305.html
 https://sports.yahoo.com/mlb/articles/dodgers-notes-edwin-d-az-131100745.html
 https://sports.yahoo.com/mlb/articles/dodgers-post-lockout-trade-target-224901741.html
 https://sports.yahoo.com/mlb/articles/dodgers-predicted-trade-teoscar-hern-214236591.html
 https://sports.yahoo.com/mlb/articles/fired-only-good-thing-team-112333621.html
+https://sports.yahoo.com/mlb/articles/former-detroit-tigers-star-makes-021500337.html
 https://sports.yahoo.com/mlb/articles/former-mets-infielder-mike-phillips-143053297.html
 https://sports.yahoo.com/mlb/articles/former-toronto-blue-jays-infielder-231746091.html
 https://sports.yahoo.com/mlb/articles/gaslamp-ball-reacts-survey-michael-143000002.html
@@ -29233,6 +29263,7 @@ https://sports.yahoo.com/nba/article/76ers-joel-embiid-denies-tardiness-report-q
 https://sports.yahoo.com/nba/article/76ers-rally-from-29-point-deficit-for-biggest-comeback-of-lebron-james-career-to-win-home-opener-over-cavs-114-106-024439314.html
 https://sports.yahoo.com/nba/article/76ers-rule-out-jaylen-brown-hamstring-list-joel-embiid-illness-as-questionable-for-fridays-game-vs-pacers-225906822.html
 https://sports.yahoo.com/nba/article/76ers-star-joel-embiid-gets-technical-foul-for-shoving-match-with-tolu-smith-in-win-over-pistons-031746006.html
+https://sports.yahoo.com/nba/article/acrobat-known-as-red-panda-nominated-for-naismith-memorial-basketball-hall-of-fame-232817241.html
 https://sports.yahoo.com/nba/article/adam-silver-fine-with-lebron-james-helicopter-travel-to-philadelphia-its-perfectly-appropriate-200142356.html
 https://sports.yahoo.com/nba/article/adam-silver-says-hes-thinking-about-how-gta6s-success-could-influence-future-nba-broadcasts-163125956.html
 https://sports.yahoo.com/nba/article/amare-stoudemire-naismith-basketball-hall-of-famer-graduates-from-miami-police-academy-010606136.html
@@ -29400,6 +29431,7 @@ https://sports.yahoo.com/nba/article/nba-rookie-rankings-cameron-boozer-yaxel-le
 https://sports.yahoo.com/nba/article/nba-season-opening-takeaways-giannis-lakers-ant-melo-damian-lillard-tyrese-haliburton-and-first-impressions-141712918.html
 https://sports.yahoo.com/nba/article/nba-storylines-to-watch-in-2026-27-can-the-76ers-sacrifice-is-victor-wembanyama-unstoppable-135314950.html
 https://sports.yahoo.com/nba/article/nba-suspends-rockets-g-marcus-smart-3-games-for-throwing-punch-at-warriors-charles-bassey-224526073.html
+https://sports.yahoo.com/nba/article/nba-trade-tracker-2026-27-full-deal-details-grades-analysis-155545891.html
 https://sports.yahoo.com/nba/article/nbpa-president-fred-vanvleet-backs-gary-trent-jr-after-bucks-cap-circumvention-punishment-its-just-a-slippery-slope-050237189.html
 https://sports.yahoo.com/nba/article/new-look-76ers-flash-glimpses-of-what-could-be-against-defending-champion-knicks-055603874.html
 https://sports.yahoo.com/nba/article/new-rockets-veteran-marcus-smart-walked-away-from-lakers-after-disrespectful-offer-215653289.html
@@ -29526,6 +29558,7 @@ https://sports.yahoo.com/nba/articles/brian-windhorst-makes-not-even-043329372.h
 https://sports.yahoo.com/nba/articles/bucks-best-building-block-now-225037280.html
 https://sports.yahoo.com/nba/articles/bucks-center-myles-turner-leaves-024312617.html
 https://sports.yahoo.com/nba/articles/bucks-center-myles-turner-leaves-024312761.html
+https://sports.yahoo.com/nba/articles/bucks-cut-ties-championship-winning-015523739.html
 https://sports.yahoo.com/nba/articles/bucks-kel-el-ware-gets-064822491.html
 https://sports.yahoo.com/nba/articles/bucks-league-sources-continue-receive-210659508.html
 https://sports.yahoo.com/nba/articles/bucks-try-snap-losing-streak-224515758.html
@@ -29567,6 +29600,8 @@ https://sports.yahoo.com/nba/articles/donovan-mitchell-gives-jalen-brunson-13330
 https://sports.yahoo.com/nba/articles/draymond-green-gets-riled-warriors-070843437.html
 https://sports.yahoo.com/nba/articles/dusty-may-asked-theres-anything-232626837.html
 https://sports.yahoo.com/nba/articles/emerging-knicks-defensive-issue-throwing-043147190.html
+https://sports.yahoo.com/nba/articles/every-player-california-play-golden-020030248.html
+https://sports.yahoo.com/nba/articles/every-player-washington-dc-play-020037144.html
 https://sports.yahoo.com/nba/articles/eye-test-says-victor-wembanyama-201607975.html
 https://sports.yahoo.com/nba/articles/fit-anybody-sports-broadcaster-delivers-213528807.html
 https://sports.yahoo.com/nba/articles/former-duke-star-makes-more-052300188.html
@@ -29593,6 +29628,7 @@ https://sports.yahoo.com/nba/articles/heat-win-streak-hits-11-004500248.html
 https://sports.yahoo.com/nba/articles/hornets-cant-recover-slow-start-024745032.html
 https://sports.yahoo.com/nba/articles/hornets-lose-sixth-straight-fall-034728403.html
 https://sports.yahoo.com/nba/articles/hornets-seven-game-skid-hits-151343042.html
+https://sports.yahoo.com/nba/articles/houston-rockets-jersey-history-no-020023477.html
 https://sports.yahoo.com/nba/articles/ignorant-fans-stunned-knicks-official-064354900.html
 https://sports.yahoo.com/nba/articles/indiana-pacers-sign-guard-blake-075701229.html
 https://sports.yahoo.com/nba/articles/isiah-thomas-silver-lining-keaton-154722991.html
@@ -29677,9 +29713,11 @@ https://sports.yahoo.com/nba/articles/mitchell-robinson-reveals-joe-mazzullas-21
 https://sports.yahoo.com/nba/articles/monday-leads-league-115-dunks-154754862.html
 https://sports.yahoo.com/nba/articles/most-nothing-trade-time-both-064257221.html
 https://sports.yahoo.com/nba/articles/murray-boyles-leads-toronto-20-232702946.html
+https://sports.yahoo.com/nba/articles/nba-approves-las-vegas-expansion-020321893.html
 https://sports.yahoo.com/nba/articles/nba-cup-win-really-meant-234023806.html
 https://sports.yahoo.com/nba/articles/nba-mock-draft-2027-chaotic-130000614.html
 https://sports.yahoo.com/nba/articles/nba-power-rankings-far-slumping-110847310.html
+https://sports.yahoo.com/nba/articles/nba-trade-rumors-lakers-shift-165902092.html
 https://sports.yahoo.com/nba/articles/nba-unlikely-outlaw-victor-wembanyamas-154835626.html
 https://sports.yahoo.com/nba/articles/nets-danny-wolf-reacts-breakout-181226491.html
 https://sports.yahoo.com/nba/articles/nets-defeat-wizards-105-102-231831222.html
@@ -29715,6 +29753,7 @@ https://sports.yahoo.com/nba/articles/pistons-cade-cunningham-ruled-nba-00424508
 https://sports.yahoo.com/nba/articles/pistons-injuries-keep-mounting-javonte-042920374.html
 https://sports.yahoo.com/nba/articles/pistons-jalen-duren-duncan-robinson-213041699.html
 https://sports.yahoo.com/nba/articles/pistons-multiple-injury-updates-cavs-184030874.html
+https://sports.yahoo.com/nba/articles/projecting-2026-27-nba-star-020025271.html
 https://sports.yahoo.com/nba/articles/prostitutes-lined-front-door-former-175900471.html
 https://sports.yahoo.com/nba/articles/randle-scores-28-points-lead-034453010.html
 https://sports.yahoo.com/nba/articles/ranking-brad-stevens-5-best-204715392.html
@@ -29773,6 +29812,7 @@ https://sports.yahoo.com/nba/articles/tiago-splitter-become-glue-holding-2113308
 https://sports.yahoo.com/nba/articles/timberwolves-beat-thunder-113-106-034107047.html
 https://sports.yahoo.com/nba/articles/timberwolves-lose-another-star-injury-035327643.html
 https://sports.yahoo.com/nba/articles/timberwolves-one-game-something-ve-225158767.html
+https://sports.yahoo.com/nba/articles/timberwolves-problem-starts-tipoff-015559137.html
 https://sports.yahoo.com/nba/articles/timberwolves-star-shoves-referee-lakers-044213346.html
 https://sports.yahoo.com/nba/articles/timberwolves-star-shoves-referee-lakers-044213450.html
 https://sports.yahoo.com/nba/articles/time-cavs-effort-match-expectations-101042334.html
@@ -29809,6 +29849,7 @@ https://sports.yahoo.com/nba/breaking-news/article/76ers-c-joel-embiid-reportedl
 https://sports.yahoo.com/nba/breaking-news/article/76ers-coach-nick-nurse-doesnt-shut-down-joel-embiid-trade-rumors-just-wants-to-ignore-them-you-cant-react-213448993.html
 https://sports.yahoo.com/nba/breaking-news/article/76ers-fall-to-hornets-for-fifth-loss-in-6-games-get-doubled-up-in-rebounds-in-another-tepid-showing-041539609.html
 https://sports.yahoo.com/nba/breaking-news/article/76ers-jaylen-brown-injures-head-hamstring-in-victory-over-nets-055559797.html
+https://sports.yahoo.com/nba/breaking-news/article/aaron-gordon-took-trade-to-clippers-personally-i-will-be-looking-to-kill-denver-every-time-204200953.html
 https://sports.yahoo.com/nba/breaking-news/article/aj-dybantsa-ruled-out-by-wizards-for-season-opener-vs-bucks-due-to-ankle-injury-164612339.html
 https://sports.yahoo.com/nba/breaking-news/article/aj-dybantsa-starts-pro-career-with-alley-oop-dunk-in-aggressive-impressive-nba-debut-013603697.html
 https://sports.yahoo.com/nba/breaking-news/article/ajay-mitchell-carried-to-locker-room-with-apparent-knee-injury-as-thunder-lose-yet-another-player-014307133.html
@@ -29821,6 +29862,7 @@ https://sports.yahoo.com/nba/breaking-news/article/bam-adebayo-leaves-win-over-r
 https://sports.yahoo.com/nba/breaking-news/article/bam-adebayo-shakes-off-scapegoat-label-leads-heat-past-hawks-for-first-win-of-the-season-after-0-4-start-012231556.html
 https://sports.yahoo.com/nba/breaking-news/article/ben-simmons-reportedly-agrees-to-1-year-35m-deal-with-kings-134204485.html
 https://sports.yahoo.com/nba/breaking-news/article/bennedict-mathurin-reportedly-agrees-to-2-year-16-million-deal-with-pelicans-150939598.html
+https://sports.yahoo.com/nba/breaking-news/article/bucks-firing-longtime-gm-jon-horst-after-suspension-gary-trent-jr-salary-cap-circumvention-scandal-225929971.html
 https://sports.yahoo.com/nba/breaking-news/article/bucks-reportedly-being-investigated-by-nba-for-possible-salary-cap-circumvention-in-deal-with-gary-trent-jr-130510299.html
 https://sports.yahoo.com/nba/breaking-news/article/buss-siblings-finalizing-deal-to-sell-lakers-shares-to-josh-kushner-after-legal-battle-jeanie-buss-to-rebuy-and-become-minority-owner-033417848.html
 https://sports.yahoo.com/nba/breaking-news/article/cavaliers-backups-beat-mavericks-as-all-5-cleveland-starters-sit-out-saturday-nights-win-030626448.html
@@ -29890,6 +29932,7 @@ https://sports.yahoo.com/nba/breaking-news/article/nba-cup-2026-knockout-round-b
 https://sports.yahoo.com/nba/breaking-news/article/nba-cup-2026-luka-doncics-53-point-night-leads-lakers-comeback-win-cavaliers-snap-sixers-5-game-winning-streak-060524958.html
 https://sports.yahoo.com/nba/breaking-news/article/nba-cup-spurs-hold-off-mavericks-behind-40-points-from-victor-wembanyama-in-quarterfinal-win-052104420.html
 https://sports.yahoo.com/nba/breaking-news/article/nba-fines-nikola-jokic-ja-morant-25000-after-ejections-in-nuggets-win-over-trail-blazers-155236081.html
+https://sports.yahoo.com/nba/breaking-news/article/nba-governors-unanimously-approve-las-vegas-expansion-team-led-by-nancy-and-bill-laurie-ownership-group-220956613.html
 https://sports.yahoo.com/nba/breaking-news/article/nba-reportedly-close-to-selecting-winning-bid-for-las-vegas-expansion-team-has-3-finalist-groups-202453031.html
 https://sports.yahoo.com/nba/breaking-news/article/nba-reportedly-expected-to-award-las-vegas-franchise-for-13-billion-seattle-franchise-for-8-billion-204817740.html
 https://sports.yahoo.com/nba/breaking-news/article/nba-reportedly-strips-clipper-of-5-first-round-draft-picks-fines-steve-ballmer-30m-in-kawhi-leonard-salary-cap-circumvention-probe-202637985.html
@@ -30682,6 +30725,8 @@ https://sports.yahoo.com/nfl/articles/49ers-star-receiver-mike-evans-051540979.h
 https://sports.yahoo.com/nfl/articles/49ers-star-saw-big-hit-030207313.html
 https://sports.yahoo.com/nfl/articles/49ers-star-saw-big-hit-030207822.html
 https://sports.yahoo.com/nfl/articles/49ers-stats-best-players-49ers-135034485.html
+https://sports.yahoo.com/nfl/articles/49ers-trio-free-agent-kickers-015549717.html
+https://sports.yahoo.com/nfl/articles/49ers-try-3-veteran-kickers-020112035.html
 https://sports.yahoo.com/nfl/articles/49ers-urged-bottle-lightning-pending-051253772.html
 https://sports.yahoo.com/nfl/articles/49ers-week-12-win-affect-151500305.html
 https://sports.yahoo.com/nfl/articles/49ers-week-15-injury-report-235228603.html
@@ -30813,6 +30858,7 @@ https://sports.yahoo.com/nfl/articles/buccaneers-baker-mayfield-calls-field-0634
 https://sports.yahoo.com/nfl/articles/buccaneers-baker-mayfield-drops-sobering-232117244.html
 https://sports.yahoo.com/nfl/articles/buccaneers-rookie-josiah-trotter-continues-205519618.html
 https://sports.yahoo.com/nfl/articles/buccaneers-todd-bowles-doesn-t-061330779.html
+https://sports.yahoo.com/nfl/articles/bucs-announce-news-tristan-wirfs-015433023.html
 https://sports.yahoo.com/nfl/articles/bucs-qb-baker-mayfield-comes-062658148.html
 https://sports.yahoo.com/nfl/articles/burke-magnus-espn-looking-more-041917161.html
 https://sports.yahoo.com/nfl/articles/burrow-higgins-overshadowing-another-problematic-103052256.html
@@ -30862,12 +30908,14 @@ https://sports.yahoo.com/nfl/articles/christian-watson-injury-packers-wr-0338587
 https://sports.yahoo.com/nfl/articles/chuba-hubbard-bryce-young-mvp-151033089.html
 https://sports.yahoo.com/nfl/articles/chuba-hubbard-wins-nfc-offensive-170602803.html
 https://sports.yahoo.com/nfl/articles/chuck-clark-explains-fight-dan-230000651.html
+https://sports.yahoo.com/nfl/articles/cincinnati-bengals-chase-brown-dealing-020200915.html
 https://sports.yahoo.com/nfl/articles/clevelands-rookie-receivers-cincinnatis-blueprint-100128281.html
 https://sports.yahoo.com/nfl/articles/colston-loveland-catches-one-pass-224540180.html
 https://sports.yahoo.com/nfl/articles/colts-afc-south-division-title-125242834.html
 https://sports.yahoo.com/nfl/articles/colts-anthony-richardson-tears-first-234020768.html
 https://sports.yahoo.com/nfl/articles/colts-currently-sending-4th-overall-150817999.html
 https://sports.yahoo.com/nfl/articles/colts-host-ex-broncos-running-123034406.html
+https://sports.yahoo.com/nfl/articles/colts-lb-akeem-davis-gaither-015705179.html
 https://sports.yahoo.com/nfl/articles/colts-rumors-indy-urged-hire-181545028.html
 https://sports.yahoo.com/nfl/articles/colts-vs-titans-3-things-114728049.html
 https://sports.yahoo.com/nfl/articles/colts-wr-alec-pierce-progressing-211207154.html
@@ -30891,6 +30939,7 @@ https://sports.yahoo.com/nfl/articles/cowboys-dak-prescott-addresses-coaching-07
 https://sports.yahoo.com/nfl/articles/cowboys-evp-stephen-jones-sends-140659712.html
 https://sports.yahoo.com/nfl/articles/cowboys-headlines-5-game-starter-110606373.html
 https://sports.yahoo.com/nfl/articles/cowboys-insider-drops-major-bill-004944644.html
+https://sports.yahoo.com/nfl/articles/cowboys-jim-harbaugh-rumors-emerge-020002018.html
 https://sports.yahoo.com/nfl/articles/cowboys-loss-result-issues-long-123058775.html
 https://sports.yahoo.com/nfl/articles/cowboys-nfl-history-wrong-reasons-042612597.html
 https://sports.yahoo.com/nfl/articles/cowboys-play-today-schedule-time-060001585.html
@@ -31294,6 +31343,7 @@ https://sports.yahoo.com/nfl/articles/rams-3-biggest-causes-concern-210620641.ht
 https://sports.yahoo.com/nfl/articles/rams-myles-garrett-says-injured-061940929.html
 https://sports.yahoo.com/nfl/articles/rams-offensive-lineman-suffered-torn-021220837.html
 https://sports.yahoo.com/nfl/articles/rams-rb-blake-corum-drops-132842624.html
+https://sports.yahoo.com/nfl/articles/rams-ready-welcome-davante-adams-021434158.html
 https://sports.yahoo.com/nfl/articles/rams-receivers-impact-49ers-game-142250103.html
 https://sports.yahoo.com/nfl/articles/rams-secondary-creates-problems-patrick-062759596.html
 https://sports.yahoo.com/nfl/articles/rams-starting-linemen-hurt-back-035628993.html
@@ -31437,6 +31487,7 @@ https://sports.yahoo.com/nfl/articles/top-5-thanksgiving-day-plays-134018330.htm
 https://sports.yahoo.com/nfl/articles/travis-etienne-picks-rushing-td-231937345.html
 https://sports.yahoo.com/nfl/articles/travis-kelce-draws-strong-statement-114418132.html
 https://sports.yahoo.com/nfl/articles/travis-kelce-latest-injury-status-064013467.html
+https://sports.yahoo.com/nfl/articles/travis-kelce-makes-chiefs-game-020941340.html
 https://sports.yahoo.com/nfl/articles/travis-kelce-says-cleveland-browns-115000286.html
 https://sports.yahoo.com/nfl/articles/trevor-lawrence-meetings-practice-due-234733285.html
 https://sports.yahoo.com/nfl/articles/trevor-lawrence-miss-week-15-184008966.html
@@ -32063,6 +32114,7 @@ https://sports.yahoo.com/nhl/articles/blue-jackets-shut-red-wings-021951511.html
 https://sports.yahoo.com/nhl/articles/blues-face-central-gauntlet-prove-204445844.html
 https://sports.yahoo.com/nhl/articles/bruins-vs-devils-score-live-160001831.html
 https://sports.yahoo.com/nhl/articles/bruins-vs-devils-takeaways-bostons-210133018.html
+https://sports.yahoo.com/nhl/articles/bruins-vs-islanders-score-live-230001810.html
 https://sports.yahoo.com/nhl/articles/bruins-vs-maple-leafs-score-170001928.html
 https://sports.yahoo.com/nhl/articles/bruins-vs-red-wings-score-170001204.html
 https://sports.yahoo.com/nhl/articles/canucks-snap-losing-skid-defeat-055307602.html
@@ -32123,6 +32175,7 @@ https://sports.yahoo.com/nhl/articles/no-nonsense-little-offense-lightning-02351
 https://sports.yahoo.com/nhl/articles/numbers-why-kraken-power-play-043545113.html
 https://sports.yahoo.com/nhl/articles/off-mississippi-mud-change-helps-023329427.html
 https://sports.yahoo.com/nhl/articles/oilers-connor-mcdavid-pulls-off-150640128.html
+https://sports.yahoo.com/nhl/articles/oilers-maple-leafs-opposite-ends-020600406.html
 https://sports.yahoo.com/nhl/articles/ovechkin-nets-no-932-win-051947377.html
 https://sports.yahoo.com/nhl/articles/panthers-paul-maurice-already-shrugging-060138671.html
 https://sports.yahoo.com/nhl/articles/pavel-dorofeyev-returns-ir-much-052730564.html
@@ -32504,6 +32557,7 @@ https://sports.yahoo.com/soccer/articles/manchester-united-dealt-double-transfer
 https://sports.yahoo.com/soccer/articles/manchester-united-icon-patrice-evra-170813968.html
 https://sports.yahoo.com/soccer/articles/manchester-united-last-place-christmas-210959834.html
 https://sports.yahoo.com/soccer/articles/manchester-united-look-multiple-defensive-075000987.html
+https://sports.yahoo.com/soccer/articles/manuel-neuer-bayern-munich-decisive-020000434.html
 https://sports.yahoo.com/soccer/articles/maresca-did-not-speak-charges-150712526.html
 https://sports.yahoo.com/soccer/articles/marseille-predicted-xi-v-celta-101200420.html
 https://sports.yahoo.com/soccer/articles/match-preview-newcastle-united-vs-063000957.html
@@ -32665,6 +32719,7 @@ https://sports.yahoo.com/soccer/articles/yamal-brilliance-perfect-defence-three-
 https://sports.yahoo.com/soccer/articles/youri-tielemans-just-not-happening-130328465.html
 https://sports.yahoo.com/soccer/articles/zach-clough-manchester-south-wales-070000757.html
 https://sports.yahoo.com/soccer/articles/zielinski-suffers-inter-injury-champions-204800407.html
+https://sports.yahoo.com/soccer/breaking-news/article/6-medical-professionals-sentenced-to-prison-for-roles-in-2020-death-of-diego-maradona-005450970.html
 https://sports.yahoo.com/soccer/breaking-news/article/bayern-munich-star-harry-kane-expected-to-miss-multiple-months-with-ligament-tear-232137408.html
 https://sports.yahoo.com/soccer/breaking-news/article/christian-pulisic-sinks-wild-bicycle-kick-goal-early-in-win-over-haiti-in-mauricio-pochettinos-final-match-with-the-usmnt-021431990.html
 https://sports.yahoo.com/soccer/breaking-news/article/cristiano-ronaldo-retires-from-portugal-national-team-124148945.html
@@ -32787,6 +32842,7 @@ https://sports.yahoo.com/tennis/article/wimbledon-wont-credential-influencers-al
 https://sports.yahoo.com/tennis/articles/11-players-helped-break-british-210000282.html
 https://sports.yahoo.com/tennis/articles/alex-eala-reacts-potentially-breaking-080000960.html
 https://sports.yahoo.com/tennis/articles/alexander-zverev-reacts-winning-crucial-133000945.html
+https://sports.yahoo.com/tennis/articles/andy-roddick-reveals-really-made-020000156.html
 https://sports.yahoo.com/tennis/articles/australian-open-wildcards-players-secured-033825771.html
 https://sports.yahoo.com/tennis/articles/beat-rafael-nadal-wimbledon-never-030000610.html
 https://sports.yahoo.com/tennis/articles/ben-shelton-could-overtake-carlos-120000609.html
@@ -33049,6 +33105,7 @@ https://sports.yahoo.com/womens-college-basketball/articles/lady-vols-bounced-ba
 https://sports.yahoo.com/womens-college-basketball/articles/lady-vols-houston-basketball-live-213044475.html
 https://sports.yahoo.com/womens-college-basketball/articles/learned-lady-vols-basketballs-final-224233099.html
 https://sports.yahoo.com/womens-college-basketball/articles/learned-lady-vols-basketballs-final-224233729.html
+https://sports.yahoo.com/womens-college-basketball/articles/lebron-james-paolo-banchero-reportedly-171611438.html
 https://sports.yahoo.com/womens-college-basketball/articles/legacy-germany-legend-birgit-prinz-070000601.html
 https://sports.yahoo.com/womens-college-basketball/articles/loubens-scores-career-high-18-023312022.html
 https://sports.yahoo.com/womens-college-basketball/articles/louisville-volleyball-downs-penn-state-051124006.html
@@ -33476,6 +33533,7 @@ https://yahoo.com/entertainment/celebrity/article/britney-spears-defends-justin-
 https://yahoo.com/entertainment/celebrity/article/child-actor-from-the-ring-is-leading-investigation-into-nvidia-ceo-jensen-huang-174749436.html
 https://yahoo.com/entertainment/celebrity/article/chris-hemsworth-rushed-by-gatecrasher-at-avengers-event-143030846.html
 https://yahoo.com/entertainment/celebrity/article/cindy-crawford-breaks-silence-on-death-of-son-presley-i-realize-now-how-little-i-knew-about-grief-184946359.html
+https://yahoo.com/entertainment/celebrity/article/clint-eastwood-legendary-hollywood-actor-and-director-dies-at-96-020213496.html
 https://yahoo.com/entertainment/celebrity/article/delilah-belle-hamlin-has-famous-parents-but-shes-carving-out-a-music-career-of-her-own-its-just-mine-172322063.html
 https://yahoo.com/entertainment/celebrity/article/dick-van-dyke-101st-birthday-longevity-182619191.html
 https://yahoo.com/entertainment/celebrity/article/dolly-parton-beloved-country-music-icon-dies-at-80-after-brief-battle-with-cancer-180628060.html
@@ -33740,6 +33798,7 @@ https://yahoo.com/entertainment/celebrity/articles/mrbeast-responds-backlash-spe
 https://yahoo.com/entertainment/celebrity/articles/ms-rachel-matches-macklemore-1-204502034.html
 https://yahoo.com/entertainment/celebrity/articles/mtv-nbc-childhood-star-handed-091730953.html
 https://yahoo.com/entertainment/celebrity/articles/newlyweds-miley-cyrus-maxx-morando-232625085.html
+https://yahoo.com/entertainment/celebrity/articles/nick-cannon-reveals-much-pays-200736220.html
 https://yahoo.com/entertainment/celebrity/articles/noah-wyle-sexiest-man-alive-100024407.html
 https://yahoo.com/entertainment/celebrity/articles/nobody-wants-creator-erin-foster-003511111.html
 https://yahoo.com/entertainment/celebrity/articles/north-west-13-debuts-neck-190159579.html
@@ -34704,6 +34763,7 @@ https://yahoo.com/finance/small-business/articles/85-5-billion-discount-retailer
 https://yahoo.com/finance/small-business/articles/asian-supermarket-chain-shuts-stores-180700495.html
 https://yahoo.com/finance/small-business/articles/bankrupt-burger-franchisee-closes-93-020300248.html
 https://yahoo.com/finance/small-business/articles/beloved-home-supplies-chain-closing-161700059.html
+https://yahoo.com/finance/small-business/articles/beloved-pizza-chain-files-chapter-234814303.html
 https://yahoo.com/finance/small-business/articles/benihana-betting-people-want-food-170023454.html
 https://yahoo.com/finance/small-business/articles/blake-livelys-latest-business-venture-033300147.html
 https://yahoo.com/finance/small-business/articles/bosses-gen-zers-arent-ready-081101312.html
@@ -36196,6 +36256,7 @@ https://yahoo.com/news/politics/articles/l-rep-jimmy-gomez-quitting-202318178.ht
 https://yahoo.com/news/politics/articles/labor-unions-won-big-election-120041141.html
 https://yahoo.com/news/politics/articles/lake-america-trump-suggests-name-194441299.html
 https://yahoo.com/news/politics/articles/landowners-texas-big-bend-region-152858319.html
+https://yahoo.com/news/politics/articles/lands-hitler-mussolini-franco-far-082536679.html
 https://yahoo.com/news/politics/articles/largest-ever-us-steel-plant-145650093.html
 https://yahoo.com/news/politics/articles/latest-homeland-security-agents-searched-124408327.html
 https://yahoo.com/news/politics/articles/latest-look-trumps-state-state-100803083.html
@@ -36316,6 +36377,7 @@ https://yahoo.com/news/politics/articles/mike-rogers-dishes-shock-haley-19290663
 https://yahoo.com/news/politics/articles/mike-waltz-brings-combative-style-215131030.html
 https://yahoo.com/news/politics/articles/military-services-holding-back-power-115300992.html
 https://yahoo.com/news/politics/articles/military-widows-future-stuck-partisan-084500222.html
+https://yahoo.com/news/politics/articles/millions-could-lose-medicaid-under-202315998.html
 https://yahoo.com/news/politics/articles/minnesota-gov-amy-klobuchar-appoints-141841443.html
 https://yahoo.com/news/politics/articles/minnesota-reports-record-midterm-early-173700136.html
 https://yahoo.com/news/politics/articles/missile-crisis-hard-truths-americas-131727767.html
@@ -36676,6 +36738,7 @@ https://yahoo.com/news/politics/articles/supreme-court-rejects-trump-backed-2202
 https://yahoo.com/news/politics/articles/supreme-court-rejects-trumps-request-230308044.html
 https://yahoo.com/news/politics/articles/supreme-court-sides-gop-hampshire-222309443.html
 https://yahoo.com/news/politics/articles/supreme-court-sides-trump-administration-133804338.html
+https://yahoo.com/news/politics/articles/supreme-court-squares-off-against-161541292.html
 https://yahoo.com/news/politics/articles/supreme-court-tackle-ar-15-110016320.html
 https://yahoo.com/news/politics/articles/supreme-court-trend-church-state-170016991.html
 https://yahoo.com/news/politics/articles/supreme-court-urged-defang-criminal-100050662.html
@@ -36956,6 +37019,7 @@ https://yahoo.com/news/politics/articles/trump-says-planned-arch-military-125332
 https://yahoo.com/news/politics/articles/trump-says-son-told-him-205716051.html
 https://yahoo.com/news/politics/articles/trump-says-son-wedding-party-222831715.html
 https://yahoo.com/news/politics/articles/trump-says-spoke-huang-denied-224542752.html
+https://yahoo.com/news/politics/articles/trump-says-turning-red-cross-173300848.html
 https://yahoo.com/news/politics/articles/trump-says-u-n-ambassador-042412053.html
 https://yahoo.com/news/politics/articles/trump-says-u-pay-fraud-193428668.html
 https://yahoo.com/news/politics/articles/trump-says-us-considering-renaming-111601506.html
@@ -37168,6 +37232,7 @@ https://yahoo.com/news/politics/articles/why-muslim-brotherhood-become-flashpoin
 https://yahoo.com/news/politics/articles/why-one-senate-republican-says-154553491.html
 https://yahoo.com/news/politics/articles/why-still-too-early-call-220641467.html
 https://yahoo.com/news/politics/articles/why-texas-dems-forecasting-hispanic-213000164.html
+https://yahoo.com/news/politics/articles/why-trump-hostile-takeover-red-184553694.html
 https://yahoo.com/news/politics/articles/why-trump-rule-green-card-100029595.html
 https://yahoo.com/news/politics/articles/why-trump-targeting-american-bar-192636773.html
 https://yahoo.com/news/politics/articles/wild-turnover-midterms-shows-living-120009013.html
@@ -37691,6 +37756,7 @@ https://yahoo.com/news/us/articles/former-dallas-officer-amber-guyger-100000811.
 https://yahoo.com/news/us/articles/former-dhs-secretary-kristi-noem-010114609.html
 https://yahoo.com/news/us/articles/former-dhs-secretary-kristi-noem-175122971.html
 https://yahoo.com/news/us/articles/former-fire-chief-put-department-234537653.html
+https://yahoo.com/news/us/articles/former-kansas-mayor-isnt-us-214044704.html
 https://yahoo.com/news/us/articles/former-mi6-spy-takes-trump-173945343.html
 https://yahoo.com/news/us/articles/former-scrubs-producer-convicted-sexually-194633790.html
 https://yahoo.com/news/us/articles/former-trump-adviser-john-bolton-100622580.html
@@ -37808,6 +37874,7 @@ https://yahoo.com/news/us/articles/man-boston-won-1-million-001854201.html
 https://yahoo.com/news/us/articles/man-died-ice-custody-texas-041715386.html
 https://yahoo.com/news/us/articles/man-ordered-released-bail-decades-231121535.html
 https://yahoo.com/news/us/articles/man-planned-paint-protest-johnson-163123368.html
+https://yahoo.com/news/us/articles/man-punched-wife-face-3-194659505.html
 https://yahoo.com/news/us/articles/man-shot-during-trump-assassination-003857732.html
 https://yahoo.com/news/us/articles/manhunt-grows-escaped-murderer-may-013205578.html
 https://yahoo.com/news/us/articles/manhunt-underway-convicted-murderer-escapes-014232325.html
@@ -39211,6 +39278,7 @@ https://yahoo.com/sports/mma/article/donald-trump-jokes-hes-devastated-after-dan
 https://yahoo.com/sports/mma/article/donald-trump-offers-white-house-press-secretary-job-to-ufc-ceo-dana-white-191521513.html
 https://yahoo.com/sports/mma/article/donald-trump-only-kidding-about-dana-white-press-secretary-offer-but-ufc-boss-loves-the-idea-014005206.html
 https://yahoo.com/sports/mma/article/glover-teixeira-says-raoni-barcelos-suffered-traumatic-brain-injury-in-scary-ufc-loss-swelling-in-his-brain-181519065.html
+https://yahoo.com/sports/nba/article/acrobat-known-as-red-panda-nominated-for-naismith-memorial-basketball-hall-of-fame-232817241.html
 https://yahoo.com/sports/nba/article/amare-stoudemire-naismith-basketball-hall-of-famer-graduates-from-miami-police-academy-010606136.html
 https://yahoo.com/sports/nba/article/anthony-edwards-historic-performance-ruins-giannis-antetokounmpos-miami-debut-as-timberwolves-blow-out-heat-022426993.html
 https://yahoo.com/sports/nba/article/blazers-fire-play-by-play-broadcaster-for-racist-misogynistic-comments-made-as-a-teenager-hours-after-hiring-him-042818219.html
@@ -39248,6 +39316,7 @@ https://yahoo.com/sports/nba/article/why-nike-fired-kevin-durant-over-a-competin
 https://yahoo.com/sports/nba/article/yaxel-lendeborg-says-he-lost-all-respect-for-luka-doncic-in-first-nba-game-i-was-telling-him-he-sucks-124448786.html
 https://yahoo.com/sports/nba/articles/dennis-rodman-said-bulls-players-173600324.html
 https://yahoo.com/sports/nba/articles/prostitutes-lined-front-door-former-175900471.html
+https://yahoo.com/sports/nba/breaking-news/article/aaron-gordon-took-trade-to-clippers-personally-i-will-be-looking-to-kill-denver-every-time-204200953.html
 https://yahoo.com/sports/nba/breaking-news/article/aj-dybantsa-starts-pro-career-with-alley-oop-dunk-in-aggressive-impressive-nba-debut-013603697.html
 https://yahoo.com/sports/nba/breaking-news/article/anthony-edwards-reportedly-needs-procedure-on-ailing-right-knee-expected-to-miss-up-to-2-months-225836773.html
 https://yahoo.com/sports/nba/breaking-news/article/buss-siblings-finalizing-deal-to-sell-lakers-shares-to-josh-kushner-after-legal-battle-jeanie-buss-to-rebuy-and-become-minority-owner-033417848.html
@@ -39408,6 +39477,7 @@ https://yahoo.com/sports/nfl/article/the-rams-were-super-bowl-favorites-now-they
 https://yahoo.com/sports/nfl/article/the-top-5-biggest-impact-deadline-trades-including-jaguars-and-bears-shooting-for-a-super-bowl-222036590.html
 https://yahoo.com/sports/nfl/article/the-uphill-battle-facing-brian-schottenheimer-cowboys-means-jerry-jones-must-make-a-decision-013541029.html
 https://yahoo.com/sports/nfl/article/theyre-young-superstars-caleb-williams-drake-maye-deliver-fireworks-but-bears-qb-does-just-enough-to-top-patriots-064400148.html
+https://yahoo.com/sports/nfl/article/titans-induct-chris-johnson-into-teams-ring-of-honor-after-initial-ceremony-was-postponed-for-health-reasons-204450738.html
 https://yahoo.com/sports/nfl/article/tom-brady-slips-on-air-after-seeing-replay-of-jayden-daniels-gruesome-elbow-injury-vs-cowboys-oh-s-221432350.html
 https://yahoo.com/sports/nfl/article/top-10-breakout-candidates-for-this-nfl-season-including-jaxson-dart-and-luther-burden-iii-153301261.html
 https://yahoo.com/sports/nfl/article/troy-aikman-joe-buck-reportedly-got-into-argument-in-monday-night-football-booth-over-contract-extension-tensions-at-espn-194225040.html
@@ -39583,6 +39653,7 @@ https://yahoo.com/sports/womens-college-basketball/article/lsu-womens-basketball
 https://yahoo.com/sports/womens-college-basketball/article/maryland-womens-basketball-sets-ncaa-division-i-record-with-57-0-halftime-lead-over-mount-st-marys-in-eventual-102-30-win-185632031.html
 https://yahoo.com/sports/womens-college-basketball/article/ncaa-womens-tourney-will-reportedly-no-longer-require-pregame-handshakes-after-geno-auriemma-dawn-staley-confrontation-063322038.html
 https://yahoo.com/sports/womens-college-basketball/article/stephanie-okechukwu-tallest-player-in-womens-college-basketball-history-at-7-foot-1-makes-debut-for-texas-tech-032141639.html
+https://yahoo.com/sports/womens-college-basketball/articles/lebron-james-paolo-banchero-reportedly-171611438.html
 https://yahoo.com/sports/wrestling/article/jermaine-haley-wwe-star-bronson-reed-shockingly-dies-at-38-due-to-medical-complications-012341584.html
 https://yahoo.com/sports/wrestling/article/wwe-star-bronson-reed-died-from-blunt-impact-injury-to-torso-medical-examiner-rules-215303639.html
 https://yahoo.com/sports/wrestling/breaking-news/article/aew-wrestler-pac-benjamin-satterley-dead-at-40-013549462.html

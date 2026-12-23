@@ -371,6 +371,7 @@ https://nbcnews.com/dateline/missing-in-america/christian-munn-holliday-believed
 https://nbcnews.com/dateline/missing-in-america/christian-munn-holliday-louisiana-missing-rcna612174
 https://nbcnews.com/dateline/missing-in-america/coroner-identifies-remains-lashaunda-spurlock-rcna593458
 https://nbcnews.com/dateline/missing-in-america/dana-ammons-havelock-north-carolina-rcna599236
+https://nbcnews.com/dateline/missing-in-america/derek-boyd-louisiana-missing-rcna616001
 https://nbcnews.com/dateline/missing-in-america/five-missing-scott-county-missouri-rcna592201
 https://nbcnews.com/dateline/missing-in-america/jennifer-hollowell-watkins-missing-north-carolina-rcna597827
 https://nbcnews.com/dateline/missing-in-america/leo-katherine-lindeman-believed-bodies-found-missouri-rcna607119
@@ -844,6 +845,7 @@ https://nbcnews.com/news/obituaries/bill-gothard-evangelical-teacher-accused-sex
 https://nbcnews.com/news/obituaries/bob-mackie-dead-87-legendary-fashion-designer-cher-diana-ross-dies-rcna597730
 https://nbcnews.com/news/obituaries/cassandra-wilson-2-time-grammy-award-winning-jazz-singer-dies-70-rcna595845
 https://nbcnews.com/news/obituaries/celebrity-hairstylist-john-frieda-dies-75-rcna607397
+https://nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300
 https://nbcnews.com/news/obituaries/clive-davis-legendary-music-mogul-discovered-whitney-houston-dies-94-rcna351181
 https://nbcnews.com/news/obituaries/dennis-haskins-principal-saved-bell-dies-rcna600413
 https://nbcnews.com/news/obituaries/dolores-huerta-farmworker-civil-rights-activist-dies-96-rcna137901
@@ -927,6 +929,7 @@ https://nbcnews.com/news/us-news/40-people-rescued-several-missing-boat-capsizes
 https://nbcnews.com/news/us-news/49ers-owner-jed-york-suspended-six-games-ohio-arrest-rcna601188
 https://nbcnews.com/news/us-news/5-checked-injuries-jetblue-flight-severe-turbulence-lands-fll-fire-res-rcna609816
 https://nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686
+https://nbcnews.com/news/us-news/50-cent-gets-pardon-new-york-gov-hochul-decades-old-drug-convictions-rcna616069
 https://nbcnews.com/news/us-news/5m-bond-set-third-man-charged-death-tasia-fortune-was-found-hung-tree-rcna600325
 https://nbcnews.com/news/us-news/6-people-dead-others-hospitalized-fire-tears-brooklyn-home-rcna607657
 https://nbcnews.com/news/us-news/70-year-old-hiker-lost-nearly-week-remote-lake-superior-island-rescued-rcna597758
@@ -2572,6 +2575,7 @@ https://nbcnews.com/politics/economics/farmers-iowa-struggling-trumps-economy-st
 https://nbcnews.com/politics/elections/california-gavin-newsom-ai-order-safety-regulations-kill-switch-rcna598570
 https://nbcnews.com/politics/elections/california-supreme-court-orders-gop-sheriff-return-650000-ballots-rcna599695
 https://nbcnews.com/politics/elections/conservative-launches-last-minute-wisconsin-supreme-court-bid-rcna615052
+https://nbcnews.com/politics/elections/former-kansas-mayor-joe-ceballos-pardoned-governor-laura-kelly-rcna616072
 https://nbcnews.com/politics/elections/judge-allows-trumps-mail-ballots-plan-proceed-least-now-rcna594365
 https://nbcnews.com/politics/elections/judge-halts-order-fulton-county-copies-2020-ballots-georgia-election-rcna611353
 https://nbcnews.com/politics/elections/judge-orders-fulton-county-turn-copies-2020-ballots-ga-election-board-rcna611220
@@ -2706,6 +2710,7 @@ https://nbcnews.com/politics/politics-news/another-majority-democrats-reach-poli
 https://nbcnews.com/politics/politics-news/aoc-decides-play-long-game-politics-desk-rcna613577
 https://nbcnews.com/politics/politics-news/aoc-was-deep-red-part-michigan-politics-desk-rcna603795
 https://nbcnews.com/politics/politics-news/arkansas-supreme-court-suspends-chief-justice-tampered-bar-exams-rcna615327
+https://nbcnews.com/politics/politics-news/awaits-democratic-led-congress-new-year-politics-desk-rcna616049
 https://nbcnews.com/politics/politics-news/benefits-perils-expanding-map-politics-desk-rcna605796
 https://nbcnews.com/politics/politics-news/bill-gates-ai-companies-self-regulating-governments-monitoring-rcna599619
 https://nbcnews.com/politics/politics-news/california-democrats-pass-20-bills-curtail-ai-social-media-rcna595536
@@ -3980,6 +3985,7 @@ https://nbcnews.com/sports/nba/nba-investigation-suspends-owner-steve-ballmer-cl
 https://nbcnews.com/sports/nba/nba-oklahoma-city-thunder-cason-wallace-jalen-williams-injuries-rcna606137
 https://nbcnews.com/sports/nba/nba-strikes-deals-kalshi-polymarket-eye-integrity-regulations-rcna605744
 https://nbcnews.com/sports/nba/nba-vote-seattle-las-veags-expansion-teams-rcna615060
+https://nbcnews.com/sports/nba/nba-votes-las-vegas-expansion-team-rcna615076
 https://nbcnews.com/sports/nba/nike-terminates-relationship-rockets-kevin-durant-rcna615911
 https://nbcnews.com/sports/nba/philadelphia-76ers-nba-lebron-james-jaylen-brown-rcna603556
 https://nbcnews.com/sports/nba/president-trump-nba-championship-ring-jersey-knicks-james-dolan-rcna613381
@@ -4271,6 +4277,7 @@ https://nbcnews.com/tech/tech-news/google-says-ai-model-gained-unauthorized-acce
 https://nbcnews.com/tech/tech-news/google-shut-search-schools-opt-ai-rcna607280
 https://nbcnews.com/tech/tech-news/hacker-targets-grand-theft-auto-vi-apparent-leak-rcna593634
 https://nbcnews.com/tech/tech-news/harvard-study-estimates-magnitude-us-data-center-pollution-climate-cop-rcna609567
+https://nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768
 https://nbcnews.com/tech/tech-news/jensen-huang-just-might-survive-scandal-rcna608641
 https://nbcnews.com/tech/tech-news/jensen-huang-resigns-nvidia-policy-issues-spying-scandal-cfr-rcna609616
 https://nbcnews.com/tech/tech-news/live-blog/microsoft-outage-outlook-teams-updates-fix-rcna609118
@@ -4452,6 +4459,7 @@ https://nbcnews.com/world/africa/united-nations-chief-warns-famine-risk-horn-afr
 https://nbcnews.com/world/africa/us-deportees-south-sudan-went-hungry-guards-pocketed-money-relatives-f-rcna610511
 https://nbcnews.com/world/argentina/argentina-loses-bid-halt-oil-drilling-nearby-uk-held-falkland-islands-rcna611664
 https://nbcnews.com/world/argentina/argentinas-milei-escalates-falklands-dispute-seizing-trump-comments-uk-rcna596055
+https://nbcnews.com/world/argentina/diego-maradonas-doctors-caregivers-receive-3-10-years-prison-soccer-ic-rcna616040
 https://nbcnews.com/world/argentina/pope-draws-25-million-mass-argentina-tells-people-disabilities-are-ble-rcna608410
 https://nbcnews.com/world/argentina/pope-leo-heads-milei-argentina-tensions-loom-austerity-iran-rcna608083
 https://nbcnews.com/world/argentina/trump-raises-doubts-support-britain-falklands-dispute-argentina-rcna596016
@@ -5188,6 +5196,7 @@ https://nbcnews.com/world/south-america/armed-men-take-hostages-cartagena-one-co
 https://nbcnews.com/world/south-america/brazil-lula-wins-electoral-court-challenge-meta-alleged-bolsonaro-bias-rcna603835
 https://nbcnews.com/world/south-america/colombia-extradites-warlord-us-security-strategy-aligns-washington-rcna600000
 https://nbcnews.com/world/south-america/colombian-security-forces-rescue-hostages-supermarket-siege-rcna611255
+https://nbcnews.com/world/south-america/ecuadors-military-seizes-fishing-boat-nearly-2-tons-cocaine-galapagos-rcna616059
 https://nbcnews.com/world/south-america/former-ecuadorian-president-lenin-moreno-sentenced-corruption-rcna594992
 https://nbcnews.com/world/south-america/gunmen-kill-least-14-attack-southwestern-colombia-rcna614615
 https://nbcnews.com/world/south-america/magnitude-68-quake-strikes-peru-sending-lima-residents-homes-rcna610523
