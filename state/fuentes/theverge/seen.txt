@@ -701,6 +701,8 @@ https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do
 https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards
 https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
 https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
+https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
+https://theverge.com/ai-artificial-intelligence/1062731/new-york-city-might-crack-down-on-ai-slop-apartment-listings
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -3093,6 +3095,7 @@ https://theverge.com/policy/1058017/commerce-secretary-howard-lutnick-is-set-to-
 https://theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
 https://theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon
 https://theverge.com/policy/1059001/elizabeth-holmes-claims-new-evidence-could-prove-theranos-worked
+https://theverge.com/policy/1059520/social-media-reform-advocates-end-the-year-with-legal-wins-but-little-to-show-in-congress
 https://theverge.com/policy/1059592/luigi-mangione-is-sentenced-to-35-years-in-prison
 https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust
 https://theverge.com/policy/1060127/senate-blocks-trumps-consumer-protection-nominee
@@ -3104,6 +3107,7 @@ https://theverge.com/policy/1062172/trump-world-liberty-financial-payments
 https://theverge.com/policy/677373/lawyers-chatgpt-hallucinations-ai
 https://theverge.com/policy/694155/big-balls-is-still-here
 https://theverge.com/policy/799473/facebook-meta-ice-jawboning
+https://theverge.com/policy/810874/kosa-kids-online-safety-house-package
 https://theverge.com/policy/816882/cisa-cybersecurity-elections-infrastructure-shutdown
 https://theverge.com/policy/839054/luigi-mangione-evidence-suppression-new-york-internet-fandom-media
 https://theverge.com/policy/845838/2025-year-end-government-doge
@@ -3111,11 +3115,14 @@ https://theverge.com/policy/846054/elon-musk-susie-wiles-doge-usaid
 https://theverge.com/policy/867830/social-media-trials-product-liability-school-districts
 https://theverge.com/policy/877106/minneapolis-ice-cbp-occupation-immigration-raid-mutual-aid
 https://theverge.com/policy/879964/shein-eu-dsa-investigation-illegal-products-addictive-design
+https://theverge.com/policy/880375/meta-ceo-mark-zuckerberg-testimony-los-angeles-social-media-addiction-trial
 https://theverge.com/policy/880850/social-media-lawsuits-meta-facebook-instagram-tiktok
 https://theverge.com/policy/882227/scotus-trump-tariffs-ruling-imports-small-businesses-refunds
 https://theverge.com/policy/885225/democrats-irs-direct-file-act-taxes
 https://theverge.com/policy/887365/charter-cox-megamerger-gets-fcc-approval
 https://theverge.com/policy/893272/live-nation-ticketmaster-doj-settlement-states
+https://theverge.com/policy/893930/social-media-addiction-trial-los-angeles-zuckerberg-instagram-youtube
+https://theverge.com/policy/899910/meta-new-mexico-jury-verdict
 https://theverge.com/policy/900654/meta-google-instagram-youtube-social-media-addiction-trial-kgm-jury-decision
 https://theverge.com/policy/913007/spotify-annas-archive-music-scraping-lawsuit-judgement
 https://theverge.com/policy/914619/trump-administration-violated-first-amendment-ice-tracking
@@ -3133,6 +3140,7 @@ https://theverge.com/policy/952167/voter-rolls-privacy-election-save-program
 https://theverge.com/policy/963872/meta-eu-addictive-design-200b-fine-risk-digital-services-act-dsa
 https://theverge.com/policy/964165/nyc-is-resurrecting-a-court-stricken-click-to-cancel-rule
 https://theverge.com/policy/964916/paramount-warner-bros-discovery-states-lawsuit
+https://theverge.com/policy/965110/new-york-ai-data-center-moratorium
 https://theverge.com/policy/966111/cyclospora-explosive-diarrhea-parasite-fda-cdc-taco-bell
 https://theverge.com/policy/966438/eu-google-android-ai-interoperability-search-data-dma
 https://theverge.com/policy/967651/us-marshals-arrest-the-tate-brothers-in-miami
@@ -4667,6 +4675,7 @@ https://theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak
 https://theverge.com/tech/1060229/minnesota-state-lottery-nes-cartridge-game-gambling-modem
 https://theverge.com/tech/1060239/coinbase-data-breach-au10tix
 https://theverge.com/tech/1060257/josh-stuible-disbar-app-macos-live-activtity-hide
+https://theverge.com/tech/1060361/tsmc-expands-in-us-arizona-texas
 https://theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended
 https://theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap
 https://theverge.com/tech/1060488/european-space-agency-esa-second-generation-galileo-navigation-satellites
@@ -4683,6 +4692,7 @@ https://theverge.com/tech/1061032/you-can-run-linux-on-a-macbook-neo-now
 https://theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses
 https://theverge.com/tech/1061230/nothing-ear-note-promo-video-tease-foldable-laptop
 https://theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review
+https://theverge.com/tech/1061655/considering-your-qd-oled-gaming-monitor-options
 https://theverge.com/tech/1061897/soon-youll-be-able-to-connect-your-bluetooth-headphones-to-in-flight-entertainment-via-android
 https://theverge.com/tech/1061926/all-this-robot-school-needs-is-will-smith
 https://theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration

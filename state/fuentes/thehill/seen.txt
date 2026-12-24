@@ -217,6 +217,7 @@ https://thehill.com/blogs/in-the-know/6294001-frankie-valli-four-seasons-dead-92
 https://thehill.com/blogs/in-the-know/6295137-avengers-doomsday-record-breaking-despite-poor-reviews
 https://thehill.com/blogs/in-the-know/6299167-trump-remembers-clint-eastwood
 https://thehill.com/blogs/in-the-know/6299662-trump-melania-christmas-portrait
+https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone
 https://thehill.com/blogs/in-the-know/in-the-know/6052354-tim-curry-star-of-rocky-horror-and-it-dead-at-80-reports
 https://thehill.com/blogs/in-the-know/in-the-know/6079592-jalen-brunson-hosts-snl
 https://thehill.com/blogs/in-the-know/in-the-know/6159816-christina-applegate-says-she-was-misdiagnosed-with-ms-i-havent-gotten-better
@@ -2010,6 +2011,9 @@ https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-
 https://thehill.com/homenews/administration/6300750-doj-requests-texas-voter-rolls
 https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates
 https://thehill.com/homenews/administration/6301286-ratcliffe-pulte-mar-a-lago-confrontation
+https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation
+https://thehill.com/homenews/administration/6301573-mullin-dhs-immigration-enforcement
+https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action
 https://thehill.com/homenews/analysis/6040221-democrats-leftist-win-senate-race
 https://thehill.com/homenews/analysis/6042626-treasury-secretary-bessent-buyback
 https://thehill.com/homenews/analysis/6057609-gop-campaign-centered-trump
@@ -3289,6 +3293,10 @@ https://thehill.com/homenews/campaign/6297086-scaramucci-rubio-2028-gop
 https://thehill.com/homenews/campaign/6297522-democrats-run-morrison-house-seat
 https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans
 https://thehill.com/homenews/campaign/6299574-stephanie-grisham-jd-vance-donald-trump-2028-ambitions
+https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance
+https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run
+https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes
+https://thehill.com/homenews/campaign/6301817-rove-dismisses-mcentee-presidential-rumors
 https://thehill.com/homenews/campaign/data-nerds/6040929-democratic-socialist-angie-nixon-florida-upset-what-to-know-discussion
 https://thehill.com/homenews/campaign/data-nerds/6054870-democratic-party-senate-control-division-2026-midterms-discussion
 https://thehill.com/homenews/campaign/data-nerds/6068929-abdul-el-sayed-democratic-tensions-michigan-senate-race-discussion
@@ -4054,6 +4062,8 @@ https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald
 https://thehill.com/homenews/house/6298925-gop-firebrands-exit-house
 https://thehill.com/homenews/house/6299972-ted-cruz-house-gop-tension
 https://thehill.com/homenews/house/6300345-jeffries-names-david-oneil
+https://thehill.com/homenews/house/6301560-comer-wishes-trump-prioritized-cuba
+https://thehill.com/homenews/house/6301609-jeffries-slams-trump-weapons-transfer
 https://thehill.com/homenews/lgbtq/6044688-log-cabin-republicans-transgender-support-ends
 https://thehill.com/homenews/media/6040779-alina-habba-press-secretary-karoline-leavitt
 https://thehill.com/homenews/media/6045875-scott-jennings-press-secretary-reports
@@ -4817,6 +4827,7 @@ https://thehill.com/homenews/senate/6299414-rand-rand-paul-festivus-report
 https://thehill.com/homenews/senate/6299859-elissa-slotkin-age-cap-term-limits-supreme-court-justices
 https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale
 https://thehill.com/homenews/senate/6300975-senators-question-red-cross-headquarters-deal
+https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare
 https://thehill.com/homenews/space/6054908-where-northern-lights-may-shine-amid-geomagnetic-storm-watches
 https://thehill.com/homenews/space/6057441-americans-skeptical-ufo-origins-gallup-poll
 https://thehill.com/homenews/space/6067876-nasa-jared-isaacman-outlines-moon-base
@@ -5329,6 +5340,7 @@ https://thehill.com/homenews/state-watch/6298059-hochul-pardons-50-cent
 https://thehill.com/homenews/state-watch/6300065-missouri-official-state-house-term-error
 https://thehill.com/homenews/state-watch/6301004-texas-legislature-approved-city-designations
 https://thehill.com/homenews/state-watch/6301209-ramaswamy-acton-ohio-governor-race
+https://thehill.com/homenews/state-watch/6301818-newsom-appoints-mike-thompson
 https://thehill.com/homenews/sunday-talk-shows/6045326-sunday-shows-trump-canada-trade-republican-primaries
 https://thehill.com/homenews/sunday-talk-shows/6059207-sunday-shows-trump-gop-economic-tensions-foreign-relations
 https://thehill.com/homenews/sunday-talk-shows/6073362-sunday-shows-trump-rnc-convention-iran-war
@@ -6759,6 +6771,7 @@ https://thehill.com/opinion/finance/6283924-risks-credit-card-rate-limit
 https://thehill.com/opinion/finance/6285801-us-wealth-inequality-midterms
 https://thehill.com/opinion/finance/6291409-democrats-harming-economy-jobs
 https://thehill.com/opinion/finance/6298136-holiday-shopping-hidden-costs
+https://thehill.com/opinion/finance/6299823-national-paid-family-medical-leave
 https://thehill.com/opinion/healthcare/6040418-fda-regulatory-delay-regenative-labs
 https://thehill.com/opinion/healthcare/6042789-states-fight-hemp-loophole
 https://thehill.com/opinion/healthcare/6042966-modernize-family-formation-policy
@@ -7877,6 +7890,9 @@ https://thehill.com/policy/defense/6300219-spacex-admits-starlink-ukraine-restri
 https://thehill.com/policy/defense/6300698-pentagon-deliberates-cuba-military-options
 https://thehill.com/policy/defense/6301006-trump-plans-possible-cuba-invasion
 https://thehill.com/policy/defense/6301026-hillary-clinton-cuba-military-action
+https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support
+https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs
+https://thehill.com/policy/defense/6301729-mtg-claims-trump-cuba-ai-arms-race
 https://thehill.com/policy/defense/overnights/6112699-gop-senators-dismay-trump-xi-welcome
 https://thehill.com/policy/energy-environment/5918384-tropical-tracker-timeline-of-the-2026-atlantic-hurricane-season
 https://thehill.com/policy/energy-environment/6040914-almanacs-release-predictions-for-fall-winter-but-can-you-trust-them
@@ -9829,6 +9845,7 @@ https://thehill.com/regulation/court-battles/6299190-nonprofits-sue-irs-tax-cred
 https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict
 https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy
 https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit
+https://thehill.com/regulation/court-battles/6301776-attorneys-challenge-arkansas-bar-suspensions
 https://thehill.com/the-120/6205327-jeffries-democrat-house-majority-tests
 https://thehill.com/the-120/6208488-burchett-seeks-blackburn-senate-seat
 https://thehill.com/the-120/6208712-murkowski-seeks-senate-appropriations-ranking
