@@ -170,6 +170,7 @@ https://theverge.com/2023/9/12/23869741/tiktok-shop-available-us-marketplace-e-c
 https://theverge.com/2023/9/17/23877777/grand-theft-auto-v-now-10-years-old
 https://theverge.com/2024/1/25/24050200/apple-third-party-app-stores-allowed-iphone-ios-europe-digital-markets-act
 https://theverge.com/2024/1/25/24050430/apple-app-store-game-streaming
+https://theverge.com/2024/10/1/24259284/oura-ring-samsung-galaxy-ring-ultrahuman-ring-air-ringconn-circular-ring-evie-ring-review-wearables
 https://theverge.com/2024/10/10/24267132/tesla-robotaxi-we-robot-autonomous-fsd-elon-musk
 https://theverge.com/2024/10/15/24271174/a-second-sphere-is-coming-to-abu-dhabi
 https://theverge.com/2024/10/21/24273820/intuit-ceo-sasan-goodarzi-turbotax-irs-quickbooks-ai-software-decoder-interview
@@ -710,6 +711,8 @@ https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-so
 https://theverge.com/ai-artificial-intelligence/1062731/new-york-city-might-crack-down-on-ai-slop-apartment-listings
 https://theverge.com/ai-artificial-intelligence/1062807/ai-david-finchers-netflix-edit
 https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+https://theverge.com/ai-artificial-intelligence/1063161/satya-nadella-is-wondering-if-ai-is-actually-benefitting-people
+https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -1247,6 +1250,7 @@ https://theverge.com/entertainment/1055377/dinosaur-jr-released-their-latest-alb
 https://theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview
 https://theverge.com/entertainment/1055579/british-prime-minister-says-netflix-tax-is-not-happening
 https://theverge.com/entertainment/1055717/your-friendly-neighborhood-spider-man-season-2-trailer-premiere-date
+https://theverge.com/entertainment/1055966/2026-movies-best-most-important
 https://theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers
 https://theverge.com/entertainment/1056227/star-trek-head-alex-kurtzman-is-officially-out
 https://theverge.com/entertainment/1056275/digimon-crest-azul-trailer-release-date
@@ -1792,6 +1796,7 @@ https://theverge.com/gadgets/1062644/fcc-dji-white-label-ban
 https://theverge.com/gadgets/1062703/nothings-phone-4c-launches-next-week
 https://theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale
 https://theverge.com/gadgets/1062978/the-nothing-phone-4c-will-launch-on-january-8th-with-no-glyphs-android-16-and-4gb-of-ram
+https://theverge.com/gadgets/1063173/ultrahumans-ring-air-loses-blood-oxygen-tracking
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -2600,6 +2605,7 @@ https://theverge.com/news/771907/lenovo-thinkbook-vertiflex-concept-laptop-verti
 https://theverge.com/news/775072/rsl-standard-licensing-ai-publishing-reddit-yahoo-medium
 https://theverge.com/news/775309/apple-iphone-14-15-satellite-connectivity-free
 https://theverge.com/news/775701/vimeo-bending-spoons-acquisition
+https://theverge.com/news/778980/tesla-nhtsa-investigation-door-handles-trap
 https://theverge.com/news/779147/waymo-robotaxi-nashville-lyft-2026
 https://theverge.com/news/779934/nvidia-ban-china-no-longer-welcome
 https://theverge.com/news/783489/disney-plus-streaming-subscription-price-increase
@@ -4751,6 +4757,8 @@ https://theverge.com/tech/1062711/formula-1-comcast-dish-spectrum-and-other-serv
 https://theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display
 https://theverge.com/tech/1062898/springer-nature-outage-cyberattack
 https://theverge.com/tech/1063131/trumps-cuban-drone-evidence-hasnt-convinced-these-experts
+https://theverge.com/tech/1063164/citrix-warns-users-to-update-credentials-following-security-breach
+https://theverge.com/tech/1063177/google-adds-gemini-guardrails-to-protect-cryptography
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
@@ -5742,6 +5750,7 @@ https://theverge.com/transportation/1061127/waymo-says-it-tripled-its-footprint-
 https://theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs
 https://theverge.com/transportation/1062071/a-tesla-robotaxi-was-caught-driving-with-no-tire
 https://theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
+https://theverge.com/transportation/1063170/3-7-million-teslas-are-now-being-probed-over-dangerous-door-handles
 https://theverge.com/transportation/609925/su
 https://theverge.com/transportation/655010/auto-industry-tariffs-white-house-confusion-china-canada
 https://theverge.com/transportation/760217/a-wild-miraidon-appeared
