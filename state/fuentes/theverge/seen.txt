@@ -698,6 +698,7 @@ https://theverge.com/ai-artificial-intelligence/1060860/chinas-moonshot-ai-relea
 https://theverge.com/ai-artificial-intelligence/1060950/kaiser-permanente-nurses-are-striking-over-concerns-about-ai-in-healthcare
 https://theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win
 https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize
+https://theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic
 https://theverge.com/ai-artificial-intelligence/1061548/one-of-my-favorite-pieces-i-worked-on-this-year-was-a-feature-on-ai-safety-auditors
 https://theverge.com/ai-artificial-intelligence/1061567/a-favorite-from-this-year-was-this-feature-on-the-risks-of-lethal-autonomous-weapons-and-how-tech-workers-feel-about-them
 https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement
@@ -1279,6 +1280,7 @@ https://theverge.com/entertainment/1060835/spotify-is-working-on-an-ai-playlist-
 https://theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer
 https://theverge.com/entertainment/1061892/clint-eastwood-has-died
 https://theverge.com/entertainment/1061910/lionsgate-used-ai-to-retool-its-michael-jackson-biopic
+https://theverge.com/entertainment/1063494/marvel-studios-is-building-a-canon-map-to-keep-track-of-its-own-lore
 https://theverge.com/entertainment/800374/frankenstein-review-netflix-guillermo-del-toro
 https://theverge.com/entertainment/803022/hbo-it-welcome-to-derry-review
 https://theverge.com/entertainment/815745/pluribus-review-apple-tv
@@ -1803,6 +1805,7 @@ https://theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale
 https://theverge.com/gadgets/1062978/the-nothing-phone-4c-will-launch-on-january-8th-with-no-glyphs-android-16-and-4gb-of-ram
 https://theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale
 https://theverge.com/gadgets/1063173/ultrahumans-ring-air-loses-blood-oxygen-tracking
+https://theverge.com/gadgets/1063490/asus-says-you-should-retire-laptops-impacted-by-driver-vulnerability
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -4778,6 +4781,7 @@ https://theverge.com/tech/1063206/leica-archive-prototype-maestro-project-mirror
 https://theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment
 https://theverge.com/tech/1063230/schneider-electric-apple-homeview-wall-mount-power-over-ethernet
 https://theverge.com/tech/1063259/wooting-100he-gaming-keyboard
+https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
@@ -5771,6 +5775,7 @@ https://theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-t
 https://theverge.com/transportation/1062071/a-tesla-robotaxi-was-caught-driving-with-no-tire
 https://theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
 https://theverge.com/transportation/1063170/3-7-million-teslas-are-now-being-probed-over-dangerous-door-handles
+https://theverge.com/transportation/1063481/mkbhd-got-his-cybercab
 https://theverge.com/transportation/609925/su
 https://theverge.com/transportation/655010/auto-industry-tariffs-white-house-confusion-china-canada
 https://theverge.com/transportation/760217/a-wild-miraidon-appeared
