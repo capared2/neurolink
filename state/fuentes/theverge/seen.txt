@@ -186,6 +186,7 @@ https://theverge.com/2024/11/1/24285347/apple-globalstar-investment-expansion-em
 https://theverge.com/2024/11/1/24285681/x-elon-musk-everything-app-bank-fail
 https://theverge.com/2024/11/10/24292946/its-not-like-you-ever-use-the-button-anyway
 https://theverge.com/2024/11/12/24294524/monster-hunter-outlanders-mobile-game
+https://theverge.com/2024/11/12/24294827/vw-rivian-joint-venture-leadership-ev
 https://theverge.com/2024/11/13/24295730/warcraft-remastered-battle-chest-1-2-3-reforged-upgrades-windows-mac-blizzard-battle-net
 https://theverge.com/2024/11/14/24294995/spotify-ai-fake-albums-scam-distributors-metadata
 https://theverge.com/2024/11/18/24299479/nike-air-max-1000-3d-printed-shoe-zellerfeld-collab
@@ -715,10 +716,12 @@ https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-so
 https://theverge.com/ai-artificial-intelligence/1062731/new-york-city-might-crack-down-on-ai-slop-apartment-listings
 https://theverge.com/ai-artificial-intelligence/1062807/ai-david-finchers-netflix-edit
 https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+https://theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
 https://theverge.com/ai-artificial-intelligence/1063161/satya-nadella-is-wondering-if-ai-is-actually-benefitting-people
 https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner
 https://theverge.com/ai-artificial-intelligence/1063281/ai-execs-will-testify-in-front-of-congress-on-february-9th
 https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
+https://theverge.com/ai-artificial-intelligence/1063713/ai-generated-prose-kailum-graves-pangram
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -732,6 +735,7 @@ https://theverge.com/ai-artificial-intelligence/855832/grok-undressing-children-
 https://theverge.com/ai-artificial-intelligence/857640/openai-launches-chatgpt-health-connect-medical-records
 https://theverge.com/ai-artificial-intelligence/867947/openai-president-greg-brockman-trump-super-pac
 https://theverge.com/ai-artificial-intelligence/877148/openai-chatgpt-advertisers-target-adobe-audible
+https://theverge.com/ai-artificial-intelligence/882891/ai-pdf-parsing-failure
 https://theverge.com/ai-artificial-intelligence/883243/anthropic-claude-deepseek-china-ai-distillation
 https://theverge.com/ai-artificial-intelligence/883615/seedance-bytedance-tom-cruise-brad-pitt-jia-zhangke
 https://theverge.com/ai-artificial-intelligence/885958/openai-amazon-nvidia-softback-110-billion-investment
@@ -1806,6 +1810,7 @@ https://theverge.com/gadgets/1062978/the-nothing-phone-4c-will-launch-on-january
 https://theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale
 https://theverge.com/gadgets/1063173/ultrahumans-ring-air-loses-blood-oxygen-tracking
 https://theverge.com/gadgets/1063490/asus-says-you-should-retire-laptops-impacted-by-driver-vulnerability
+https://theverge.com/gadgets/1063498/sharks-led-face-masks-are-under-investigation-for-burn-risks
 https://theverge.com/gadgets/712844/today-im-toying-with
 https://theverge.com/gadgets/842702/tetris-my-play-watch-smartwatch-hands-on
 https://theverge.com/gadgets/847777/oh-snap-i-have-a-new-favorite-phone-grip
@@ -2528,6 +2533,7 @@ https://theverge.com/news/1062370/meta-ai-entrepreneur-lawsuit-discovery
 https://theverge.com/news/1062395/spacex-starlink-ukraine-slowdown
 https://theverge.com/news/1062636/yahoo-mail-is-suffering-from-an-outage
 https://theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs
+https://theverge.com/news/1063637/death-bets-prediction-market-law
 https://theverge.com/news/599220/it-m
 https://theverge.com/news/599711/boom-supersonic-xb-1-test-plane-sound-barrier-flight
 https://theverge.com/news/604996/elon-musk-trump-doge-usaid-treasury-payments
@@ -2537,6 +2543,7 @@ https://theverge.com/news/610721/thomson-reuters-ross-intelligence-ai-copyright-
 https://theverge.com/news/618168/google-search-eu-dma-charge-violation
 https://theverge.com/news/619586/framework-laptop-16-update-one-key-but-not-done
 https://theverge.com/news/621650/intel-ohio-chip-factory-delayed-2030
+https://theverge.com/news/624676/vw-id-every1-ev-price-range-specs-2027
 https://theverge.com/news/625556/blizzard-blizzcon-2026-few-years-off
 https://theverge.com/news/626139/reddit-luigi-mangione-automod-tool
 https://theverge.com/news/626810/space-collision-satellite-greenhouse-gas-emissions
@@ -4636,6 +4643,7 @@ https://theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview
 https://theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on
 https://theverge.com/tech/1055879/siri-ai-arrives-on-the-homepod-mini-2
 https://theverge.com/tech/1055993/google-meet-will-match-the-rest-of-your-desktop-with-a-new-dark-mode-option-launching-today
+https://theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on
 https://theverge.com/tech/1056131/tweed-is-a-new-sub-ghz-protocol-from-the-makers-of-thread
 https://theverge.com/tech/1056158/you-can-now-unlock-schlages-sense-pro-smart-lock-hands-free-with-samsung-and-google-phones
 https://theverge.com/tech/1056172/with-a-new-toggle-safari-can-ask-every-website-not-to-share-or-sell-your-info
@@ -4782,12 +4790,16 @@ https://theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-te
 https://theverge.com/tech/1063230/schneider-electric-apple-homeview-wall-mount-power-over-ethernet
 https://theverge.com/tech/1063259/wooting-100he-gaming-keyboard
 https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+https://theverge.com/tech/1063502/t-mobile-starlink-t-satellite-service-eastern-us-winter-storms
+https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+https://theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
 https://theverge.com/tech/643328/does-z-wave-still-matter-in-the-smart-home
 https://theverge.com/tech/643886/joystick-drift-tunneling-magnetoresistance-tmr-hall-effect-gaming-solution
 https://theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy
+https://theverge.com/tech/691521/t-mobile-satellite-service-starlink-launch-date
 https://theverge.com/tech/784323/upgrading-240hz-oled-gaming-monitor
 https://theverge.com/tech/788102/gemini-for-home-new-google-assistant-launch-date-price-features
 https://theverge.com/tech/791574/best-switch-2-controllers
@@ -5776,6 +5788,7 @@ https://theverge.com/transportation/1062071/a-tesla-robotaxi-was-caught-driving-
 https://theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet
 https://theverge.com/transportation/1063170/3-7-million-teslas-are-now-being-probed-over-dangerous-door-handles
 https://theverge.com/transportation/1063481/mkbhd-got-his-cybercab
+https://theverge.com/transportation/1063540/vws-first-ev-with-rivian-tech-will-be-the-id-up
 https://theverge.com/transportation/609925/su
 https://theverge.com/transportation/655010/auto-industry-tariffs-white-house-confusion-china-canada
 https://theverge.com/transportation/760217/a-wild-miraidon-appeared
