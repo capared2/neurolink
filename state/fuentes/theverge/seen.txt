@@ -57,6 +57,7 @@ https://theverge.com/2019/3/25/18280589/apple-arcade-gaming-subscription-release
 https://theverge.com/2019/4/22/18510828/tesla-elon-musk-autonomy-day-investor-comments-self-driving-cars-predictions
 https://theverge.com/2019/4/4/18295190/facebook-ad-delivery-housing-job-race-gender-bias-study-northeastern-upturn
 https://theverge.com/2019/5/31/18646098/formula-e-gen2-drive-electric-racecar
+https://theverge.com/2019/6/27/18760896/deepfake-nude-ai-app-women-deepnude-non-consensual-pornography
 https://theverge.com/2019/8/1/20750715/tesla-autopilot-crash-lawsuit-wrongful-death
 https://theverge.com/2019/8/28/20836524/google-pixel-3a-production-china-nokia-factory-vietnam-trade-war-tariffs
 https://theverge.com/2020/1/6/21054353/samsung-ballie-robot-ai-assistant-ces-2020
@@ -723,6 +724,7 @@ https://theverge.com/ai-artificial-intelligence/1063281/ai-execs-will-testify-in
 https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording
 https://theverge.com/ai-artificial-intelligence/1063713/ai-generated-prose-kailum-graves-pangram
 https://theverge.com/ai-artificial-intelligence/1063915/spacex-grok-5-beta-launch
+https://theverge.com/ai-artificial-intelligence/1063977/china-drafts-rules-to-address-extreme-risks-posed-by-ai
 https://theverge.com/ai-artificial-intelligence/648595/anthropic-claude-research-google-workplace
 https://theverge.com/ai-artificial-intelligence/679852/trump-ai-safety-institute-name-mission-change
 https://theverge.com/ai-artificial-intelligence/708482/i-spent-24-hours-flirting-with-elon-musks-ai-girlfriend
@@ -3164,8 +3166,11 @@ https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia
 https://theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit
 https://theverge.com/policy/1062172/trump-world-liberty-financial-payments
 https://theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers
+https://theverge.com/policy/1062472/state-tech-ai-laws-2027
 https://theverge.com/policy/1062836/trump-is-holding-a-press-conference-this-morning-after-his-attack-on-cuba
+https://theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein
 https://theverge.com/policy/1063798/epa-web-archive-delay
+https://theverge.com/policy/1063960/the-law-banning-chinese-vehicles-through-at-least-2042-goes-into-effect-today
 https://theverge.com/policy/677373/lawyers-chatgpt-hallucinations-ai
 https://theverge.com/policy/694155/big-balls-is-still-here
 https://theverge.com/policy/799473/facebook-meta-ice-jawboning
@@ -4802,6 +4807,7 @@ https://theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
 https://theverge.com/tech/1063502/t-mobile-starlink-t-satellite-service-eastern-us-winter-storms
 https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
 https://theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement
+https://theverge.com/tech/1063871/ces-2027-what-to-expect
 https://theverge.com/tech/24008239/sphere-las-vegas-experience-u2-screen
 https://theverge.com/tech/625223/book-log-read-goodreads
 https://theverge.com/tech/625409/best-robot-vacuum-mops
