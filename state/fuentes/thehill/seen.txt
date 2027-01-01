@@ -222,6 +222,7 @@ https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone
 https://thehill.com/blogs/in-the-know/6305328-pope-leo-xiv-new-puppy-max
 https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban
 https://thehill.com/blogs/in-the-know/6308435-alina-habba-pregnancy-announcement
+https://thehill.com/blogs/in-the-know/6311762-mamdani-adopts-acc-cats
 https://thehill.com/blogs/in-the-know/in-the-know/6052354-tim-curry-star-of-rocky-horror-and-it-dead-at-80-reports
 https://thehill.com/blogs/in-the-know/in-the-know/6079592-jalen-brunson-hosts-snl
 https://thehill.com/blogs/in-the-know/in-the-know/6159816-christina-applegate-says-she-was-misdiagnosed-with-ms-i-havent-gotten-better
@@ -5537,6 +5538,12 @@ https://thehill.com/homenews/state-watch/6310285-oklahoma-attorney-general-epste
 https://thehill.com/homenews/state-watch/6310664-gop-attacks-newsom-farewell-video
 https://thehill.com/homenews/state-watch/6310974-tim-walz-harvard-teaching-fellowship
 https://thehill.com/homenews/state-watch/6311555-new-years-day-open-closed
+https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences
+https://thehill.com/homenews/state-watch/6311778-woman-fired-caltrain-racist-harassment
+https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration
+https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny
+https://thehill.com/homenews/state-watch/6312037-california-opts-trump-federal-education-credits
+https://thehill.com/homenews/state-watch/6312118-manhattan-truck-explosion-accidental-findings-mamdani
 https://thehill.com/homenews/sunday-talk-shows/6045326-sunday-shows-trump-canada-trade-republican-primaries
 https://thehill.com/homenews/sunday-talk-shows/6059207-sunday-shows-trump-gop-economic-tensions-foreign-relations
 https://thehill.com/homenews/sunday-talk-shows/6073362-sunday-shows-trump-rnc-convention-iran-war
@@ -8206,6 +8213,8 @@ https://thehill.com/policy/defense/6309067-trump-cuba-airstrikes-next-move
 https://thehill.com/policy/defense/6310173-pentagon-orders-southcom-contingency-plans
 https://thehill.com/policy/defense/6310205-carlson-attacks-hegseth-iran-strikes
 https://thehill.com/policy/defense/6310450-centcom-seized-iranian-crypto-assets
+https://thehill.com/policy/defense/6311797-intel-officials-report-cuban-drones
+https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump
 https://thehill.com/policy/defense/overnights/6112699-gop-senators-dismay-trump-xi-welcome
 https://thehill.com/policy/energy-environment/5918384-tropical-tracker-timeline-of-the-2026-atlantic-hurricane-season
 https://thehill.com/policy/energy-environment/6040914-almanacs-release-predictions-for-fall-winter-but-can-you-trust-them
@@ -8772,7 +8781,9 @@ https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apne
 https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package
 https://thehill.com/policy/healthcare/6307483-glp-1-weight-loss-drugs-risk-muscle-disease
 https://thehill.com/policy/healthcare/6308378-us-measles-cases-near-10000
+https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination
 https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak
+https://thehill.com/policy/healthcare/6311736-pearhead-christmas-teether-recall
 https://thehill.com/policy/international/6040680-iran-minister-slams-trump-economic-dday
 https://thehill.com/policy/international/6042225-rubio-cuba-sanctions
 https://thehill.com/policy/international/6043090-iran-reaction-us-sanctions-trump-administration-war
@@ -9173,6 +9184,9 @@ https://thehill.com/policy/international/6309563-iran-warning-renewed-strikes-re
 https://thehill.com/policy/international/6309840-trump-signs-somalia-remittance-ban
 https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law
 https://thehill.com/policy/international/6311517-cuba-dialogue-possible-trump-strikes
+https://thehill.com/policy/international/6311920-uk-pulls-embassy-staff-iran
+https://thehill.com/policy/international/6311971-china-threatens-us-car-ban
+https://thehill.com/policy/international/6312090-cuban-official-drones-defensive-u-s-strike
 https://thehill.com/policy/national-security/6049802-cia-director-ratcliffe-moscow-visit
 https://thehill.com/policy/national-security/6056134-senators-oppose-ice-shocking-gloves
 https://thehill.com/policy/national-security/6059574-homan-ice-bus-stop-arrests
@@ -9275,6 +9289,7 @@ https://thehill.com/policy/sports-gaming/6296642-boston-college-hockey-suspended
 https://thehill.com/policy/sports-gaming/6299487-ufc-strickland-calls-trump-impeachment
 https://thehill.com/policy/sports-gaming/6300517-manfred-defends-mlb-salary-cap
 https://thehill.com/policy/sports-gaming/6310864-rep-elect-mark-teixeira-mlb-lockout
+https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm
 https://thehill.com/policy/technology/6042267-cftc-crypto-clarity-act
 https://thehill.com/policy/technology/6042349-darth-vader-flock-surveillance
 https://thehill.com/policy/technology/6042582-ai-infrastructure-political-toxicity-midterms
@@ -9764,8 +9779,10 @@ https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails
 https://thehill.com/policy/technology/6309650-ai-moments-defined-2026
 https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents
 https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks
+https://thehill.com/policy/technology/6310070-ai-industry-faces-trust-battle
 https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval
 https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas
+https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails
 https://thehill.com/policy/transportation/6050209-tsa-phases-out-gold-program
 https://thehill.com/policy/transportation/6050669-uber-new-family-features-teen-accounts-stream-safety
 https://thehill.com/policy/transportation/6059553-google-maps-renames-lake-america
